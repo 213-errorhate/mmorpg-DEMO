@@ -1,0 +1,280 @@
+
+2025-02-12 00:20:04,375 [1] [INFO ] [GameServer] ：Game Server Init
+2025-02-12 00:20:04,575 [1] [WARN ] [GameServer] ：Starting Listener...
+2025-02-12 00:20:04,622 [5] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 00:20:04,622 [11] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 00:20:04,623 [10] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 00:20:04,623 [8] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 00:20:04,623 [9] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 00:20:04,623 [7] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 00:20:04,623 [6] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 00:20:04,623 [12] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 00:20:04,692 [1] [WARN ] [GameServer] ：NetService Started
+2025-02-12 00:21:05,957 [3] [WARN ] [GameServer] ：Client[127.0.0.1:50818]] Connected
+2025-02-12 00:21:06,010 [3] [WARN ] [GameServer] ：Client[] DataReceived Len:22
+2025-02-12 00:21:06,105 [5] [INFO ] [GameServer] ：UserRegisterRequest: User:user01  Pass:1234
+2025-02-12 00:21:54,419 [13] [WARN ] [GameServer] ：Client[] Disconnected
+2025-02-12 00:22:49,938 [15] [WARN ] [GameServer] ：Client[127.0.0.1:50878]] Connected
+2025-02-12 00:22:49,990 [16] [WARN ] [GameServer] ：Client[] DataReceived Len:22
+2025-02-12 00:22:49,990 [5] [INFO ] [GameServer] ：UserRegisterRequest: User:user01  Pass:1234
+2025-02-12 00:23:12,417 [16] [WARN ] [GameServer] ：Client[] DataReceived Len:19
+2025-02-12 00:23:12,420 [5] [INFO ] [GameServer] ：UserCreateCharacterRequest: CharName:瓦达西  CharClass:None
+2025-02-12 00:39:47,611 [18] [WARN ] [GameServer] ：Client[] Disconnected
+2025-02-12 00:47:08,602 [1] [INFO ] [GameServer] ：Game Server Init
+2025-02-12 00:47:08,815 [1] [WARN ] [GameServer] ：Starting Listener...
+2025-02-12 00:47:08,872 [9] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 00:47:08,873 [6] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 00:47:08,876 [12] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 00:47:08,876 [13] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 00:47:08,876 [10] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 00:47:08,879 [8] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 00:47:08,883 [11] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 00:47:08,885 [7] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 00:47:08,920 [1] [WARN ] [GameServer] ：NetService Started
+2025-02-12 01:34:13,184 [1] [INFO ] [GameServer] ：Game Server Init
+2025-02-12 01:34:13,399 [1] [WARN ] [GameServer] ：Starting Listener...
+2025-02-12 01:34:13,445 [5] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 01:34:13,445 [8] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 01:34:13,445 [7] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 01:34:13,445 [12] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 01:34:13,445 [9] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 01:34:13,446 [10] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 01:34:13,446 [6] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 01:34:13,446 [11] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 01:34:13,514 [1] [WARN ] [GameServer] ：NetService Started
+2025-02-12 19:48:49,371 [1] [INFO ] [GameServer] ：Game Server Init
+2025-02-12 19:48:49,702 [1] [WARN ] [GameServer] ：Starting Listener...
+2025-02-12 19:48:49,763 [5] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 19:48:49,766 [7] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 19:48:49,766 [10] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 19:48:49,768 [6] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 19:48:49,770 [12] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 19:48:49,768 [11] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 19:48:49,795 [8] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 19:48:49,795 [9] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 19:48:49,809 [1] [WARN ] [GameServer] ：NetService Started
+2025-02-12 19:58:03,582 [1] [INFO ] [GameServer] ：Game Server Init
+2025-02-12 19:58:03,758 [1] [WARN ] [GameServer] ：Starting Listener...
+2025-02-12 19:58:03,795 [5] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 19:58:03,795 [11] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 19:58:03,795 [8] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 19:58:03,795 [12] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 19:58:03,795 [10] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 19:58:03,795 [9] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 19:58:03,795 [6] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 19:58:03,795 [7] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 19:58:03,869 [1] [WARN ] [GameServer] ：NetService Started
+2025-02-12 19:58:22,183 [3] [WARN ] [GameServer] ：Client[127.0.0.1:50040]] Connected
+2025-02-12 19:58:22,233 [3] [WARN ] [GameServer] ：Client[] DataReceived Len:22
+2025-02-12 19:58:22,333 [5] [INFO ] [GameServer] ：UserRegisterRequest: User:user01  Pass:1234
+2025-02-12 19:58:54,367 [14] [WARN ] [GameServer] ：Client[] Disconnected
+2025-02-12 20:24:51,337 [1] [INFO ] [GameServer] ：Game Server Init
+2025-02-12 20:24:51,565 [1] [WARN ] [GameServer] ：Starting Listener...
+2025-02-12 20:24:51,630 [6] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 20:24:51,631 [7] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 20:24:51,631 [5] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 20:24:51,631 [8] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 20:24:51,631 [9] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 20:24:51,632 [12] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 20:24:51,632 [10] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 20:24:51,633 [11] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 20:24:51,683 [1] [WARN ] [GameServer] ：NetService Started
+2025-02-12 20:25:07,274 [3] [WARN ] [GameServer] ：Client[127.0.0.1:49683]] Connected
+2025-02-12 20:25:07,321 [3] [WARN ] [GameServer] ：Client[] DataReceived Len:22
+2025-02-12 20:25:07,418 [5] [INFO ] [GameServer] ：UserRegisterRequest: User:user01  Pass:1234
+2025-02-12 20:25:27,632 [14] [WARN ] [GameServer] ：Client[] Disconnected
+2025-02-12 20:37:36,851 [1] [INFO ] [GameServer] ：Game Server Init
+2025-02-12 20:37:37,018 [1] [WARN ] [GameServer] ：Starting Listener...
+2025-02-12 20:37:37,050 [7] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 20:37:37,050 [5] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 20:37:37,050 [6] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 20:37:37,054 [9] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 20:37:37,054 [8] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 20:37:37,054 [10] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 20:37:37,051 [11] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 20:37:37,078 [12] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 20:37:37,140 [1] [WARN ] [GameServer] ：NetService Started
+2025-02-12 20:37:53,261 [3] [WARN ] [GameServer] ：Client[127.0.0.1:51560]] Connected
+2025-02-12 20:37:53,305 [3] [WARN ] [GameServer] ：Client[] DataReceived Len:22
+2025-02-12 20:37:53,404 [5] [INFO ] [GameServer] ：UserRegisterRequest: User:user01  Pass:1234
+2025-02-12 20:38:37,167 [14] [WARN ] [GameServer] ：Client[] DataReceived Len:21
+2025-02-12 20:38:37,170 [5] [INFO ] [GameServer] ：UserCreateCharacterRequest: CharName:瓦达西  CharClass:Archer
+2025-02-12 20:38:48,128 [13] [WARN ] [GameServer] ：Client[] Disconnected
+2025-02-12 21:03:47,167 [1] [INFO ] [GameServer] ：Game Server Init
+2025-02-12 21:03:47,359 [1] [WARN ] [GameServer] ：Starting Listener...
+2025-02-12 21:03:47,391 [5] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 21:03:47,392 [9] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 21:03:47,392 [11] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 21:03:47,392 [7] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 21:03:47,392 [8] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 21:03:47,392 [12] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 21:03:47,392 [6] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 21:03:47,393 [10] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 21:03:47,463 [1] [WARN ] [GameServer] ：NetService Started
+2025-02-12 21:04:22,608 [3] [WARN ] [GameServer] ：Client[127.0.0.1:50510]] Connected
+2025-02-12 21:04:22,659 [3] [WARN ] [GameServer] ：Client[] DataReceived Len:22
+2025-02-12 21:04:22,757 [5] [INFO ] [GameServer] ：UserRegisterRequest: User:user01  Pass:1234
+2025-02-12 21:05:27,712 [3] [WARN ] [GameServer] ：Client[] DataReceived Len:21
+2025-02-12 21:05:27,714 [5] [INFO ] [GameServer] ：UserCreateCharacterRequest: CharName:瓦达西  CharClass:Archer
+2025-02-12 21:05:30,658 [13] [WARN ] [GameServer] ：Client[] Disconnected
+2025-02-12 21:06:16,575 [13] [WARN ] [GameServer] ：Client[127.0.0.1:52670]] Connected
+2025-02-12 21:06:16,717 [13] [WARN ] [GameServer] ：Client[] DataReceived Len:22
+2025-02-12 21:06:16,717 [5] [INFO ] [GameServer] ：UserRegisterRequest: User:user01  Pass:1234
+2025-02-12 21:06:40,967 [16] [WARN ] [GameServer] ：Client[] DataReceived Len:21
+2025-02-12 21:06:40,967 [5] [INFO ] [GameServer] ：UserCreateCharacterRequest: CharName:瓦达西  CharClass:Warrior
+2025-02-12 21:19:43,804 [15] [WARN ] [GameServer] ：Client[] Disconnected
+2025-02-12 21:50:56,351 [1] [INFO ] [GameServer] ：Game Server Init
+2025-02-12 21:50:56,529 [1] [WARN ] [GameServer] ：Starting Listener...
+2025-02-12 21:50:56,571 [8] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 21:50:56,571 [9] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 21:50:56,571 [10] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 21:50:56,572 [11] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 21:50:56,572 [12] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 21:50:56,572 [7] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 21:50:56,572 [5] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 21:50:56,572 [6] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 21:50:56,644 [1] [WARN ] [GameServer] ：NetService Started
+2025-02-12 21:51:35,591 [3] [WARN ] [GameServer] ：Client[127.0.0.1:55319]] Connected
+2025-02-12 21:51:35,634 [3] [WARN ] [GameServer] ：Client[] DataReceived Len:22
+2025-02-12 21:51:35,741 [5] [INFO ] [GameServer] ：UserRegisterRequest: User:user01  Pass:1234
+2025-02-12 21:52:03,214 [13] [WARN ] [GameServer] ：Client[] DataReceived Len:21
+2025-02-12 21:52:03,216 [5] [INFO ] [GameServer] ：UserCreateCharacterRequest: CharName:瓦达西  CharClass:Archer
+2025-02-12 22:07:37,012 [1] [INFO ] [GameServer] ：Game Server Init
+2025-02-12 22:07:37,197 [1] [WARN ] [GameServer] ：Starting Listener...
+2025-02-12 22:07:37,238 [9] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 22:07:37,238 [6] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 22:07:37,238 [5] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 22:07:37,238 [8] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 22:07:37,238 [11] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 22:07:37,240 [12] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 22:07:37,240 [7] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 22:07:37,240 [10] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 22:07:37,311 [1] [WARN ] [GameServer] ：NetService Started
+2025-02-12 22:07:57,873 [3] [WARN ] [GameServer] ：Client[127.0.0.1:65367]] Connected
+2025-02-12 22:07:57,917 [3] [WARN ] [GameServer] ：Client[] DataReceived Len:22
+2025-02-12 22:07:58,018 [5] [INFO ] [GameServer] ：UserRegisterRequest: User:user01  Pass:1234
+2025-02-12 22:08:19,125 [3] [WARN ] [GameServer] ：Client[] DataReceived Len:21
+2025-02-12 22:08:19,127 [5] [INFO ] [GameServer] ：UserCreateCharacterRequest: CharName:瓦达西  CharClass:Warrior
+2025-02-12 22:08:29,142 [14] [WARN ] [GameServer] ：Client[] Disconnected
+2025-02-12 22:44:45,950 [1] [INFO ] [GameServer] ：Game Server Init
+2025-02-12 22:44:46,160 [1] [WARN ] [GameServer] ：Starting Listener...
+2025-02-12 22:44:46,207 [5] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 22:44:46,207 [8] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 22:44:46,207 [7] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 22:44:46,207 [11] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 22:44:46,207 [6] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 22:44:46,208 [10] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 22:44:46,210 [9] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 22:44:46,211 [12] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 22:44:46,274 [1] [WARN ] [GameServer] ：NetService Started
+2025-02-12 22:45:27,614 [3] [WARN ] [GameServer] ：Client[127.0.0.1:52224]] Connected
+2025-02-12 22:45:27,660 [13] [WARN ] [GameServer] ：Client[] DataReceived Len:22
+2025-02-12 22:45:27,757 [5] [INFO ] [GameServer] ：UserRegisterRequest: User:user01  Pass:1234
+2025-02-12 22:46:08,009 [14] [WARN ] [GameServer] ：Client[] Disconnected
+2025-02-12 22:46:37,475 [16] [WARN ] [GameServer] ：Client[127.0.0.1:52241]] Connected
+2025-02-12 22:46:37,522 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:22
+2025-02-12 22:46:37,522 [5] [INFO ] [GameServer] ：UserRegisterRequest: User:user01  Pass:1234
+2025-02-12 22:47:02,252 [18] [WARN ] [GameServer] ：Client[] DataReceived Len:21
+2025-02-12 22:47:02,255 [5] [INFO ] [GameServer] ：UserCreateCharacterRequest: CharName:瓦达西  CharClass:Warrior
+2025-02-12 22:51:50,254 [1] [INFO ] [GameServer] ：Game Server Init
+2025-02-12 22:51:50,445 [1] [WARN ] [GameServer] ：Starting Listener...
+2025-02-12 22:51:50,492 [12] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 22:51:50,492 [11] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 22:51:50,492 [8] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 22:51:50,492 [9] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 22:51:50,493 [10] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 22:51:50,493 [5] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 22:51:50,495 [6] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 22:51:50,495 [7] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 22:51:50,555 [1] [WARN ] [GameServer] ：NetService Started
+2025-02-12 22:52:13,243 [3] [WARN ] [GameServer] ：Client[127.0.0.1:49332]] Connected
+2025-02-12 22:52:13,286 [3] [WARN ] [GameServer] ：Client[] DataReceived Len:22
+2025-02-12 22:52:13,385 [5] [INFO ] [GameServer] ：UserRegisterRequest: User:user01  Pass:1234
+2025-02-12 22:53:08,297 [3] [WARN ] [GameServer] ：Client[] Disconnected
+2025-02-12 23:01:22,765 [1] [INFO ] [GameServer] ：Game Server Init
+2025-02-12 23:01:22,973 [1] [WARN ] [GameServer] ：Starting Listener...
+2025-02-12 23:01:22,995 [6] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 23:01:22,995 [8] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 23:01:22,995 [5] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 23:01:22,997 [9] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 23:01:22,999 [12] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 23:01:22,999 [7] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 23:01:23,002 [10] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 23:01:23,026 [11] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 23:01:23,087 [1] [WARN ] [GameServer] ：NetService Started
+2025-02-12 23:01:48,855 [3] [WARN ] [GameServer] ：Client[127.0.0.1:64423]] Connected
+2025-02-12 23:01:48,897 [3] [WARN ] [GameServer] ：Client[] DataReceived Len:22
+2025-02-12 23:01:48,994 [5] [INFO ] [GameServer] ：UserRegisterRequest: User:user01  Pass:1234
+2025-02-12 23:02:02,598 [3] [WARN ] [GameServer] ：Client[] DataReceived Len:21
+2025-02-12 23:02:02,601 [6] [INFO ] [GameServer] ：UserCreateCharacterRequest: CharName:瓦达西  CharClass:Warrior
+2025-02-12 23:02:18,476 [13] [WARN ] [GameServer] ：Client[] Disconnected
+2025-02-12 23:03:40,432 [13] [WARN ] [GameServer] ：Client[127.0.0.1:64460]] Connected
+2025-02-12 23:03:40,479 [13] [WARN ] [GameServer] ：Client[] DataReceived Len:22
+2025-02-12 23:03:40,480 [5] [INFO ] [GameServer] ：UserRegisterRequest: User:user01  Pass:1234
+2025-02-12 23:04:25,178 [16] [WARN ] [GameServer] ：Client[] Disconnected
+2025-02-12 23:05:28,043 [16] [WARN ] [GameServer] ：Client[127.0.0.1:51449]] Connected
+2025-02-12 23:05:28,092 [16] [WARN ] [GameServer] ：Client[] DataReceived Len:22
+2025-02-12 23:05:28,092 [5] [INFO ] [GameServer] ：UserRegisterRequest: User:user01  Pass:1234
+2025-02-12 23:05:57,071 [16] [WARN ] [GameServer] ：Client[] Disconnected
+2025-02-12 23:16:48,483 [1] [INFO ] [GameServer] ：Game Server Init
+2025-02-12 23:16:48,700 [1] [WARN ] [GameServer] ：Starting Listener...
+2025-02-12 23:16:48,747 [7] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 23:16:48,747 [8] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 23:16:48,747 [5] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 23:16:48,747 [10] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 23:16:48,747 [11] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 23:16:48,747 [12] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 23:16:48,748 [6] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 23:16:48,748 [9] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 23:16:48,815 [1] [WARN ] [GameServer] ：NetService Started
+2025-02-12 23:17:19,986 [3] [WARN ] [GameServer] ：Client[127.0.0.1:65388]] Connected
+2025-02-12 23:17:20,038 [3] [WARN ] [GameServer] ：Client[] DataReceived Len:22
+2025-02-12 23:17:20,135 [5] [INFO ] [GameServer] ：UserRegisterRequest: User:user01  Pass:1234
+2025-02-12 23:19:39,525 [13] [WARN ] [GameServer] ：Client[] Disconnected
+2025-02-12 23:29:03,626 [13] [WARN ] [GameServer] ：Client[127.0.0.1:60686]] Connected
+2025-02-12 23:29:03,672 [13] [WARN ] [GameServer] ：Client[] DataReceived Len:22
+2025-02-12 23:29:03,672 [5] [INFO ] [GameServer] ：UserRegisterRequest: User:user01  Pass:1234
+2025-02-12 23:29:48,840 [31] [WARN ] [GameServer] ：Client[] DataReceived Len:13
+2025-02-12 23:29:48,841 [5] [INFO ] [GameServer] ：UserCreateCharacterRequest: CharName:m.m  CharClass:None
+2025-02-12 23:30:15,650 [33] [WARN ] [GameServer] ：Client[] Disconnected
+2025-02-12 23:46:15,894 [35] [WARN ] [GameServer] ：Client[127.0.0.1:60752]] Connected
+2025-02-12 23:46:15,947 [67] [WARN ] [GameServer] ：Client[] DataReceived Len:22
+2025-02-12 23:46:15,948 [5] [INFO ] [GameServer] ：UserRegisterRequest: User:user01  Pass:1234
+2025-02-12 23:46:45,598 [68] [WARN ] [GameServer] ：Client[] Disconnected
+2025-02-12 23:47:29,567 [68] [WARN ] [GameServer] ：Client[127.0.0.1:60783]] Connected
+2025-02-12 23:47:29,614 [68] [WARN ] [GameServer] ：Client[] DataReceived Len:22
+2025-02-12 23:47:29,615 [5] [INFO ] [GameServer] ：UserRegisterRequest: User:user01  Pass:1234
+2025-02-12 23:47:36,401 [72] [WARN ] [GameServer] ：Client[] Disconnected
+2025-02-12 23:47:56,338 [1] [INFO ] [GameServer] ：Game Server Init
+2025-02-12 23:47:56,514 [1] [WARN ] [GameServer] ：Starting Listener...
+2025-02-12 23:47:56,559 [7] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 23:47:56,559 [12] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 23:47:56,559 [10] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 23:47:56,560 [8] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 23:47:56,560 [6] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 23:47:56,561 [9] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 23:47:56,563 [5] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 23:47:56,564 [11] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-12 23:47:56,627 [1] [WARN ] [GameServer] ：NetService Started
+2025-02-12 23:48:14,537 [3] [WARN ] [GameServer] ：Client[127.0.0.1:60799]] Connected
+2025-02-12 23:48:14,579 [3] [WARN ] [GameServer] ：Client[] DataReceived Len:22
+2025-02-12 23:48:14,680 [5] [INFO ] [GameServer] ：UserRegisterRequest: User:user01  Pass:1234
+2025-02-12 23:48:34,218 [14] [WARN ] [GameServer] ：Client[] Disconnected
+2025-02-12 23:51:13,981 [14] [WARN ] [GameServer] ：Client[127.0.0.1:63019]] Connected
+2025-02-12 23:51:14,024 [14] [WARN ] [GameServer] ：Client[] DataReceived Len:22
+2025-02-12 23:51:14,025 [5] [INFO ] [GameServer] ：UserRegisterRequest: User:user01  Pass:1234
+2025-02-12 23:51:20,171 [16] [WARN ] [GameServer] ：Client[] Disconnected
+2025-02-12 23:52:24,364 [16] [WARN ] [GameServer] ：Client[127.0.0.1:63041]] Connected
+2025-02-12 23:52:24,415 [16] [WARN ] [GameServer] ：Client[] DataReceived Len:22
+2025-02-12 23:52:24,416 [5] [INFO ] [GameServer] ：UserRegisterRequest: User:user01  Pass:1234
+2025-02-12 23:53:16,118 [16] [WARN ] [GameServer] ：Client[] DataReceived Len:15
+2025-02-12 23:53:16,121 [5] [INFO ] [GameServer] ：UserCreateCharacterRequest: CharName:w.w  CharClass:Wizard
+2025-02-12 23:53:34,639 [20] [WARN ] [GameServer] ：Client[] DataReceived Len:15
+2025-02-12 23:53:34,639 [5] [INFO ] [GameServer] ：UserCreateCharacterRequest: CharName:m.m  CharClass:Archer
+2025-02-12 23:53:42,570 [22] [WARN ] [GameServer] ：Client[] Disconnected
+2025-02-12 23:57:47,181 [22] [WARN ] [GameServer] ：Client[127.0.0.1:63144]] Connected
+2025-02-12 23:57:47,227 [22] [WARN ] [GameServer] ：Client[] DataReceived Len:22
+2025-02-12 23:57:47,228 [5] [INFO ] [GameServer] ：UserRegisterRequest: User:user01  Pass:1234
+2025-02-12 23:58:28,540 [31] [WARN ] [GameServer] ：Client[] DataReceived Len:15
+2025-02-12 23:58:28,541 [5] [INFO ] [GameServer] ：UserCreateCharacterRequest: CharName:m.m  CharClass:Archer
+2025-02-12 23:59:08,078 [33] [WARN ] [GameServer] ：Client[] Disconnected

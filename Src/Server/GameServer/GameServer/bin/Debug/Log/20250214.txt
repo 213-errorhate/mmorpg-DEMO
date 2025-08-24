@@ -1,0 +1,52 @@
+
+2025-02-14 00:13:28,422 [1] [INFO ] [GameServer] ：Game Server Init
+2025-02-14 00:13:28,743 [1] [WARN ] [GameServer] ：Starting Listener...
+2025-02-14 00:13:28,796 [6] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-14 00:13:28,797 [8] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-14 00:13:28,796 [11] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-14 00:13:28,800 [10] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-14 00:13:28,800 [7] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-14 00:13:28,800 [9] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-14 00:13:28,801 [12] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-14 00:13:28,801 [5] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-14 00:13:28,856 [1] [WARN ] [GameServer] ：NetService Started
+2025-02-14 00:13:49,366 [3] [WARN ] [GameServer] ：Client[127.0.0.1:60736]] Connected
+2025-02-14 00:13:49,410 [3] [WARN ] [GameServer] ：Client[] DataReceived Len:22
+2025-02-14 00:13:49,516 [5] [INFO ] [GameServer] ：UserRegisterRequest: User:user01  Pass:1234
+2025-02-14 00:13:55,309 [14] [WARN ] [GameServer] ：Client[] DataReceived Len:8
+2025-02-14 00:13:55,312 [6] [INFO ] [GameServer] ：UserGameEnterRequest: characterID:8:瓦达西  Map:1
+2025-02-14 00:13:55,374 [6] [ERROR] [GameServer] ：Message handler exception:, 给定关键字不在字典中。, mscorlib,    在 System.ThrowHelper.ThrowKeyNotFoundException()
+   在 System.Collections.Generic.Dictionary`2.get_Item(TKey key)
+   在 GameServer.Managers.MapManager.get_Item(Int32 key) 位置 D:\Unity\mmorpg\mymmo\Src\Server\GameServer\GameServer\Managers\MapManager.cs:行号 31
+   在 GameServer.Services.UserService.OnGameEnter(NetConnection`1 sender, UserGameEnterRequest request) 位置 D:\Unity\mmorpg\mymmo\Src\Server\GameServer\GameServer\Services\UserSerevice.cs:行号 142
+   在 Network.MessageDistributer`1.RaiseEvent[Tm](T sender, Tm msg) 位置 D:\Unity\mmorpg\mymmo\Src\Lib\Common\Network\MessageDistributer.cs:行号 105
+2025-02-14 00:18:02,406 [1] [INFO ] [GameServer] ：Game Server Init
+2025-02-14 00:18:02,767 [1] [INFO ] [GameServer] ：DataManager > DataManager()
+2025-02-14 00:18:02,997 [1] [INFO ] [GameServer] ：MapManager.Init > Map:1:奥特兰
+2025-02-14 00:18:03,000 [1] [INFO ] [GameServer] ：MapManager.Init > Map:2:野外1
+2025-02-14 00:18:03,000 [1] [INFO ] [GameServer] ：MapManager.Init > Map:3:野外2
+2025-02-14 00:18:03,001 [1] [INFO ] [GameServer] ：MapManager.Init > Map:4:副本1
+2025-02-14 00:18:03,001 [1] [WARN ] [GameServer] ：Starting Listener...
+2025-02-14 00:18:03,052 [6] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-14 00:18:03,052 [8] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-14 00:18:03,053 [9] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-14 00:18:03,053 [5] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-14 00:18:03,054 [7] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-14 00:18:03,094 [12] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-14 00:18:03,094 [10] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-14 00:18:03,094 [11] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-14 00:18:03,152 [1] [WARN ] [GameServer] ：NetService Started
+2025-02-14 00:18:10,305 [3] [WARN ] [GameServer] ：Client[127.0.0.1:50718]] Connected
+2025-02-14 00:18:10,354 [3] [WARN ] [GameServer] ：Client[] DataReceived Len:22
+2025-02-14 00:18:10,465 [5] [INFO ] [GameServer] ：UserRegisterRequest: User:user01  Pass:1234
+2025-02-14 00:18:16,487 [14] [WARN ] [GameServer] ：Client[] DataReceived Len:8
+2025-02-14 00:18:16,489 [6] [INFO ] [GameServer] ：UserGameEnterRequest: characterID:8:瓦达西  Map:1
+2025-02-14 00:18:16,494 [6] [INFO ] [GameServer] ：CharacterEnter: Map:1 characterId:0
+2025-02-14 00:18:20,828 [14] [WARN ] [GameServer] ：Client[] Disconnected
+2025-02-14 00:19:04,587 [14] [WARN ] [GameServer] ：Client[127.0.0.1:50733]] Connected
+2025-02-14 00:19:04,625 [14] [WARN ] [GameServer] ：Client[] DataReceived Len:22
+2025-02-14 00:19:04,626 [5] [INFO ] [GameServer] ：UserRegisterRequest: User:user01  Pass:1234
+2025-02-14 00:19:08,802 [16] [WARN ] [GameServer] ：Client[] DataReceived Len:8
+2025-02-14 00:19:08,804 [5] [INFO ] [GameServer] ：UserGameEnterRequest: characterID:8:瓦达西  Map:1
+2025-02-14 00:19:08,804 [5] [INFO ] [GameServer] ：CharacterEnter: Map:1 characterId:0
+2025-02-14 00:19:11,720 [16] [WARN ] [GameServer] ：Client[] Disconnected

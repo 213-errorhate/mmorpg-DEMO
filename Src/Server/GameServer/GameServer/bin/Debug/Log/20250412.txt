@@ -1,0 +1,17 @@
+
+2025-04-12 20:57:41,145 [1] [INFO ] [GameServer] ：Game Server Init
+2025-04-12 20:57:41,369 [1] [INFO ] [GameServer] ：DataManager > DataManager()
+2025-04-12 20:57:41,714 [1] [INFO ] [GameServer] ：MapManager.Init > Map:1:布林镇
+2025-04-12 20:57:41,715 [1] [INFO ] [GameServer] ：MapManager.Init > Map:2:落日森林
+2025-04-12 20:57:41,716 [1] [INFO ] [GameServer] ：MapManager.Init > Map:3:野外2
+2025-04-12 20:57:41,716 [1] [INFO ] [GameServer] ：MapManager.Init > Map:4:落日空间
+2025-04-12 20:57:43,892 [1] [WARN ] [GameServer] ：Starting Listener...
+2025-04-12 20:57:43,900 [6] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-04-12 20:57:43,901 [9] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-04-12 20:57:43,903 [7] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-04-12 20:57:43,936 [11] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-04-12 20:57:43,936 [12] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-04-12 20:57:43,936 [13] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-04-12 20:57:43,936 [8] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-04-12 20:57:43,936 [10] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-04-12 20:57:43,999 [1] [WARN ] [GameServer] ：NetService Started

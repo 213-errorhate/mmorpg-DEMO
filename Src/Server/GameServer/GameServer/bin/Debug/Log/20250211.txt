@@ -1,0 +1,80 @@
+
+2025-02-11 00:15:53,515 [17] [WARN ] [GameServer] £ºClient[] Disconnected
+2025-02-11 20:44:15,687 [1] [INFO ] [GameServer] £ºGame Server Init
+2025-02-11 20:44:16,039 [1] [WARN ] [GameServer] £ºStarting Listener...
+2025-02-11 20:44:16,088 [9] [WARN ] [GameServer] £ºMessageDistribute thread start
+2025-02-11 20:44:16,088 [6] [WARN ] [GameServer] £ºMessageDistribute thread start
+2025-02-11 20:44:16,088 [8] [WARN ] [GameServer] £ºMessageDistribute thread start
+2025-02-11 20:44:16,088 [5] [WARN ] [GameServer] £ºMessageDistribute thread start
+2025-02-11 20:44:16,088 [7] [WARN ] [GameServer] £ºMessageDistribute thread start
+2025-02-11 20:44:16,088 [11] [WARN ] [GameServer] £ºMessageDistribute thread start
+2025-02-11 20:44:16,088 [12] [WARN ] [GameServer] £ºMessageDistribute thread start
+2025-02-11 20:44:16,088 [10] [WARN ] [GameServer] £ºMessageDistribute thread start
+2025-02-11 20:44:16,156 [1] [WARN ] [GameServer] £ºNetService Started
+2025-02-11 20:44:45,638 [3] [WARN ] [GameServer] £ºClient[127.0.0.1:60395]] Connected
+2025-02-11 20:44:45,693 [3] [WARN ] [GameServer] £ºClient[] DataReceived Len:22
+2025-02-11 20:44:45,820 [5] [INFO ] [GameServer] £ºUserRegisterRequest: User:user01  Pass:user
+2025-02-11 20:45:15,808 [13] [WARN ] [GameServer] £ºClient[] DataReceived Len:22
+2025-02-11 20:45:15,809 [5] [INFO ] [GameServer] £ºUserRegisterRequest: User:user01  Pass:1234
+2025-02-11 20:46:41,047 [15] [WARN ] [GameServer] £ºClient[] Disconnected
+2025-02-11 20:47:28,312 [16] [WARN ] [GameServer] £ºClient[127.0.0.1:53911]] Connected
+2025-02-11 20:47:28,477 [16] [WARN ] [GameServer] £ºClient[] DataReceived Len:22
+2025-02-11 20:47:28,478 [5] [INFO ] [GameServer] £ºUserRegisterRequest: User:user01  Pass:1234
+2025-02-11 20:49:15,270 [18] [WARN ] [GameServer] £ºClient[] Disconnected
+2025-02-11 20:51:48,914 [18] [WARN ] [GameServer] £ºClient[127.0.0.1:63586]] Connected
+2025-02-11 20:51:49,083 [18] [WARN ] [GameServer] £ºClient[] DataReceived Len:22
+2025-02-11 20:51:49,084 [5] [INFO ] [GameServer] £ºUserRegisterRequest: User:user01  Pass:1234
+2025-02-11 20:53:09,847 [24] [WARN ] [GameServer] £ºClient[] Disconnected
+2025-02-11 20:53:34,717 [28] [WARN ] [GameServer] £ºClient[127.0.0.1:64025]] Connected
+2025-02-11 20:53:34,891 [30] [WARN ] [GameServer] £ºClient[] DataReceived Len:22
+2025-02-11 20:53:34,891 [5] [INFO ] [GameServer] £ºUserRegisterRequest: User:user01  Pass:1234
+2025-02-11 20:55:29,792 [30] [WARN ] [GameServer] £ºClient[] Disconnected
+2025-02-11 20:56:12,207 [30] [WARN ] [GameServer] £ºClient[127.0.0.1:53756]] Connected
+2025-02-11 20:56:12,260 [30] [WARN ] [GameServer] £ºClient[] DataReceived Len:22
+2025-02-11 20:56:12,261 [5] [INFO ] [GameServer] £ºUserRegisterRequest: User:user01  Pass:1234
+2025-02-11 22:26:14,486 [1] [INFO ] [GameServer] £ºGame Server Init
+2025-02-11 22:26:14,772 [1] [WARN ] [GameServer] £ºStarting Listener...
+2025-02-11 22:26:14,820 [6] [WARN ] [GameServer] £ºMessageDistribute thread start
+2025-02-11 22:26:14,820 [7] [WARN ] [GameServer] £ºMessageDistribute thread start
+2025-02-11 22:26:14,820 [10] [WARN ] [GameServer] £ºMessageDistribute thread start
+2025-02-11 22:26:14,821 [11] [WARN ] [GameServer] £ºMessageDistribute thread start
+2025-02-11 22:26:14,821 [12] [WARN ] [GameServer] £ºMessageDistribute thread start
+2025-02-11 22:26:14,821 [8] [WARN ] [GameServer] £ºMessageDistribute thread start
+2025-02-11 22:26:14,821 [5] [WARN ] [GameServer] £ºMessageDistribute thread start
+2025-02-11 22:26:14,821 [9] [WARN ] [GameServer] £ºMessageDistribute thread start
+2025-02-11 22:26:14,893 [1] [WARN ] [GameServer] £ºNetService Started
+2025-02-11 22:26:31,147 [3] [WARN ] [GameServer] £ºClient[127.0.0.1:58312]] Connected
+2025-02-11 22:26:31,199 [3] [WARN ] [GameServer] £ºClient[] DataReceived Len:22
+2025-02-11 22:26:31,297 [5] [INFO ] [GameServer] £ºUserRegisterRequest: User:user01  Pass:1234
+2025-02-11 22:27:41,623 [3] [WARN ] [GameServer] £ºClient[] Disconnected
+2025-02-11 22:28:15,141 [14] [WARN ] [GameServer] £ºClient[127.0.0.1:58384]] Connected
+2025-02-11 22:28:15,301 [13] [WARN ] [GameServer] £ºClient[] DataReceived Len:22
+2025-02-11 22:28:15,301 [5] [INFO ] [GameServer] £ºUserRegisterRequest: User:user01  Pass:1234
+2025-02-11 22:33:34,628 [13] [WARN ] [GameServer] £ºClient[] Disconnected
+2025-02-11 22:34:50,518 [13] [WARN ] [GameServer] £ºClient[127.0.0.1:51537]] Connected
+2025-02-11 22:34:50,578 [13] [WARN ] [GameServer] £ºClient[] DataReceived Len:22
+2025-02-11 22:34:50,578 [5] [INFO ] [GameServer] £ºUserRegisterRequest: User:user01  Pass:1234
+2025-02-11 22:35:02,646 [27] [WARN ] [GameServer] £ºClient[] Disconnected
+2025-02-11 22:40:22,765 [27] [WARN ] [GameServer] £ºClient[127.0.0.1:62336]] Connected
+2025-02-11 22:40:22,812 [27] [WARN ] [GameServer] £ºClient[] DataReceived Len:22
+2025-02-11 22:40:22,813 [5] [INFO ] [GameServer] £ºUserRegisterRequest: User:user01  Pass:1234
+2025-02-11 22:41:27,599 [38] [WARN ] [GameServer] £ºClient[] Disconnected
+2025-02-11 22:44:32,863 [1] [INFO ] [GameServer] £ºGame Server Init
+2025-02-11 22:44:33,039 [1] [WARN ] [GameServer] £ºStarting Listener...
+2025-02-11 22:44:33,085 [5] [WARN ] [GameServer] £ºMessageDistribute thread start
+2025-02-11 22:44:33,085 [10] [WARN ] [GameServer] £ºMessageDistribute thread start
+2025-02-11 22:44:33,085 [6] [WARN ] [GameServer] £ºMessageDistribute thread start
+2025-02-11 22:44:33,085 [12] [WARN ] [GameServer] £ºMessageDistribute thread start
+2025-02-11 22:44:33,086 [11] [WARN ] [GameServer] £ºMessageDistribute thread start
+2025-02-11 22:44:33,086 [7] [WARN ] [GameServer] £ºMessageDistribute thread start
+2025-02-11 22:44:33,086 [9] [WARN ] [GameServer] £ºMessageDistribute thread start
+2025-02-11 22:44:33,086 [8] [WARN ] [GameServer] £ºMessageDistribute thread start
+2025-02-11 22:44:33,159 [1] [WARN ] [GameServer] £ºNetService Started
+2025-02-11 22:46:26,978 [3] [WARN ] [GameServer] £ºClient[127.0.0.1:60543]] Connected
+2025-02-11 22:46:56,958 [13] [WARN ] [GameServer] £ºClient[] DataReceived Len:22
+2025-02-11 22:46:57,060 [5] [INFO ] [GameServer] £ºUserRegisterRequest: User:user01  Pass:1234
+2025-02-11 22:50:13,201 [14] [WARN ] [GameServer] £ºClient[] Disconnected
+2025-02-11 23:11:30,875 [16] [WARN ] [GameServer] £ºClient[127.0.0.1:61097]] Connected
+2025-02-11 23:11:30,927 [56] [WARN ] [GameServer] £ºClient[] DataReceived Len:22
+2025-02-11 23:11:30,927 [5] [INFO ] [GameServer] £ºUserRegisterRequest: User:user01  Pass:1234
+2025-02-11 23:11:42,561 [57] [WARN ] [GameServer] £ºClient[] Disconnected

@@ -1,0 +1,175 @@
+
+2025-03-12 08:26:16,143 [1] [INFO ] [GameServer] ：Game Server Init
+2025-03-12 08:26:16,755 [1] [INFO ] [GameServer] ：DataManager > DataManager()
+2025-03-12 08:26:17,064 [1] [INFO ] [GameServer] ：MapManager.Init > Map:1:布林镇
+2025-03-12 08:26:17,067 [1] [INFO ] [GameServer] ：MapManager.Init > Map:2:落日森林
+2025-03-12 08:26:17,067 [1] [INFO ] [GameServer] ：MapManager.Init > Map:3:落日森林
+2025-03-12 08:26:17,070 [1] [INFO ] [GameServer] ：MapManager.Init > Map:4:落日余晖
+2025-03-12 08:26:17,072 [1] [INFO ] [GameServer] ：MapManager.Init > Map:1:布林镇
+2025-03-12 08:26:17,073 [1] [INFO ] [GameServer] ：MapManager.Init > Map:2:落日森林
+2025-03-12 08:26:17,074 [1] [INFO ] [GameServer] ：MapManager.Init > Map:3:落日森林
+2025-03-12 08:26:17,075 [1] [INFO ] [GameServer] ：MapManager.Init > Map:4:落日余晖
+2025-03-12 08:26:17,076 [1] [WARN ] [GameServer] ：Starting Listener...
+2025-03-12 08:26:17,232 [5] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-03-12 08:26:17,232 [8] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-03-12 08:26:17,234 [11] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-03-12 08:26:17,234 [12] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-03-12 08:26:17,235 [9] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-03-12 08:26:17,236 [7] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-03-12 08:26:17,237 [6] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-03-12 08:26:17,241 [10] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-03-12 08:26:17,329 [1] [WARN ] [GameServer] ：NetService Started
+2025-03-12 08:27:15,714 [3] [WARN ] [GameServer] ：Client[127.0.0.1:49914]] Connected
+2025-03-12 08:27:15,790 [3] [WARN ] [GameServer] ：Client[] DataReceived Len:23
+2025-03-12 08:27:16,038 [5] [INFO ] [GameServer] ：UserLoginRequest: User:user001  Pass:1234
+2025-03-12 08:27:28,513 [13] [WARN ] [GameServer] ：Client[] DataReceived Len:8
+2025-03-12 08:27:28,519 [6] [INFO ] [GameServer] ：UserGameEnterRequest: characterID:1:瓦达西 Map:1
+2025-03-12 08:27:28,745 [6] [INFO ] [GameServer] ：CharacterEnter: Map:1 characterId:1
+2025-03-12 08:27:38,155 [13] [WARN ] [GameServer] ：Client[] DataReceived Len:13
+2025-03-12 08:27:38,172 [5] [INFO ] [GameServer] ：OnItemEquip : character:1 : Slot:0 : Item:1001 : Equip:True
+2025-03-12 08:27:43,885 [15] [WARN ] [GameServer] ：Client[] DataReceived Len:11
+2025-03-12 08:27:43,893 [5] [INFO ] [GameServer] ：OnItemEquip : character:1 : Slot:0 : Item:1001 : Equip:False
+2025-03-12 08:28:22,694 [15] [INFO ] [GameServer] ：CharacterLeave: Map:1 characterId:1
+2025-03-12 08:28:22,698 [15] [WARN ] [GameServer] ：Client[] Disconnected
+2025-03-12 08:40:27,565 [15] [WARN ] [GameServer] ：Client[127.0.0.1:50377]] Connected
+2025-03-12 08:40:27,633 [15] [WARN ] [GameServer] ：Client[] DataReceived Len:23
+2025-03-12 08:40:27,634 [5] [INFO ] [GameServer] ：UserLoginRequest: User:user001  Pass:1234
+2025-03-12 08:40:29,949 [35] [WARN ] [GameServer] ：Client[] DataReceived Len:8
+2025-03-12 08:40:29,952 [5] [INFO ] [GameServer] ：UserGameEnterRequest: characterID:1:瓦达西 Map:1
+2025-03-12 08:40:29,954 [5] [INFO ] [GameServer] ：CharacterEnter: Map:1 characterId:2
+2025-03-12 08:40:35,378 [35] [WARN ] [GameServer] ：Client[] DataReceived Len:13
+2025-03-12 08:40:35,379 [5] [INFO ] [GameServer] ：OnItemEquip : character:2 : Slot:0 : Item:1001 : Equip:True
+2025-03-12 08:40:39,057 [34] [WARN ] [GameServer] ：Client[] DataReceived Len:11
+2025-03-12 08:40:39,060 [5] [INFO ] [GameServer] ：OnItemEquip : character:2 : Slot:0 : Item:1001 : Equip:False
+2025-03-12 08:40:49,791 [35] [INFO ] [GameServer] ：CharacterLeave: Map:1 characterId:2
+2025-03-12 08:40:49,791 [35] [WARN ] [GameServer] ：Client[] Disconnected
+2025-03-12 08:42:10,928 [35] [WARN ] [GameServer] ：Client[127.0.0.1:50403]] Connected
+2025-03-12 08:42:10,995 [35] [WARN ] [GameServer] ：Client[] DataReceived Len:23
+2025-03-12 08:42:10,996 [5] [INFO ] [GameServer] ：UserLoginRequest: User:user001  Pass:1234
+2025-03-12 08:42:13,276 [35] [WARN ] [GameServer] ：Client[] DataReceived Len:8
+2025-03-12 08:42:13,277 [5] [INFO ] [GameServer] ：UserGameEnterRequest: characterID:1:瓦达西 Map:1
+2025-03-12 08:42:13,278 [5] [INFO ] [GameServer] ：CharacterEnter: Map:1 characterId:3
+2025-03-12 08:42:30,087 [35] [INFO ] [GameServer] ：CharacterLeave: Map:1 characterId:3
+2025-03-12 08:42:30,088 [35] [WARN ] [GameServer] ：Client[] Disconnected
+2025-03-12 08:44:44,101 [35] [WARN ] [GameServer] ：Client[127.0.0.1:50442]] Connected
+2025-03-12 08:44:44,429 [35] [WARN ] [GameServer] ：Client[] DataReceived Len:23
+2025-03-12 08:44:44,430 [5] [INFO ] [GameServer] ：UserLoginRequest: User:user001  Pass:1234
+2025-03-12 08:44:47,205 [45] [WARN ] [GameServer] ：Client[] DataReceived Len:8
+2025-03-12 08:44:47,206 [5] [INFO ] [GameServer] ：UserGameEnterRequest: characterID:1:瓦达西 Map:1
+2025-03-12 08:44:47,206 [5] [INFO ] [GameServer] ：CharacterEnter: Map:1 characterId:4
+2025-03-12 08:49:57,841 [45] [INFO ] [GameServer] ：CharacterLeave: Map:1 characterId:4
+2025-03-12 08:49:57,842 [45] [WARN ] [GameServer] ：Client[] Disconnected
+2025-03-12 08:50:11,332 [57] [WARN ] [GameServer] ：Client[127.0.0.1:50511]] Connected
+2025-03-12 08:50:11,444 [57] [WARN ] [GameServer] ：Client[] DataReceived Len:23
+2025-03-12 08:50:11,444 [5] [INFO ] [GameServer] ：UserLoginRequest: User:user001  Pass:1234
+2025-03-12 08:50:13,553 [57] [WARN ] [GameServer] ：Client[] DataReceived Len:8
+2025-03-12 08:50:13,556 [5] [INFO ] [GameServer] ：UserGameEnterRequest: characterID:1:瓦达西 Map:1
+2025-03-12 08:50:13,558 [5] [INFO ] [GameServer] ：CharacterEnter: Map:1 characterId:5
+2025-03-12 08:50:26,166 [57] [INFO ] [GameServer] ：CharacterLeave: Map:1 characterId:5
+2025-03-12 08:50:26,166 [57] [WARN ] [GameServer] ：Client[] Disconnected
+2025-03-12 08:52:25,156 [57] [WARN ] [GameServer] ：Client[127.0.0.1:50536]] Connected
+2025-03-12 08:52:25,248 [57] [WARN ] [GameServer] ：Client[] DataReceived Len:23
+2025-03-12 08:52:25,249 [5] [INFO ] [GameServer] ：UserLoginRequest: User:user001  Pass:1234
+2025-03-12 08:52:27,329 [63] [WARN ] [GameServer] ：Client[] DataReceived Len:8
+2025-03-12 08:52:27,330 [5] [INFO ] [GameServer] ：UserGameEnterRequest: characterID:1:瓦达西 Map:1
+2025-03-12 08:52:27,331 [5] [INFO ] [GameServer] ：CharacterEnter: Map:1 characterId:6
+2025-03-12 08:52:36,076 [63] [INFO ] [GameServer] ：CharacterLeave: Map:1 characterId:6
+2025-03-12 08:52:36,077 [63] [WARN ] [GameServer] ：Client[] Disconnected
+2025-03-12 08:53:14,158 [63] [WARN ] [GameServer] ：Client[127.0.0.1:50543]] Connected
+2025-03-12 08:53:14,567 [63] [WARN ] [GameServer] ：Client[] DataReceived Len:23
+2025-03-12 08:53:14,569 [5] [INFO ] [GameServer] ：UserLoginRequest: User:user001  Pass:1234
+2025-03-12 08:53:17,011 [65] [WARN ] [GameServer] ：Client[] DataReceived Len:8
+2025-03-12 08:53:17,013 [5] [INFO ] [GameServer] ：UserGameEnterRequest: characterID:1:瓦达西 Map:1
+2025-03-12 08:53:17,014 [5] [INFO ] [GameServer] ：CharacterEnter: Map:1 characterId:7
+2025-03-12 08:58:51,396 [65] [INFO ] [GameServer] ：CharacterLeave: Map:1 characterId:7
+2025-03-12 08:58:51,396 [65] [WARN ] [GameServer] ：Client[] Disconnected
+2025-03-12 08:59:06,966 [65] [WARN ] [GameServer] ：Client[127.0.0.1:50573]] Connected
+2025-03-12 08:59:07,036 [65] [WARN ] [GameServer] ：Client[] DataReceived Len:23
+2025-03-12 08:59:07,037 [5] [INFO ] [GameServer] ：UserLoginRequest: User:user001  Pass:1234
+2025-03-12 08:59:08,674 [78] [WARN ] [GameServer] ：Client[] DataReceived Len:8
+2025-03-12 08:59:08,674 [5] [INFO ] [GameServer] ：UserGameEnterRequest: characterID:1:瓦达西 Map:1
+2025-03-12 08:59:08,676 [5] [INFO ] [GameServer] ：CharacterEnter: Map:1 characterId:8
+2025-03-12 08:59:45,066 [78] [INFO ] [GameServer] ：CharacterLeave: Map:1 characterId:8
+2025-03-12 08:59:45,067 [78] [WARN ] [GameServer] ：Client[] Disconnected
+2025-03-12 09:00:24,336 [80] [WARN ] [GameServer] ：Client[127.0.0.1:50588]] Connected
+2025-03-12 09:00:24,650 [80] [WARN ] [GameServer] ：Client[] DataReceived Len:23
+2025-03-12 09:00:24,650 [5] [INFO ] [GameServer] ：UserLoginRequest: User:user001  Pass:1234
+2025-03-12 09:00:27,111 [83] [WARN ] [GameServer] ：Client[] DataReceived Len:8
+2025-03-12 09:00:27,113 [5] [INFO ] [GameServer] ：UserGameEnterRequest: characterID:1:瓦达西 Map:1
+2025-03-12 09:00:27,114 [5] [INFO ] [GameServer] ：CharacterEnter: Map:1 characterId:9
+2025-03-12 09:01:24,844 [83] [INFO ] [GameServer] ：CharacterLeave: Map:1 characterId:9
+2025-03-12 09:01:24,844 [83] [WARN ] [GameServer] ：Client[] Disconnected
+2025-03-12 09:01:41,429 [85] [WARN ] [GameServer] ：Client[127.0.0.1:50590]] Connected
+2025-03-12 09:01:41,551 [86] [WARN ] [GameServer] ：Client[] DataReceived Len:23
+2025-03-12 09:01:41,551 [5] [INFO ] [GameServer] ：UserLoginRequest: User:user001  Pass:1234
+2025-03-12 09:01:43,527 [85] [WARN ] [GameServer] ：Client[] DataReceived Len:8
+2025-03-12 09:01:43,527 [5] [INFO ] [GameServer] ：UserGameEnterRequest: characterID:1:瓦达西 Map:1
+2025-03-12 09:01:43,528 [5] [INFO ] [GameServer] ：CharacterEnter: Map:1 characterId:10
+2025-03-12 09:02:23,949 [85] [INFO ] [GameServer] ：CharacterLeave: Map:1 characterId:10
+2025-03-12 09:02:23,949 [85] [WARN ] [GameServer] ：Client[] Disconnected
+2025-03-12 09:04:24,809 [78] [WARN ] [GameServer] ：Client[127.0.0.1:50629]] Connected
+2025-03-12 09:04:24,866 [78] [WARN ] [GameServer] ：Client[] DataReceived Len:23
+2025-03-12 09:04:24,867 [5] [INFO ] [GameServer] ：UserLoginRequest: User:user001  Pass:1234
+2025-03-12 09:04:26,940 [74] [WARN ] [GameServer] ：Client[] DataReceived Len:8
+2025-03-12 09:04:26,940 [5] [INFO ] [GameServer] ：UserGameEnterRequest: characterID:1:瓦达西 Map:1
+2025-03-12 09:04:26,941 [5] [INFO ] [GameServer] ：CharacterEnter: Map:1 characterId:11
+2025-03-12 09:04:40,760 [74] [INFO ] [GameServer] ：CharacterLeave: Map:1 characterId:11
+2025-03-12 09:04:40,761 [74] [WARN ] [GameServer] ：Client[] Disconnected
+2025-03-12 09:05:19,860 [73] [WARN ] [GameServer] ：Client[127.0.0.1:50641]] Connected
+2025-03-12 09:05:19,934 [73] [WARN ] [GameServer] ：Client[] DataReceived Len:23
+2025-03-12 09:05:19,935 [5] [INFO ] [GameServer] ：UserLoginRequest: User:user001  Pass:1234
+2025-03-12 09:05:21,918 [73] [WARN ] [GameServer] ：Client[] DataReceived Len:8
+2025-03-12 09:05:21,920 [5] [INFO ] [GameServer] ：UserGameEnterRequest: characterID:1:瓦达西 Map:1
+2025-03-12 09:05:21,921 [5] [INFO ] [GameServer] ：CharacterEnter: Map:1 characterId:12
+2025-03-12 09:08:20,668 [73] [INFO ] [GameServer] ：CharacterLeave: Map:1 characterId:12
+2025-03-12 09:08:20,670 [73] [WARN ] [GameServer] ：Client[] Disconnected
+2025-03-12 09:08:58,500 [65] [WARN ] [GameServer] ：Client[127.0.0.1:50647]] Connected
+2025-03-12 09:08:58,633 [65] [WARN ] [GameServer] ：Client[] DataReceived Len:23
+2025-03-12 09:08:58,633 [5] [INFO ] [GameServer] ：UserLoginRequest: User:user001  Pass:1234
+2025-03-12 09:09:00,339 [63] [WARN ] [GameServer] ：Client[] DataReceived Len:8
+2025-03-12 09:09:00,341 [5] [INFO ] [GameServer] ：UserGameEnterRequest: characterID:1:瓦达西 Map:1
+2025-03-12 09:09:00,343 [5] [INFO ] [GameServer] ：CharacterEnter: Map:1 characterId:13
+2025-03-12 09:09:22,943 [63] [WARN ] [GameServer] ：Client[] DataReceived Len:13
+2025-03-12 09:09:22,945 [5] [INFO ] [GameServer] ：OnItemEquip : character:13 : Slot:0 : Item:1001 : Equip:True
+2025-03-12 09:09:24,778 [63] [WARN ] [GameServer] ：Client[] DataReceived Len:15
+2025-03-12 09:09:24,780 [5] [INFO ] [GameServer] ：OnItemEquip : character:13 : Slot:1 : Item:1002 : Equip:True
+2025-03-12 09:09:26,563 [63] [WARN ] [GameServer] ：Client[] DataReceived Len:11
+2025-03-12 09:09:26,564 [5] [INFO ] [GameServer] ：OnItemEquip : character:13 : Slot:0 : Item:1001 : Equip:False
+2025-03-12 09:09:27,960 [61] [WARN ] [GameServer] ：Client[] DataReceived Len:13
+2025-03-12 09:09:27,961 [5] [INFO ] [GameServer] ：OnItemEquip : character:13 : Slot:1 : Item:1002 : Equip:False
+2025-03-12 09:09:52,132 [61] [WARN ] [GameServer] ：Client[] DataReceived Len:12
+2025-03-12 09:09:52,145 [5] [INFO ] [GameServer] ：OnItemBuy : character:13 : shopId:2 : shopItemId:17
+2025-03-12 09:09:52,150 [5] [INFO ] [GameServer] ：BugItem : character:13 : itemId:1005 : Count:1 : Price:600 : Status:1
+2025-03-12 09:09:52,155 [5] [INFO ] [GameServer] ：[1]AddItem[ID:1005,Count:1] addCount:1
+2025-03-12 09:09:55,738 [61] [WARN ] [GameServer] ：Client[] DataReceived Len:12
+2025-03-12 09:09:55,739 [5] [INFO ] [GameServer] ：OnItemBuy : character:13 : shopId:2 : shopItemId:18
+2025-03-12 09:09:55,739 [5] [INFO ] [GameServer] ：BugItem : character:13 : itemId:1006 : Count:1 : Price:700 : Status:1
+2025-03-12 09:09:55,741 [5] [INFO ] [GameServer] ：[1]AddItem[ID:1006,Count:1] addCount:1
+2025-03-12 09:09:58,093 [59] [WARN ] [GameServer] ：Client[] DataReceived Len:12
+2025-03-12 09:09:58,093 [5] [INFO ] [GameServer] ：OnItemBuy : character:13 : shopId:2 : shopItemId:19
+2025-03-12 09:09:58,094 [5] [INFO ] [GameServer] ：BugItem : character:13 : itemId:1007 : Count:1 : Price:800 : Status:1
+2025-03-12 09:09:58,094 [5] [INFO ] [GameServer] ：[1]AddItem[ID:1007,Count:1] addCount:1
+2025-03-12 09:10:05,929 [59] [WARN ] [GameServer] ：Client[] DataReceived Len:13
+2025-03-12 09:10:05,931 [6] [INFO ] [GameServer] ：OnItemEquip : character:13 : Slot:0 : Item:1001 : Equip:True
+2025-03-12 09:10:08,129 [59] [WARN ] [GameServer] ：Client[] DataReceived Len:15
+2025-03-12 09:10:08,129 [5] [INFO ] [GameServer] ：OnItemEquip : character:13 : Slot:1 : Item:1002 : Equip:True
+2025-03-12 09:10:10,451 [59] [WARN ] [GameServer] ：Client[] DataReceived Len:15
+2025-03-12 09:10:10,452 [6] [INFO ] [GameServer] ：OnItemEquip : character:13 : Slot:4 : Item:1005 : Equip:True
+2025-03-12 09:10:13,776 [61] [WARN ] [GameServer] ：Client[] DataReceived Len:15
+2025-03-12 09:10:13,777 [5] [INFO ] [GameServer] ：OnItemEquip : character:13 : Slot:5 : Item:1006 : Equip:True
+2025-03-12 09:10:15,669 [59] [WARN ] [GameServer] ：Client[] DataReceived Len:15
+2025-03-12 09:10:15,669 [6] [INFO ] [GameServer] ：OnItemEquip : character:13 : Slot:6 : Item:1007 : Equip:True
+2025-03-12 09:11:07,258 [59] [WARN ] [GameServer] ：Client[] DataReceived Len:12
+2025-03-12 09:11:07,260 [5] [INFO ] [GameServer] ：OnItemBuy : character:13 : shopId:2 : shopItemId:15
+2025-03-12 09:11:07,261 [5] [INFO ] [GameServer] ：BugItem : character:13 : itemId:1003 : Count:1 : Price:400 : Status:1
+2025-03-12 09:11:07,262 [5] [INFO ] [GameServer] ：[1]AddItem[ID:1003,Count:1] addCount:1
+2025-03-12 09:11:09,196 [59] [WARN ] [GameServer] ：Client[] DataReceived Len:12
+2025-03-12 09:11:09,197 [5] [INFO ] [GameServer] ：OnItemBuy : character:13 : shopId:2 : shopItemId:16
+2025-03-12 09:11:09,198 [5] [INFO ] [GameServer] ：BugItem : character:13 : itemId:1004 : Count:1 : Price:500 : Status:1
+2025-03-12 09:11:09,198 [5] [INFO ] [GameServer] ：[1]AddItem[ID:1004,Count:1] addCount:1
+2025-03-12 09:11:15,035 [55] [WARN ] [GameServer] ：Client[] DataReceived Len:15
+2025-03-12 09:11:15,036 [6] [INFO ] [GameServer] ：OnItemEquip : character:13 : Slot:2 : Item:1003 : Equip:True
+2025-03-12 09:11:17,205 [55] [WARN ] [GameServer] ：Client[] DataReceived Len:15
+2025-03-12 09:11:17,206 [5] [INFO ] [GameServer] ：OnItemEquip : character:13 : Slot:3 : Item:1004 : Equip:True
+2025-03-12 09:11:22,144 [59] [INFO ] [GameServer] ：CharacterLeave: Map:1 characterId:13
+2025-03-12 09:11:22,144 [59] [WARN ] [GameServer] ：Client[] Disconnected

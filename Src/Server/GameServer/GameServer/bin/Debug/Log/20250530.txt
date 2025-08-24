@@ -1,0 +1,281 @@
+
+2025-05-30 23:17:24,837 [1] [INFO ] [GameServer] ：Game Server Init
+2025-05-30 23:17:25,070 [1] [INFO ] [GameServer] ：DataManager > DataManager()
+2025-05-30 23:17:25,365 [1] [INFO ] [GameServer] ：MapManager.Init > Map:1:布林镇
+2025-05-30 23:17:25,367 [1] [INFO ] [GameServer] ：MapManager.Init > Map:2:落日森林
+2025-05-30 23:17:25,367 [1] [INFO ] [GameServer] ：MapManager.Init > Map:3:野外2
+2025-05-30 23:17:25,368 [1] [INFO ] [GameServer] ：MapManager.Init > Map:4:落日空间
+2025-05-30 23:45:37,446 [1] [INFO ] [GameServer] ：Game Server Init
+2025-05-30 23:45:37,742 [1] [INFO ] [GameServer] ：DataManager > DataManager()
+2025-05-30 23:45:38,201 [1] [INFO ] [GameServer] ：MapManager.Init > Map:1:布林镇
+2025-05-30 23:45:38,203 [1] [INFO ] [GameServer] ：MapManager.Init > Map:2:落日森林
+2025-05-30 23:45:38,204 [1] [INFO ] [GameServer] ：MapManager.Init > Map:3:野外2
+2025-05-30 23:45:38,204 [1] [INFO ] [GameServer] ：MapManager.Init > Map:4:落日空间
+2025-05-30 23:45:39,970 [1] [WARN ] [GameServer] ：Starting Listener...
+2025-05-30 23:45:40,006 [8] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-05-30 23:45:40,007 [13] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-05-30 23:45:40,007 [10] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-05-30 23:45:40,008 [14] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-05-30 23:45:40,008 [11] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-05-30 23:45:40,008 [7] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-05-30 23:45:40,009 [12] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-05-30 23:45:40,009 [9] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-05-30 23:45:40,084 [1] [WARN ] [GameServer] ：NetService Started
+2025-05-30 23:46:09,439 [3] [WARN ] [GameServer] ：Client[127.0.0.1:63625]] Connected
+2025-05-30 23:46:09,512 [3] [WARN ] [GameServer] ：Client[] DataReceived Len:23
+2025-05-30 23:46:09,658 [7] [INFO ] [GameServer] ：UserRegisterRequest: User:user001  Pass:1234
+2025-05-30 23:46:41,298 [6] [INFO ] [GameServer] ：Map[2]Spawn[1:Mon:2,Lv:1] At Point
+2025-05-30 23:46:41,302 [6] [INFO ] [GameServer] ：MonsterEnter: Map:2 monsterId:1
+2025-05-30 23:46:41,302 [6] [INFO ] [GameServer] ：Map[2]Spawn[2:Mon:2,Lv:1] At Point
+2025-05-30 23:46:41,302 [6] [INFO ] [GameServer] ：MonsterEnter: Map:2 monsterId:2
+2025-05-30 23:46:41,302 [6] [INFO ] [GameServer] ：Map[2]Spawn[3:Mon:2,Lv:1] At Point
+2025-05-30 23:46:41,302 [6] [INFO ] [GameServer] ：MonsterEnter: Map:2 monsterId:3
+2025-05-30 23:46:41,302 [6] [INFO ] [GameServer] ：Map[2]Spawn[4:Mon:2,Lv:1] At Point
+2025-05-30 23:46:41,303 [6] [INFO ] [GameServer] ：MonsterEnter: Map:2 monsterId:4
+2025-05-30 23:46:41,303 [6] [INFO ] [GameServer] ：Map[2]Spawn[5:Mon:2,Lv:1] At Point
+2025-05-30 23:46:41,303 [6] [INFO ] [GameServer] ：MonsterEnter: Map:2 monsterId:5
+2025-05-30 23:46:41,303 [6] [INFO ] [GameServer] ：Map[2]Spawn[6:Mon:2,Lv:1] At Point
+2025-05-30 23:46:41,303 [6] [INFO ] [GameServer] ：MonsterEnter: Map:2 monsterId:6
+2025-05-30 23:46:41,303 [6] [INFO ] [GameServer] ：Map[2]Spawn[7:Mon:2,Lv:1] At Point
+2025-05-30 23:46:41,303 [6] [INFO ] [GameServer] ：MonsterEnter: Map:2 monsterId:7
+2025-05-30 23:46:41,304 [6] [INFO ] [GameServer] ：Map[2]Spawn[8:Mon:2,Lv:1] At Point
+2025-05-30 23:46:41,304 [6] [INFO ] [GameServer] ：MonsterEnter: Map:2 monsterId:8
+2025-05-30 23:46:41,304 [6] [INFO ] [GameServer] ：Map[3]Spawn[1:Mon:3,Lv:1] At Point
+2025-05-30 23:46:41,304 [6] [INFO ] [GameServer] ：MonsterEnter: Map:3 monsterId:9
+2025-05-30 23:46:41,304 [6] [INFO ] [GameServer] ：Map[3]Spawn[2:Mon:3,Lv:1] At Point
+2025-05-30 23:46:41,304 [6] [INFO ] [GameServer] ：MonsterEnter: Map:3 monsterId:10
+2025-05-30 23:46:41,304 [6] [INFO ] [GameServer] ：Map[3]Spawn[3:Mon:3,Lv:1] At Point
+2025-05-30 23:46:41,304 [6] [INFO ] [GameServer] ：MonsterEnter: Map:3 monsterId:11
+2025-05-30 23:46:41,305 [6] [INFO ] [GameServer] ：Map[3]Spawn[4:Mon:3,Lv:1] At Point
+2025-05-30 23:46:41,305 [6] [INFO ] [GameServer] ：MonsterEnter: Map:3 monsterId:12
+2025-05-30 23:46:47,269 [4] [WARN ] [GameServer] ：Client[] Disconnected
+2025-05-30 23:47:31,083 [4] [WARN ] [GameServer] ：Client[127.0.0.1:63684]] Connected
+2025-05-30 23:47:31,145 [4] [WARN ] [GameServer] ：Client[] DataReceived Len:23
+2025-05-30 23:47:31,149 [7] [INFO ] [GameServer] ：UserLoginRequest: User:user001  Pass:1234
+2025-05-30 23:47:42,308 [4] [WARN ] [GameServer] ：Client[] DataReceived Len:21
+2025-05-30 23:47:42,314 [7] [INFO ] [GameServer] ：UserCreateCharacterRequest: Name:瓦达西  Class:Warrior
+2025-05-30 23:47:49,434 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:8
+2025-05-30 23:47:49,447 [7] [INFO ] [GameServer] ：UserGameEnterRequest: characterID:1:瓦达西 Map:1
+2025-05-30 23:47:49,448 [7] [INFO ] [GameServer] ：PostProcess > Character : characterID1:瓦达西
+2025-05-30 23:47:49,464 [7] [INFO ] [GameServer] ：CharacterEnter: Map:1 characterId:1
+2025-05-30 23:47:49,467 [7] [INFO ] [GameServer] ：PostProcess > Character : characterID1:瓦达西
+2025-05-30 23:47:52,302 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:36
+2025-05-30 23:47:52,313 [8] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:MoveFwd Entity:(13:pos:(5000,4000,820),dir:(100,0,0),spd:300
+2025-05-30 23:47:52,696 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:33
+2025-05-30 23:47:52,697 [9] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:Idle Entity:(13:pos:(5120,4000,820),dir:(100,0,0),spd:0
+2025-05-30 23:47:52,847 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:36
+2025-05-30 23:47:52,848 [10] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:MoveFwd Entity:(13:pos:(5120,4000,820),dir:(100,0,0),spd:300
+2025-05-30 23:47:52,986 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:33
+2025-05-30 23:47:52,989 [11] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:Idle Entity:(13:pos:(5160,4000,820),dir:(100,0,0),spd:0
+2025-05-30 23:47:53,092 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:42
+2025-05-30 23:47:53,096 [12] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:None Entity:(13:pos:(5160,4000,820),dir:(98,-18,0),spd:0
+2025-05-30 23:47:53,210 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:47
+2025-05-30 23:47:53,212 [13] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:MoveFwd Entity:(13:pos:(5160,4000,820),dir:(98,-18,0),spd:300
+2025-05-30 23:47:53,256 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:45
+2025-05-30 23:47:53,257 [14] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:None Entity:(13:pos:(5180,3996,820),dir:(94,-35,0),spd:300
+2025-05-30 23:47:53,339 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:45
+2025-05-30 23:47:53,345 [7] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:None Entity:(13:pos:(5154,3993,800),dir:(94,-35,0),spd:300
+2025-05-30 23:47:53,384 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:45
+2025-05-30 23:47:53,385 [8] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:None Entity:(13:pos:(5164,3989,800),dir:(85,-52,0),spd:300
+2025-05-30 23:47:53,450 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:44
+2025-05-30 23:47:53,450 [9] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:Idle Entity:(13:pos:(5180,3977,800),dir:(75,-66,0),spd:0
+2025-05-30 23:47:53,498 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:45
+2025-05-30 23:47:53,500 [10] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:None Entity:(13:pos:(5180,3977,800),dir:(75,-66,0),spd:300
+2025-05-30 23:47:53,548 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:47
+2025-05-30 23:47:53,551 [11] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:MoveFwd Entity:(13:pos:(5196,3965,800),dir:(62,-78,0),spd:300
+2025-05-30 23:47:53,601 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:42
+2025-05-30 23:47:53,601 [12] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:None Entity:(13:pos:(5208,3949,800),dir:(47,-88,0),spd:0
+2025-05-30 23:47:53,666 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:44
+2025-05-30 23:47:53,667 [13] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:Idle Entity:(13:pos:(5208,3949,800),dir:(47,-88,0),spd:0
+2025-05-30 23:47:53,709 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:45
+2025-05-30 23:47:53,715 [14] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:None Entity:(13:pos:(5212,3941,800),dir:(28,-96,0),spd:300
+2025-05-30 23:47:53,767 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:47
+2025-05-30 23:47:53,775 [7] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:MoveFwd Entity:(13:pos:(5212,3941,800),dir:(28,-96,0),spd:300
+2025-05-30 23:47:53,831 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:42
+2025-05-30 23:47:53,831 [8] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:None Entity:(13:pos:(5218,3911,800),dir:(8,-100,0),spd:0
+2025-05-30 23:47:53,886 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:56
+2025-05-30 23:47:53,887 [9] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:Idle Entity:(13:pos:(5218,3906,800),dir:(-10,-100,0),spd:300
+2025-05-30 23:47:53,953 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:54
+2025-05-30 23:47:53,953 [10] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:None Entity:(13:pos:(5218,3906,800),dir:(-10,-100,0),spd:300
+2025-05-30 23:47:54,019 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:56
+2025-05-30 23:47:54,021 [11] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:MoveFwd Entity:(13:pos:(5212,3876,800),dir:(-30,-95,0),spd:300
+2025-05-30 23:47:54,069 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:51
+2025-05-30 23:47:54,070 [12] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:None Entity:(13:pos:(5208,3866,800),dir:(-30,-95,0),spd:0
+2025-05-30 23:47:54,113 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:51
+2025-05-30 23:47:54,117 [13] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:None Entity:(13:pos:(5208,3866,800),dir:(-47,-88,0),spd:0
+2025-05-30 23:47:54,165 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:53
+2025-05-30 23:47:54,169 [14] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:Idle Entity:(13:pos:(5208,3866,800),dir:(-47,-88,0),spd:0
+2025-05-30 23:47:54,228 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:51
+2025-05-30 23:47:54,228 [7] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:None Entity:(13:pos:(5208,3866,800),dir:(-47,-88,0),spd:0
+2025-05-30 23:48:17,695 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:56
+2025-05-30 23:48:17,697 [7] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:MoveFwd Entity:(13:pos:(5208,3866,800),dir:(-47,-88,0),spd:300
+2025-05-30 23:48:17,844 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:53
+2025-05-30 23:48:17,845 [8] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:Idle Entity:(13:pos:(5190,3830,800),dir:(-47,-88,0),spd:0
+2025-05-30 23:48:17,910 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:56
+2025-05-30 23:48:17,910 [9] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:MoveFwd Entity:(13:pos:(5190,3830,800),dir:(-47,-88,0),spd:300
+2025-05-30 23:48:18,027 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:53
+2025-05-30 23:48:18,028 [10] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:Idle Entity:(13:pos:(5176,3802,800),dir:(-47,-88,0),spd:0
+2025-05-30 23:48:18,089 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:56
+2025-05-30 23:48:18,090 [11] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:MoveFwd Entity:(13:pos:(5176,3802,800),dir:(-47,-88,0),spd:300
+2025-05-30 23:48:18,181 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:54
+2025-05-30 23:48:18,183 [12] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:None Entity:(13:pos:(5163,3828,800),dir:(-47,-88,0),spd:300
+2025-05-30 23:48:18,250 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:53
+2025-05-30 23:48:18,253 [13] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:Idle Entity:(13:pos:(5157,3816,800),dir:(-47,-88,0),spd:0
+2025-05-30 23:48:18,485 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:51
+2025-05-30 23:48:18,486 [14] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:None Entity:(13:pos:(5157,3816,800),dir:(-62,-78,0),spd:0
+2025-05-30 23:48:18,630 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:56
+2025-05-30 23:48:18,634 [7] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:MoveFwd Entity:(13:pos:(5157,3816,800),dir:(-62,-78,0),spd:300
+2025-05-30 23:48:18,720 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:54
+2025-05-30 23:48:18,720 [8] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:None Entity:(13:pos:(5139,3792,800),dir:(-75,-66,0),spd:300
+2025-05-30 23:48:18,800 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:53
+2025-05-30 23:48:18,801 [9] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:Idle Entity:(13:pos:(5119,3777,800),dir:(-75,-66,0),spd:0
+2025-05-30 23:48:19,089 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:56
+2025-05-30 23:48:19,096 [10] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:MoveFwd Entity:(13:pos:(5119,3777,800),dir:(-75,-66,0),spd:300
+2025-05-30 23:48:19,255 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:54
+2025-05-30 23:48:19,256 [7] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:None Entity:(13:pos:(5120,3783,800),dir:(-75,-66,0),spd:300
+2025-05-30 23:48:19,391 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:54
+2025-05-30 23:48:19,396 [8] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:None Entity:(13:pos:(5088,3759,800),dir:(-86,-52,0),spd:300
+2025-05-30 23:48:20,061 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:54
+2025-05-30 23:48:20,062 [9] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:None Entity:(13:pos:(4917,3688,803),dir:(-86,-52,0),spd:300
+2025-05-30 23:48:20,886 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:54
+2025-05-30 23:48:20,889 [10] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:None Entity:(13:pos:(4693,3584,805),dir:(-86,-52,0),spd:300
+2025-05-30 23:48:21,662 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:54
+2025-05-30 23:48:21,662 [11] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:None Entity:(13:pos:(4481,3485,819),dir:(-86,-52,0),spd:300
+2025-05-30 23:48:22,203 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:53
+2025-05-30 23:48:22,203 [12] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:Idle Entity:(13:pos:(4353,3389,819),dir:(-86,-52,0),spd:0
+2025-05-30 23:48:22,332 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:51
+2025-05-30 23:48:22,333 [13] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:None Entity:(13:pos:(4305,3403,807),dir:(-86,-52,0),spd:0
+2025-05-30 23:48:22,804 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:56
+2025-05-30 23:48:22,807 [14] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:MoveFwd Entity:(13:pos:(4305,3403,807),dir:(-86,-52,0),spd:300
+2025-05-30 23:48:22,994 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:54
+2025-05-30 23:48:22,995 [7] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:None Entity:(13:pos:(4253,3364,807),dir:(-75,-66,0),spd:300
+2025-05-30 23:48:23,101 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:54
+2025-05-30 23:48:23,102 [8] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:None Entity:(13:pos:(4229,3346,807),dir:(-60,-80,0),spd:300
+2025-05-30 23:48:23,205 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:54
+2025-05-30 23:48:23,206 [9] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:None Entity:(13:pos:(4211,3322,807),dir:(-42,-91,0),spd:300
+2025-05-30 23:48:23,315 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:54
+2025-05-30 23:48:23,315 [10] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:None Entity:(13:pos:(4199,3292,807),dir:(-23,-97,0),spd:300
+2025-05-30 23:48:23,397 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:54
+2025-05-30 23:48:23,400 [11] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:None Entity:(13:pos:(4194,3267,807),dir:(-5,-100,0),spd:300
+2025-05-30 23:48:23,518 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:45
+2025-05-30 23:48:23,518 [12] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:None Entity:(13:pos:(4194,3237,807),dir:(16,-99,0),spd:300
+2025-05-30 23:48:23,617 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:45
+2025-05-30 23:48:23,618 [13] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:None Entity:(13:pos:(4200,3207,807),dir:(36,-93,0),spd:300
+2025-05-30 23:48:23,691 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:45
+2025-05-30 23:48:23,691 [14] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:None Entity:(13:pos:(4212,3177,807),dir:(54,-84,0),spd:300
+2025-05-30 23:48:23,756 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:45
+2025-05-30 23:48:23,757 [7] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:None Entity:(13:pos:(4227,3157,807),dir:(68,-73,0),spd:300
+2025-05-30 23:48:23,890 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:45
+2025-05-30 23:48:23,932 [8] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:None Entity:(13:pos:(4245,3133,807),dir:(82,-57,0),spd:300
+2025-05-30 23:48:23,981 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:45
+2025-05-30 23:48:24,000 [9] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:None Entity:(13:pos:(4269,3115,807),dir:(92,-39,0),spd:300
+2025-05-30 23:48:24,106 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:45
+2025-05-30 23:48:24,123 [10] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:None Entity:(13:pos:(4299,3103,807),dir:(98,-19,0),spd:300
+2025-05-30 23:48:24,194 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:36
+2025-05-30 23:48:24,207 [11] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:None Entity:(13:pos:(4329,3097,807),dir:(100,2,0),spd:300
+2025-05-30 23:48:24,257 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:36
+2025-05-30 23:48:24,276 [12] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:None Entity:(13:pos:(4359,3097,807),dir:(97,22,0),spd:300
+2025-05-30 23:48:24,383 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:36
+2025-05-30 23:48:24,397 [13] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:None Entity:(13:pos:(4384,3102,807),dir:(92,39,0),spd:300
+2025-05-30 23:48:24,440 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:36
+2025-05-30 23:48:24,441 [14] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:None Entity:(13:pos:(4414,3114,807),dir:(82,57,0),spd:300
+2025-05-30 23:48:24,630 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:36
+2025-05-30 23:48:24,631 [7] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:None Entity:(13:pos:(4450,3141,807),dir:(70,71,0),spd:300
+2025-05-30 23:48:24,815 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:36
+2025-05-30 23:48:24,817 [8] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:None Entity:(13:pos:(4447,3187,802),dir:(70,71,0),spd:300
+2025-05-30 23:48:25,310 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:36
+2025-05-30 23:48:25,314 [9] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:None Entity:(13:pos:(4534,3274,800),dir:(70,71,0),spd:300
+2025-05-30 23:48:25,609 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:36
+2025-05-30 23:48:25,610 [10] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:None Entity:(13:pos:(4602,3342,800),dir:(56,83,0),spd:300
+2025-05-30 23:48:25,733 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:36
+2025-05-30 23:48:25,734 [11] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:None Entity:(13:pos:(4623,3370,800),dir:(38,92,0),spd:300
+2025-05-30 23:48:25,810 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:36
+2025-05-30 23:48:25,812 [12] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:None Entity:(13:pos:(4635,3400,800),dir:(20,98,0),spd:300
+2025-05-30 23:48:25,962 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:36
+2025-05-30 23:48:25,964 [13] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:None Entity:(13:pos:(4644,3445,800),dir:(2,100,0),spd:300
+2025-05-30 23:48:26,620 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:36
+2025-05-30 23:48:26,622 [14] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:None Entity:(13:pos:(4644,3640,800),dir:(22,98,0),spd:300
+2025-05-30 23:48:26,718 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:36
+2025-05-30 23:48:26,720 [7] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:None Entity:(13:pos:(4650,3670,800),dir:(40,91,0),spd:300
+2025-05-30 23:48:26,840 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:36
+2025-05-30 23:48:26,841 [8] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:None Entity:(13:pos:(4664,3705,800),dir:(56,83,0),spd:300
+2025-05-30 23:48:27,724 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:36
+2025-05-30 23:48:27,727 [9] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:None Entity:(13:pos:(4820,3913,800),dir:(41,91,0),spd:300
+2025-05-30 23:48:28,153 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:35
+2025-05-30 23:48:28,155 [10] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:Idle Entity:(13:pos:(4872,4043,800),dir:(41,91,0),spd:0
+2025-05-30 23:48:28,694 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:38
+2025-05-30 23:48:28,695 [11] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:MoveFwd Entity:(13:pos:(4872,4043,800),dir:(41,91,0),spd:300
+2025-05-30 23:48:28,757 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:36
+2025-05-30 23:48:28,758 [12] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:None Entity:(13:pos:(4842,4010,805),dir:(41,91,0),spd:300
+2025-05-30 23:48:28,969 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:36
+2025-05-30 23:48:28,971 [13] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:None Entity:(13:pos:(4868,4075,805),dir:(23,97,0),spd:300
+2025-05-30 23:48:29,033 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:36
+2025-05-30 23:48:29,034 [14] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:None Entity:(13:pos:(4843,4042,805),dir:(23,97,0),spd:300
+2025-05-30 23:48:29,571 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:36
+2025-05-30 23:48:29,573 [7] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:None Entity:(13:pos:(4877,4212,805),dir:(6,100,0),spd:300
+2025-05-30 23:48:34,497 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:35
+2025-05-30 23:48:34,498 [7] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:Idle Entity:(13:pos:(4877,5692,805),dir:(6,100,0),spd:0
+2025-05-30 23:48:34,655 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:33
+2025-05-30 23:48:34,657 [8] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:None Entity:(13:pos:(4914,5727,800),dir:(6,100,0),spd:0
+2025-05-30 23:48:35,905 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:38
+2025-05-30 23:48:35,906 [9] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:MoveFwd Entity:(13:pos:(4914,5727,800),dir:(6,100,0),spd:300
+2025-05-30 23:48:36,036 [15] [WARN ] [GameServer] ：Client[] DataReceived Len:36
+2025-05-30 23:48:36,039 [7] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:None Entity:(13:pos:(4914,5767,800),dir:(26,97,0),spd:300
+2025-05-30 23:48:36,117 [15] [WARN ] [GameServer] ：Client[] DataReceived Len:36
+2025-05-30 23:48:36,117 [8] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:None Entity:(13:pos:(4920,5797,800),dir:(44,90,0),spd:300
+2025-05-30 23:48:36,200 [15] [WARN ] [GameServer] ：Client[] DataReceived Len:36
+2025-05-30 23:48:36,200 [9] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:None Entity:(13:pos:(4930,5822,800),dir:(59,81,0),spd:300
+2025-05-30 23:48:36,298 [15] [WARN ] [GameServer] ：Client[] DataReceived Len:36
+2025-05-30 23:48:36,300 [10] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:None Entity:(13:pos:(4945,5842,800),dir:(72,69,0),spd:300
+2025-05-30 23:48:36,421 [15] [WARN ] [GameServer] ：Client[] DataReceived Len:36
+2025-05-30 23:48:36,422 [11] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:None Entity:(13:pos:(4969,5860,800),dir:(85,53,0),spd:300
+2025-05-30 23:48:36,474 [15] [WARN ] [GameServer] ：Client[] DataReceived Len:36
+2025-05-30 23:48:36,475 [12] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:None Entity:(13:pos:(4989,5875,800),dir:(93,37,0),spd:300
+2025-05-30 23:48:36,584 [15] [WARN ] [GameServer] ：Client[] DataReceived Len:36
+2025-05-30 23:48:36,585 [13] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:None Entity:(13:pos:(5019,5887,800),dir:(99,17,0),spd:300
+2025-05-30 23:48:36,679 [15] [WARN ] [GameServer] ：Client[] DataReceived Len:45
+2025-05-30 23:48:36,680 [14] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:None Entity:(13:pos:(5049,5893,800),dir:(100,-4,0),spd:300
+2025-05-30 23:48:36,760 [15] [WARN ] [GameServer] ：Client[] DataReceived Len:45
+2025-05-30 23:48:36,763 [7] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:None Entity:(13:pos:(5079,5893,800),dir:(97,-24,0),spd:300
+2025-05-30 23:48:36,846 [15] [WARN ] [GameServer] ：Client[] DataReceived Len:45
+2025-05-30 23:48:36,848 [8] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:None Entity:(13:pos:(5038,5871,800),dir:(97,-24,0),spd:300
+2025-05-30 23:48:36,902 [15] [WARN ] [GameServer] ：Client[] DataReceived Len:45
+2025-05-30 23:48:36,904 [9] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:None Entity:(13:pos:(5058,5867,800),dir:(91,-41,0),spd:300
+2025-05-30 23:48:36,964 [15] [WARN ] [GameServer] ：Client[] DataReceived Len:45
+2025-05-30 23:48:36,965 [10] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:None Entity:(13:pos:(5088,5855,800),dir:(81,-59,0),spd:300
+2025-05-30 23:48:37,052 [15] [WARN ] [GameServer] ：Client[] DataReceived Len:45
+2025-05-30 23:48:37,053 [11] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:None Entity:(13:pos:(5108,5840,800),dir:(69,-72,0),spd:300
+2025-05-30 23:48:37,163 [15] [WARN ] [GameServer] ：Client[] DataReceived Len:45
+2025-05-30 23:48:37,164 [12] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:None Entity:(13:pos:(5126,5816,800),dir:(53,-85,0),spd:300
+2025-05-30 23:48:37,229 [15] [WARN ] [GameServer] ：Client[] DataReceived Len:45
+2025-05-30 23:48:37,230 [13] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:None Entity:(13:pos:(5141,5796,800),dir:(37,-93,0),spd:300
+2025-05-30 23:48:37,358 [15] [WARN ] [GameServer] ：Client[] DataReceived Len:45
+2025-05-30 23:48:37,359 [14] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:None Entity:(13:pos:(5153,5766,800),dir:(17,-99,0),spd:300
+2025-05-30 23:48:37,427 [15] [WARN ] [GameServer] ：Client[] DataReceived Len:54
+2025-05-30 23:48:37,428 [7] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:None Entity:(13:pos:(5159,5736,800),dir:(-1,-100,0),spd:300
+2025-05-30 23:48:37,490 [15] [WARN ] [GameServer] ：Client[] DataReceived Len:54
+2025-05-30 23:48:37,492 [8] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:None Entity:(13:pos:(5130,5763,800),dir:(-1,-100,0),spd:300
+2025-05-30 23:48:37,602 [15] [WARN ] [GameServer] ：Client[] DataReceived Len:54
+2025-05-30 23:48:37,603 [9] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:None Entity:(13:pos:(5130,5723,800),dir:(-18,-98,0),spd:300
+2025-05-30 23:48:37,745 [15] [WARN ] [GameServer] ：Client[] DataReceived Len:53
+2025-05-30 23:48:37,746 [10] [INFO ] [GameServer] ：OnMapEntitySync: characterID:1:瓦达西 Entity.Id:13 Evt:Idle Entity:(13:pos:(5123,5688,800),dir:(-18,-98,0),spd:0
+2025-05-30 23:48:42,578 [15] [INFO ] [GameServer] ：CharacterLeave: characterID:1:瓦达西
+2025-05-30 23:48:42,581 [15] [INFO ] [GameServer] ：CharacterLeave: Map:1 characterId:1
+2025-05-30 23:48:42,582 [15] [INFO ] [GameServer] ：SendCharacterLeaveMap To 1:瓦达西 : Map:1 Character:1:瓦达西
+2025-05-30 23:48:42,583 [15] [WARN ] [GameServer] ：Client[] Disconnected
+2025-05-30 23:50:24,736 [1] [INFO ] [GameServer] ：Game Server Init
+2025-05-30 23:50:24,973 [1] [INFO ] [GameServer] ：DataManager > DataManager()
+2025-05-30 23:50:25,411 [1] [INFO ] [GameServer] ：MapManager.Init > Map:1:布林镇
+2025-05-30 23:50:25,413 [1] [INFO ] [GameServer] ：MapManager.Init > Map:2:落日森林
+2025-05-30 23:50:25,413 [1] [INFO ] [GameServer] ：MapManager.Init > Map:3:野外2
+2025-05-30 23:50:25,413 [1] [INFO ] [GameServer] ：MapManager.Init > Map:4:落日空间
+2025-05-30 23:50:26,858 [1] [WARN ] [GameServer] ：Starting Listener...
+2025-05-30 23:50:26,865 [6] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-05-30 23:50:26,865 [13] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-05-30 23:50:26,889 [9] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-05-30 23:50:26,921 [7] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-05-30 23:50:26,921 [11] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-05-30 23:50:26,921 [12] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-05-30 23:50:26,921 [8] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-05-30 23:50:26,949 [10] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-05-30 23:50:26,964 [1] [WARN ] [GameServer] ：NetService Started

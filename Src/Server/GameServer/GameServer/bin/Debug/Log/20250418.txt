@@ -1,0 +1,373 @@
+
+2025-04-18 09:40:01,913 [1] [INFO ] [GameServer] ：Game Server Init
+2025-04-18 09:40:02,191 [1] [INFO ] [GameServer] ：DataManager > DataManager()
+2025-04-18 09:40:02,446 [1] [INFO ] [GameServer] ：MapManager.Init > Map:1:布林镇
+2025-04-18 09:40:02,449 [1] [INFO ] [GameServer] ：MapManager.Init > Map:2:落日森林
+2025-04-18 09:40:02,449 [1] [INFO ] [GameServer] ：MapManager.Init > Map:3:野外2
+2025-04-18 09:40:02,450 [1] [INFO ] [GameServer] ：MapManager.Init > Map:4:落日空间
+2025-04-18 09:40:04,598 [1] [WARN ] [GameServer] ：Starting Listener...
+2025-04-18 09:40:04,634 [8] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-04-18 09:40:04,634 [7] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-04-18 09:40:04,635 [13] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-04-18 09:40:04,635 [12] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-04-18 09:40:04,635 [6] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-04-18 09:40:04,635 [11] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-04-18 09:40:04,636 [10] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-04-18 09:40:04,636 [9] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-04-18 09:40:04,716 [1] [WARN ] [GameServer] ：NetService Started
+2025-04-18 09:40:28,602 [3] [WARN ] [GameServer] ：Client[127.0.0.1:53600]] Connected
+2025-04-18 09:40:28,642 [3] [WARN ] [GameServer] ：Client[] DataReceived Len:23
+2025-04-18 09:40:28,745 [6] [INFO ] [GameServer] ：UserLoginRequest: User:user001  Pass:1234
+2025-04-18 09:40:31,021 [14] [WARN ] [GameServer] ：Client[] DataReceived Len:8
+2025-04-18 09:40:31,177 [6] [INFO ] [GameServer] ：UserGameEnterRequest: characterID:2:可乐 Map:1
+2025-04-18 09:40:31,179 [6] [INFO ] [GameServer] ：PostProcess > Character : characterID2:可乐
+2025-04-18 09:40:31,180 [6] [INFO ] [GameServer] ：PostProcess > Guild: characterID2:可乐 0<1744940404.59623
+2025-04-18 09:40:31,263 [6] [INFO ] [GameServer] ：CharacterEnter: Map:1 characterId:2
+2025-04-18 09:40:31,264 [6] [INFO ] [GameServer] ：PostProcess > Character : characterID2:可乐
+2025-04-18 09:40:31,264 [6] [INFO ] [GameServer] ：PostProcess > Guild: characterID2:可乐 1744940404.59623<1744940404.59623
+2025-04-18 09:40:52,625 [14] [INFO ] [GameServer] ：CharacterLeave: characterID:2:可乐
+2025-04-18 09:40:52,626 [14] [INFO ] [GameServer] ：CharacterLeave: Map:1 characterId:2
+2025-04-18 09:40:52,626 [14] [INFO ] [GameServer] ：SendCharacterLeaveMap To 2:可乐 : Map:1 Character:2:可乐
+2025-04-18 09:40:52,627 [14] [WARN ] [GameServer] ：Client[] Disconnected
+2025-04-18 09:41:05,876 [5] [INFO ] [GameServer] ：Map[2]Spawn[1:Mon:2,Lv:1] At Point
+2025-04-18 09:41:05,878 [5] [INFO ] [GameServer] ：MonsterEnter: Map:2 monsterId:2
+2025-04-18 09:41:05,878 [5] [INFO ] [GameServer] ：Map[2]Spawn[2:Mon:2,Lv:1] At Point
+2025-04-18 09:41:05,879 [5] [INFO ] [GameServer] ：MonsterEnter: Map:2 monsterId:3
+2025-04-18 09:41:05,879 [5] [INFO ] [GameServer] ：Map[2]Spawn[3:Mon:2,Lv:1] At Point
+2025-04-18 09:41:05,879 [5] [INFO ] [GameServer] ：MonsterEnter: Map:2 monsterId:4
+2025-04-18 09:41:05,879 [5] [INFO ] [GameServer] ：Map[2]Spawn[4:Mon:2,Lv:1] At Point
+2025-04-18 09:41:05,880 [5] [INFO ] [GameServer] ：MonsterEnter: Map:2 monsterId:5
+2025-04-18 09:41:05,880 [5] [INFO ] [GameServer] ：Map[2]Spawn[5:Mon:2,Lv:1] At Point
+2025-04-18 09:41:05,880 [5] [INFO ] [GameServer] ：MonsterEnter: Map:2 monsterId:6
+2025-04-18 09:41:05,880 [5] [INFO ] [GameServer] ：Map[2]Spawn[6:Mon:2,Lv:1] At Point
+2025-04-18 09:41:05,880 [5] [INFO ] [GameServer] ：MonsterEnter: Map:2 monsterId:7
+2025-04-18 09:41:05,880 [5] [INFO ] [GameServer] ：Map[2]Spawn[7:Mon:2,Lv:1] At Point
+2025-04-18 09:41:05,880 [5] [INFO ] [GameServer] ：MonsterEnter: Map:2 monsterId:8
+2025-04-18 09:41:05,880 [5] [INFO ] [GameServer] ：Map[2]Spawn[8:Mon:2,Lv:1] At Point
+2025-04-18 09:41:05,881 [5] [INFO ] [GameServer] ：MonsterEnter: Map:2 monsterId:9
+2025-04-18 09:41:05,881 [5] [INFO ] [GameServer] ：Map[3]Spawn[1:Mon:3,Lv:1] At Point
+2025-04-18 09:41:05,881 [5] [INFO ] [GameServer] ：MonsterEnter: Map:3 monsterId:10
+2025-04-18 09:41:05,881 [5] [INFO ] [GameServer] ：Map[3]Spawn[2:Mon:3,Lv:1] At Point
+2025-04-18 09:41:05,881 [5] [INFO ] [GameServer] ：MonsterEnter: Map:3 monsterId:11
+2025-04-18 09:41:05,881 [5] [INFO ] [GameServer] ：Map[3]Spawn[3:Mon:3,Lv:1] At Point
+2025-04-18 09:41:05,881 [5] [INFO ] [GameServer] ：MonsterEnter: Map:3 monsterId:12
+2025-04-18 09:41:05,881 [5] [INFO ] [GameServer] ：Map[3]Spawn[4:Mon:3,Lv:1] At Point
+2025-04-18 09:41:05,882 [5] [INFO ] [GameServer] ：MonsterEnter: Map:3 monsterId:13
+2025-04-18 09:47:19,064 [14] [WARN ] [GameServer] ：Client[127.0.0.1:53942]] Connected
+2025-04-18 09:47:19,108 [14] [WARN ] [GameServer] ：Client[] DataReceived Len:23
+2025-04-18 09:47:19,110 [6] [INFO ] [GameServer] ：UserLoginRequest: User:user001  Pass:1234
+2025-04-18 09:47:21,085 [22] [WARN ] [GameServer] ：Client[] DataReceived Len:8
+2025-04-18 09:47:21,086 [6] [INFO ] [GameServer] ：UserGameEnterRequest: characterID:2:可乐 Map:1
+2025-04-18 09:47:21,086 [6] [INFO ] [GameServer] ：PostProcess > Character : characterID2:可乐
+2025-04-18 09:47:21,086 [6] [INFO ] [GameServer] ：PostProcess > Guild: characterID2:可乐 0<1744940404.59623
+2025-04-18 09:47:21,087 [6] [INFO ] [GameServer] ：CharacterEnter: Map:1 characterId:2
+2025-04-18 09:47:21,087 [6] [INFO ] [GameServer] ：PostProcess > Character : characterID2:可乐
+2025-04-18 09:47:21,087 [6] [INFO ] [GameServer] ：PostProcess > Guild: characterID2:可乐 1744940404.59623<1744940404.59623
+2025-04-18 09:47:46,306 [22] [INFO ] [GameServer] ：CharacterLeave: characterID:2:可乐
+2025-04-18 09:47:46,308 [22] [INFO ] [GameServer] ：CharacterLeave: Map:1 characterId:2
+2025-04-18 09:47:46,308 [22] [INFO ] [GameServer] ：SendCharacterLeaveMap To 2:可乐 : Map:1 Character:2:可乐
+2025-04-18 09:47:46,308 [22] [WARN ] [GameServer] ：Client[] Disconnected
+2025-04-18 09:50:47,699 [23] [WARN ] [GameServer] ：Client[127.0.0.1:54101]] Connected
+2025-04-18 09:50:47,739 [23] [WARN ] [GameServer] ：Client[] DataReceived Len:23
+2025-04-18 09:50:47,740 [6] [INFO ] [GameServer] ：UserLoginRequest: User:user001  Pass:1234
+2025-04-18 09:50:49,905 [23] [WARN ] [GameServer] ：Client[] DataReceived Len:8
+2025-04-18 09:50:49,906 [6] [INFO ] [GameServer] ：UserGameEnterRequest: characterID:2:可乐 Map:1
+2025-04-18 09:50:49,907 [6] [INFO ] [GameServer] ：PostProcess > Character : characterID2:可乐
+2025-04-18 09:50:49,907 [6] [INFO ] [GameServer] ：PostProcess > Guild: characterID2:可乐 0<1744940404.59623
+2025-04-18 09:50:49,908 [6] [INFO ] [GameServer] ：CharacterEnter: Map:1 characterId:2
+2025-04-18 09:50:49,908 [6] [INFO ] [GameServer] ：PostProcess > Character : characterID2:可乐
+2025-04-18 09:50:49,908 [6] [INFO ] [GameServer] ：PostProcess > Guild: characterID2:可乐 1744940404.59623<1744940404.59623
+2025-04-18 09:51:14,560 [23] [INFO ] [GameServer] ：CharacterLeave: characterID:2:可乐
+2025-04-18 09:51:14,560 [23] [INFO ] [GameServer] ：CharacterLeave: Map:1 characterId:2
+2025-04-18 09:51:14,560 [23] [INFO ] [GameServer] ：SendCharacterLeaveMap To 2:可乐 : Map:1 Character:2:可乐
+2025-04-18 09:51:14,561 [23] [WARN ] [GameServer] ：Client[] Disconnected
+2025-04-18 09:53:41,429 [30] [WARN ] [GameServer] ：Client[127.0.0.1:54247]] Connected
+2025-04-18 09:53:41,473 [30] [WARN ] [GameServer] ：Client[] DataReceived Len:23
+2025-04-18 09:53:41,474 [6] [INFO ] [GameServer] ：UserLoginRequest: User:user001  Pass:1234
+2025-04-18 09:53:43,303 [37] [WARN ] [GameServer] ：Client[] DataReceived Len:8
+2025-04-18 09:53:43,304 [6] [INFO ] [GameServer] ：UserGameEnterRequest: characterID:2:可乐 Map:1
+2025-04-18 09:53:43,304 [6] [INFO ] [GameServer] ：PostProcess > Character : characterID2:可乐
+2025-04-18 09:53:43,304 [6] [INFO ] [GameServer] ：PostProcess > Guild: characterID2:可乐 0<1744940404.59623
+2025-04-18 09:53:43,305 [6] [INFO ] [GameServer] ：CharacterEnter: Map:1 characterId:2
+2025-04-18 09:53:43,305 [6] [INFO ] [GameServer] ：PostProcess > Character : characterID2:可乐
+2025-04-18 09:53:43,305 [6] [INFO ] [GameServer] ：PostProcess > Guild: characterID2:可乐 1744940404.59623<1744940404.59623
+2025-04-18 09:54:26,499 [37] [INFO ] [GameServer] ：CharacterLeave: characterID:2:可乐
+2025-04-18 09:54:26,499 [37] [INFO ] [GameServer] ：CharacterLeave: Map:1 characterId:2
+2025-04-18 09:54:26,500 [37] [INFO ] [GameServer] ：SendCharacterLeaveMap To 2:可乐 : Map:1 Character:2:可乐
+2025-04-18 09:54:26,500 [37] [WARN ] [GameServer] ：Client[] Disconnected
+2025-04-18 09:55:44,237 [37] [WARN ] [GameServer] ：Client[127.0.0.1:54351]] Connected
+2025-04-18 09:55:44,396 [37] [WARN ] [GameServer] ：Client[] DataReceived Len:23
+2025-04-18 09:55:44,397 [6] [INFO ] [GameServer] ：UserLoginRequest: User:user001  Pass:1234
+2025-04-18 09:55:46,507 [42] [WARN ] [GameServer] ：Client[] DataReceived Len:8
+2025-04-18 09:55:46,508 [6] [INFO ] [GameServer] ：UserGameEnterRequest: characterID:2:可乐 Map:1
+2025-04-18 09:55:46,508 [6] [INFO ] [GameServer] ：PostProcess > Character : characterID2:可乐
+2025-04-18 09:55:46,508 [6] [INFO ] [GameServer] ：PostProcess > Guild: characterID2:可乐 0<1744940404.59623
+2025-04-18 09:55:46,509 [6] [INFO ] [GameServer] ：CharacterEnter: Map:1 characterId:2
+2025-04-18 09:55:46,509 [6] [INFO ] [GameServer] ：PostProcess > Character : characterID2:可乐
+2025-04-18 09:55:46,509 [6] [INFO ] [GameServer] ：PostProcess > Guild: characterID2:可乐 1744940404.59623<1744940404.59623
+2025-04-18 09:56:20,224 [42] [INFO ] [GameServer] ：CharacterLeave: characterID:2:可乐
+2025-04-18 09:56:20,224 [42] [INFO ] [GameServer] ：CharacterLeave: Map:1 characterId:2
+2025-04-18 09:56:20,224 [42] [INFO ] [GameServer] ：SendCharacterLeaveMap To 2:可乐 : Map:1 Character:2:可乐
+2025-04-18 09:56:20,224 [42] [WARN ] [GameServer] ：Client[] Disconnected
+2025-04-18 09:58:33,826 [41] [WARN ] [GameServer] ：Client[127.0.0.1:54496]] Connected
+2025-04-18 09:58:33,877 [41] [WARN ] [GameServer] ：Client[] DataReceived Len:23
+2025-04-18 09:58:33,878 [6] [INFO ] [GameServer] ：UserLoginRequest: User:user001  Pass:1234
+2025-04-18 09:58:35,766 [50] [WARN ] [GameServer] ：Client[] DataReceived Len:8
+2025-04-18 09:58:35,767 [6] [INFO ] [GameServer] ：UserGameEnterRequest: characterID:2:可乐 Map:1
+2025-04-18 09:58:35,767 [6] [INFO ] [GameServer] ：PostProcess > Character : characterID2:可乐
+2025-04-18 09:58:35,768 [6] [INFO ] [GameServer] ：PostProcess > Guild: characterID2:可乐 0<1744940404.59623
+2025-04-18 09:58:35,769 [6] [INFO ] [GameServer] ：CharacterEnter: Map:1 characterId:2
+2025-04-18 09:58:35,770 [6] [INFO ] [GameServer] ：PostProcess > Character : characterID2:可乐
+2025-04-18 09:58:35,770 [6] [INFO ] [GameServer] ：PostProcess > Guild: characterID2:可乐 1744940404.59623<1744940404.59623
+2025-04-18 09:58:39,251 [50] [WARN ] [GameServer] ：Client[] DataReceived Len:44
+2025-04-18 09:58:39,267 [7] [INFO ] [GameServer] ：OnMapEntitySync: characterID:2:可乐 Entity.Id:18 Evt:MoveBack Entity:(18:pos:(5000,4000,820),dir:(100,0,0),spd:-300
+2025-04-18 09:58:39,500 [50] [WARN ] [GameServer] ：Client[] DataReceived Len:33
+2025-04-18 09:58:39,501 [8] [INFO ] [GameServer] ：OnMapEntitySync: characterID:2:可乐 Entity.Id:18 Evt:Idle Entity:(18:pos:(4925,4000,820),dir:(100,0,0),spd:0
+2025-04-18 09:58:40,349 [50] [WARN ] [GameServer] ：Client[] DataReceived Len:36
+2025-04-18 09:58:40,350 [9] [INFO ] [GameServer] ：OnMapEntitySync: characterID:2:可乐 Entity.Id:18 Evt:MoveFwd Entity:(18:pos:(4925,4000,820),dir:(100,0,0),spd:300
+2025-04-18 09:58:40,586 [50] [WARN ] [GameServer] ：Client[] DataReceived Len:33
+2025-04-18 09:58:40,586 [10] [INFO ] [GameServer] ：OnMapEntitySync: characterID:2:可乐 Entity.Id:18 Evt:Idle Entity:(18:pos:(5000,4000,820),dir:(100,0,0),spd:0
+2025-04-18 09:58:40,630 [50] [WARN ] [GameServer] ：Client[] DataReceived Len:36
+2025-04-18 09:58:40,631 [11] [INFO ] [GameServer] ：OnMapEntitySync: characterID:2:可乐 Entity.Id:18 Evt:MoveFwd Entity:(18:pos:(5000,4000,820),dir:(100,0,0),spd:300
+2025-04-18 09:58:40,933 [50] [WARN ] [GameServer] ：Client[] DataReceived Len:33
+2025-04-18 09:58:40,935 [12] [INFO ] [GameServer] ：OnMapEntitySync: characterID:2:可乐 Entity.Id:18 Evt:Idle Entity:(18:pos:(5095,4000,820),dir:(100,0,0),spd:0
+2025-04-18 09:58:41,712 [50] [WARN ] [GameServer] ：Client[] DataReceived Len:44
+2025-04-18 09:58:41,714 [13] [INFO ] [GameServer] ：OnMapEntitySync: characterID:2:可乐 Entity.Id:18 Evt:MoveBack Entity:(18:pos:(5095,4000,820),dir:(100,0,0),spd:-300
+2025-04-18 09:58:41,948 [50] [WARN ] [GameServer] ：Client[] DataReceived Len:33
+2025-04-18 09:58:41,949 [6] [INFO ] [GameServer] ：OnMapEntitySync: characterID:2:可乐 Entity.Id:18 Evt:Idle Entity:(18:pos:(5025,4000,820),dir:(100,0,0),spd:0
+2025-04-18 09:58:41,981 [50] [WARN ] [GameServer] ：Client[] DataReceived Len:36
+2025-04-18 09:58:41,982 [7] [INFO ] [GameServer] ：OnMapEntitySync: characterID:2:可乐 Entity.Id:18 Evt:MoveFwd Entity:(18:pos:(5025,4000,820),dir:(100,0,0),spd:300
+2025-04-18 09:58:42,201 [50] [WARN ] [GameServer] ：Client[] DataReceived Len:33
+2025-04-18 09:58:42,202 [8] [INFO ] [GameServer] ：OnMapEntitySync: characterID:2:可乐 Entity.Id:18 Evt:Idle Entity:(18:pos:(5095,4000,820),dir:(100,0,0),spd:0
+2025-04-18 09:58:42,251 [50] [WARN ] [GameServer] ：Client[] DataReceived Len:44
+2025-04-18 09:58:42,252 [9] [INFO ] [GameServer] ：OnMapEntitySync: characterID:2:可乐 Entity.Id:18 Evt:MoveBack Entity:(18:pos:(5095,4000,820),dir:(100,0,0),spd:-300
+2025-04-18 09:58:42,385 [50] [WARN ] [GameServer] ：Client[] DataReceived Len:33
+2025-04-18 09:58:42,387 [10] [INFO ] [GameServer] ：OnMapEntitySync: characterID:2:可乐 Entity.Id:18 Evt:Idle Entity:(18:pos:(5050,4000,820),dir:(100,0,0),spd:0
+2025-04-18 09:58:42,418 [50] [WARN ] [GameServer] ：Client[] DataReceived Len:36
+2025-04-18 09:58:42,419 [11] [INFO ] [GameServer] ：OnMapEntitySync: characterID:2:可乐 Entity.Id:18 Evt:MoveFwd Entity:(18:pos:(5050,4000,820),dir:(100,0,0),spd:300
+2025-04-18 09:58:42,557 [50] [WARN ] [GameServer] ：Client[] DataReceived Len:33
+2025-04-18 09:58:42,557 [12] [INFO ] [GameServer] ：OnMapEntitySync: characterID:2:可乐 Entity.Id:18 Evt:Idle Entity:(18:pos:(5090,4000,820),dir:(100,0,0),spd:0
+2025-04-18 09:58:42,599 [50] [WARN ] [GameServer] ：Client[] DataReceived Len:44
+2025-04-18 09:58:42,600 [13] [INFO ] [GameServer] ：OnMapEntitySync: characterID:2:可乐 Entity.Id:18 Evt:MoveBack Entity:(18:pos:(5090,4000,820),dir:(100,0,0),spd:-300
+2025-04-18 09:58:42,704 [50] [WARN ] [GameServer] ：Client[] DataReceived Len:33
+2025-04-18 09:58:42,705 [6] [INFO ] [GameServer] ：OnMapEntitySync: characterID:2:可乐 Entity.Id:18 Evt:Idle Entity:(18:pos:(5055,4000,820),dir:(100,0,0),spd:0
+2025-04-18 09:58:42,746 [50] [WARN ] [GameServer] ：Client[] DataReceived Len:36
+2025-04-18 09:58:42,748 [7] [INFO ] [GameServer] ：OnMapEntitySync: characterID:2:可乐 Entity.Id:18 Evt:MoveFwd Entity:(18:pos:(5055,4000,820),dir:(100,0,0),spd:300
+2025-04-18 09:58:42,946 [50] [WARN ] [GameServer] ：Client[] DataReceived Len:33
+2025-04-18 09:58:42,948 [8] [INFO ] [GameServer] ：OnMapEntitySync: characterID:2:可乐 Entity.Id:18 Evt:Idle Entity:(18:pos:(5120,4000,820),dir:(100,0,0),spd:0
+2025-04-18 09:58:42,979 [50] [WARN ] [GameServer] ：Client[] DataReceived Len:44
+2025-04-18 09:58:42,982 [9] [INFO ] [GameServer] ：OnMapEntitySync: characterID:2:可乐 Entity.Id:18 Evt:MoveBack Entity:(18:pos:(5120,4000,820),dir:(100,0,0),spd:-300
+2025-04-18 09:58:43,086 [50] [WARN ] [GameServer] ：Client[] DataReceived Len:33
+2025-04-18 09:58:43,088 [10] [INFO ] [GameServer] ：OnMapEntitySync: characterID:2:可乐 Entity.Id:18 Evt:Idle Entity:(18:pos:(5080,4000,820),dir:(100,0,0),spd:0
+2025-04-18 09:58:43,131 [50] [WARN ] [GameServer] ：Client[] DataReceived Len:36
+2025-04-18 09:58:43,134 [11] [INFO ] [GameServer] ：OnMapEntitySync: characterID:2:可乐 Entity.Id:18 Evt:MoveFwd Entity:(18:pos:(5080,4000,820),dir:(100,0,0),spd:300
+2025-04-18 09:58:43,513 [50] [WARN ] [GameServer] ：Client[] DataReceived Len:33
+2025-04-18 09:58:43,515 [12] [INFO ] [GameServer] ：OnMapEntitySync: characterID:2:可乐 Entity.Id:18 Evt:Idle Entity:(18:pos:(5200,4000,820),dir:(100,0,0),spd:0
+2025-04-18 09:58:43,551 [50] [WARN ] [GameServer] ：Client[] DataReceived Len:44
+2025-04-18 09:58:43,553 [13] [INFO ] [GameServer] ：OnMapEntitySync: characterID:2:可乐 Entity.Id:18 Evt:MoveBack Entity:(18:pos:(5200,4000,820),dir:(100,0,0),spd:-300
+2025-04-18 09:58:43,698 [50] [WARN ] [GameServer] ：Client[] DataReceived Len:33
+2025-04-18 09:58:43,699 [6] [INFO ] [GameServer] ：OnMapEntitySync: characterID:2:可乐 Entity.Id:18 Evt:Idle Entity:(18:pos:(5150,4000,820),dir:(100,0,0),spd:0
+2025-04-18 09:58:43,733 [50] [WARN ] [GameServer] ：Client[] DataReceived Len:36
+2025-04-18 09:58:43,733 [7] [INFO ] [GameServer] ：OnMapEntitySync: characterID:2:可乐 Entity.Id:18 Evt:MoveFwd Entity:(18:pos:(5150,4000,820),dir:(100,0,0),spd:300
+2025-04-18 09:58:43,982 [50] [WARN ] [GameServer] ：Client[] DataReceived Len:33
+2025-04-18 09:58:43,984 [8] [INFO ] [GameServer] ：OnMapEntitySync: characterID:2:可乐 Entity.Id:18 Evt:Idle Entity:(18:pos:(5230,4000,820),dir:(100,0,0),spd:0
+2025-04-18 09:58:44,027 [50] [WARN ] [GameServer] ：Client[] DataReceived Len:44
+2025-04-18 09:58:44,029 [9] [INFO ] [GameServer] ：OnMapEntitySync: characterID:2:可乐 Entity.Id:18 Evt:MoveBack Entity:(18:pos:(5230,4000,820),dir:(100,0,0),spd:-300
+2025-04-18 09:58:44,286 [50] [WARN ] [GameServer] ：Client[] DataReceived Len:33
+2025-04-18 09:58:44,287 [10] [INFO ] [GameServer] ：OnMapEntitySync: characterID:2:可乐 Entity.Id:18 Evt:Idle Entity:(18:pos:(5145,4000,820),dir:(100,0,0),spd:0
+2025-04-18 09:58:54,275 [50] [WARN ] [GameServer] ：Client[] DataReceived Len:12
+2025-04-18 09:58:54,280 [6] [INFO ] [GameServer] ：OnItemBuy : character:2 : shopId:2 : shopItemId:9
+2025-04-18 09:58:54,287 [6] [INFO ] [GameServer] ：BugItem : character:2 : itemId:1001 : Count:1 : Price:300 : Status:1
+2025-04-18 09:58:54,290 [6] [INFO ] [GameServer] ：[2]AddItem[ID:1001,Count:1] addCount:1
+2025-04-18 09:58:55,156 [6] [INFO ] [GameServer] ：PostProcess > Character : characterID2:可乐
+2025-04-18 09:58:55,157 [6] [INFO ] [GameServer] ：PostProcess > Guild: characterID2:可乐 1744940404.59623<1744940404.59623
+2025-04-18 09:59:01,664 [51] [WARN ] [GameServer] ：Client[] DataReceived Len:13
+2025-04-18 09:59:01,672 [6] [INFO ] [GameServer] ：OnItemEquip : character:2 : Slot:0 : Item:1001 : Equip:True
+2025-04-18 09:59:01,677 [6] [INFO ] [GameServer] ：PostProcess > Character : characterID2:可乐
+2025-04-18 09:59:01,679 [6] [INFO ] [GameServer] ：PostProcess > Guild: characterID2:可乐 1744940404.59623<1744940404.59623
+2025-04-18 09:59:09,975 [51] [INFO ] [GameServer] ：CharacterLeave: characterID:2:可乐
+2025-04-18 09:59:09,975 [51] [INFO ] [GameServer] ：CharacterLeave: Map:1 characterId:2
+2025-04-18 09:59:09,975 [51] [INFO ] [GameServer] ：SendCharacterLeaveMap To 2:可乐 : Map:1 Character:2:可乐
+2025-04-18 09:59:09,976 [51] [WARN ] [GameServer] ：Client[] Disconnected
+2025-04-18 10:09:11,093 [1] [INFO ] [GameServer] ：Game Server Init
+2025-04-18 10:09:11,531 [1] [INFO ] [GameServer] ：DataManager > DataManager()
+2025-04-18 10:09:12,002 [1] [INFO ] [GameServer] ：MapManager.Init > Map:1:布林镇
+2025-04-18 10:09:12,025 [1] [INFO ] [GameServer] ：MapManager.Init > Map:2:落日森林
+2025-04-18 10:09:12,031 [1] [INFO ] [GameServer] ：MapManager.Init > Map:3:野外2
+2025-04-18 10:09:12,033 [1] [INFO ] [GameServer] ：MapManager.Init > Map:4:落日空间
+2025-04-18 10:09:14,365 [1] [WARN ] [GameServer] ：Starting Listener...
+2025-04-18 10:09:14,401 [7] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-04-18 10:09:14,402 [11] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-04-18 10:09:14,402 [9] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-04-18 10:09:14,402 [14] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-04-18 10:09:14,402 [12] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-04-18 10:09:14,403 [13] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-04-18 10:09:14,403 [8] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-04-18 10:09:14,405 [10] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-04-18 10:09:14,470 [1] [WARN ] [GameServer] ：NetService Started
+2025-04-18 10:09:46,676 [4] [WARN ] [GameServer] ：Client[127.0.0.1:54903]] Connected
+2025-04-18 10:09:46,730 [4] [WARN ] [GameServer] ：Client[] DataReceived Len:23
+2025-04-18 10:09:46,840 [7] [INFO ] [GameServer] ：UserLoginRequest: User:user001  Pass:1234
+2025-04-18 10:09:49,397 [15] [WARN ] [GameServer] ：Client[] DataReceived Len:8
+2025-04-18 10:09:49,536 [7] [INFO ] [GameServer] ：UserGameEnterRequest: characterID:2:可乐 Map:1
+2025-04-18 10:09:49,538 [7] [INFO ] [GameServer] ：PostProcess > Character : characterID2:可乐
+2025-04-18 10:09:49,540 [7] [INFO ] [GameServer] ：PostProcess > Guild: characterID2:可乐 0<1744942154.36087
+2025-04-18 10:09:49,634 [7] [INFO ] [GameServer] ：CharacterEnter: Map:1 characterId:2
+2025-04-18 10:09:49,635 [7] [INFO ] [GameServer] ：PostProcess > Character : characterID2:可乐
+2025-04-18 10:09:49,635 [7] [INFO ] [GameServer] ：PostProcess > Guild: characterID2:可乐 1744942154.36087<1744942154.36087
+2025-04-18 10:10:15,617 [6] [INFO ] [GameServer] ：Map[2]Spawn[1:Mon:2,Lv:1] At Point
+2025-04-18 10:10:15,618 [6] [INFO ] [GameServer] ：MonsterEnter: Map:2 monsterId:2
+2025-04-18 10:10:15,618 [6] [INFO ] [GameServer] ：Map[2]Spawn[2:Mon:2,Lv:1] At Point
+2025-04-18 10:10:15,618 [6] [INFO ] [GameServer] ：MonsterEnter: Map:2 monsterId:3
+2025-04-18 10:10:15,618 [6] [INFO ] [GameServer] ：Map[2]Spawn[3:Mon:2,Lv:1] At Point
+2025-04-18 10:10:15,618 [6] [INFO ] [GameServer] ：MonsterEnter: Map:2 monsterId:4
+2025-04-18 10:10:15,618 [6] [INFO ] [GameServer] ：Map[2]Spawn[4:Mon:2,Lv:1] At Point
+2025-04-18 10:10:15,618 [6] [INFO ] [GameServer] ：MonsterEnter: Map:2 monsterId:5
+2025-04-18 10:10:15,618 [6] [INFO ] [GameServer] ：Map[2]Spawn[5:Mon:2,Lv:1] At Point
+2025-04-18 10:10:15,618 [6] [INFO ] [GameServer] ：MonsterEnter: Map:2 monsterId:6
+2025-04-18 10:10:15,619 [6] [INFO ] [GameServer] ：Map[2]Spawn[6:Mon:2,Lv:1] At Point
+2025-04-18 10:10:15,619 [6] [INFO ] [GameServer] ：MonsterEnter: Map:2 monsterId:7
+2025-04-18 10:10:15,619 [6] [INFO ] [GameServer] ：Map[2]Spawn[7:Mon:2,Lv:1] At Point
+2025-04-18 10:10:15,619 [6] [INFO ] [GameServer] ：MonsterEnter: Map:2 monsterId:8
+2025-04-18 10:10:15,619 [6] [INFO ] [GameServer] ：Map[2]Spawn[8:Mon:2,Lv:1] At Point
+2025-04-18 10:10:15,619 [6] [INFO ] [GameServer] ：MonsterEnter: Map:2 monsterId:9
+2025-04-18 10:10:15,619 [6] [INFO ] [GameServer] ：Map[3]Spawn[1:Mon:3,Lv:1] At Point
+2025-04-18 10:10:15,619 [6] [INFO ] [GameServer] ：MonsterEnter: Map:3 monsterId:10
+2025-04-18 10:10:15,619 [6] [INFO ] [GameServer] ：Map[3]Spawn[2:Mon:3,Lv:1] At Point
+2025-04-18 10:10:15,620 [6] [INFO ] [GameServer] ：MonsterEnter: Map:3 monsterId:11
+2025-04-18 10:10:15,620 [6] [INFO ] [GameServer] ：Map[3]Spawn[3:Mon:3,Lv:1] At Point
+2025-04-18 10:10:15,620 [6] [INFO ] [GameServer] ：MonsterEnter: Map:3 monsterId:12
+2025-04-18 10:10:15,620 [6] [INFO ] [GameServer] ：Map[3]Spawn[4:Mon:3,Lv:1] At Point
+2025-04-18 10:10:15,620 [6] [INFO ] [GameServer] ：MonsterEnter: Map:3 monsterId:13
+2025-04-18 10:10:41,467 [4] [INFO ] [GameServer] ：CharacterLeave: characterID:2:可乐
+2025-04-18 10:10:41,468 [4] [INFO ] [GameServer] ：CharacterLeave: Map:1 characterId:2
+2025-04-18 10:10:41,470 [4] [INFO ] [GameServer] ：SendCharacterLeaveMap To 2:可乐 : Map:1 Character:2:可乐
+2025-04-18 10:10:41,470 [4] [WARN ] [GameServer] ：Client[] Disconnected
+2025-04-18 10:11:44,961 [4] [WARN ] [GameServer] ：Client[127.0.0.1:54979]] Connected
+2025-04-18 10:11:45,019 [4] [WARN ] [GameServer] ：Client[] DataReceived Len:23
+2025-04-18 10:11:45,020 [7] [INFO ] [GameServer] ：UserLoginRequest: User:user001  Pass:1234
+2025-04-18 10:11:46,919 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:8
+2025-04-18 10:11:46,920 [7] [INFO ] [GameServer] ：UserGameEnterRequest: characterID:2:可乐 Map:1
+2025-04-18 10:11:46,920 [7] [INFO ] [GameServer] ：PostProcess > Character : characterID2:可乐
+2025-04-18 10:11:46,920 [7] [INFO ] [GameServer] ：PostProcess > Guild: characterID2:可乐 0<1744942154.36087
+2025-04-18 10:11:46,920 [7] [INFO ] [GameServer] ：CharacterEnter: Map:1 characterId:2
+2025-04-18 10:11:46,921 [7] [INFO ] [GameServer] ：PostProcess > Character : characterID2:可乐
+2025-04-18 10:11:46,921 [7] [INFO ] [GameServer] ：PostProcess > Guild: characterID2:可乐 1744942154.36087<1744942154.36087
+2025-04-18 10:11:55,023 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:13
+2025-04-18 10:11:55,034 [8] [INFO ] [GameServer] ：OnItemEquip : character:2 : Slot:0 : Item:1001 : Equip:True
+2025-04-18 10:11:55,520 [8] [INFO ] [GameServer] ：PostProcess > Character : characterID2:可乐
+2025-04-18 10:11:55,521 [8] [INFO ] [GameServer] ：PostProcess > Guild: characterID2:可乐 1744942154.36087<1744942154.36087
+2025-04-18 10:12:15,747 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:8
+2025-04-18 10:12:15,755 [7] [INFO ] [GameServer] ：UserGameLeaveRequest: characterID:2:可乐 Map:1
+2025-04-18 10:12:15,756 [7] [INFO ] [GameServer] ：CharacterLeave: characterID:2:可乐
+2025-04-18 10:12:15,756 [7] [INFO ] [GameServer] ：CharacterLeave: Map:1 characterId:2
+2025-04-18 10:12:15,757 [7] [INFO ] [GameServer] ：SendCharacterLeaveMap To 2:可乐 : Map:1 Character:2:可乐
+2025-04-18 10:12:15,758 [7] [INFO ] [GameServer] ：PostProcess > Character : characterID2:可乐
+2025-04-18 10:12:15,759 [7] [INFO ] [GameServer] ：PostProcess > Guild: characterID2:可乐 1744942154.36087<1744942154.36087
+2025-04-18 10:12:15,760 [7] [INFO ] [GameServer] ：PostProcess > Character : characterID2:可乐
+2025-04-18 10:12:15,761 [7] [INFO ] [GameServer] ：PostProcess > Guild: characterID2:可乐 1744942154.36087<1744942154.36087
+2025-04-18 10:12:18,957 [18] [WARN ] [GameServer] ：Client[] DataReceived Len:8
+2025-04-18 10:12:18,957 [7] [INFO ] [GameServer] ：UserGameEnterRequest: characterID:2:可乐 Map:1
+2025-04-18 10:12:18,957 [7] [INFO ] [GameServer] ：PostProcess > Character : characterID2:可乐
+2025-04-18 10:12:18,957 [7] [INFO ] [GameServer] ：PostProcess > Guild: characterID2:可乐 0<1744942154.36087
+2025-04-18 10:12:18,958 [7] [INFO ] [GameServer] ：CharacterEnter: Map:1 characterId:2
+2025-04-18 10:12:18,958 [7] [INFO ] [GameServer] ：PostProcess > Character : characterID2:可乐
+2025-04-18 10:12:18,958 [7] [INFO ] [GameServer] ：PostProcess > Guild: characterID2:可乐 1744942154.36087<1744942154.36087
+2025-04-18 10:12:21,916 [18] [WARN ] [GameServer] ：Client[] DataReceived Len:8
+2025-04-18 10:12:21,916 [8] [INFO ] [GameServer] ：UserGameLeaveRequest: characterID:2:可乐 Map:1
+2025-04-18 10:12:21,917 [8] [INFO ] [GameServer] ：CharacterLeave: characterID:2:可乐
+2025-04-18 10:12:21,918 [8] [INFO ] [GameServer] ：CharacterLeave: Map:1 characterId:2
+2025-04-18 10:12:21,918 [8] [INFO ] [GameServer] ：SendCharacterLeaveMap To 2:可乐 : Map:1 Character:2:可乐
+2025-04-18 10:12:21,918 [8] [INFO ] [GameServer] ：PostProcess > Character : characterID2:可乐
+2025-04-18 10:12:21,920 [8] [INFO ] [GameServer] ：PostProcess > Guild: characterID2:可乐 1744942154.36087<1744942154.36087
+2025-04-18 10:12:21,922 [8] [INFO ] [GameServer] ：PostProcess > Character : characterID2:可乐
+2025-04-18 10:12:21,927 [8] [INFO ] [GameServer] ：PostProcess > Guild: characterID2:可乐 1744942154.36087<1744942154.36087
+2025-04-18 10:12:22,238 [18] [INFO ] [GameServer] ：CharacterLeave: characterID:2:可乐
+2025-04-18 10:12:22,239 [18] [INFO ] [GameServer] ：CharacterLeave: Map:1 characterId:2
+2025-04-18 10:12:22,239 [18] [WARN ] [GameServer] ：Client[] Disconnected
+2025-04-18 10:28:21,414 [1] [INFO ] [GameServer] ：Game Server Init
+2025-04-18 10:28:21,631 [1] [INFO ] [GameServer] ：DataManager > DataManager()
+2025-04-18 10:28:21,942 [1] [INFO ] [GameServer] ：MapManager.Init > Map:1:布林镇
+2025-04-18 10:28:21,946 [1] [INFO ] [GameServer] ：MapManager.Init > Map:2:落日森林
+2025-04-18 10:28:21,946 [1] [INFO ] [GameServer] ：MapManager.Init > Map:3:野外2
+2025-04-18 10:28:21,947 [1] [INFO ] [GameServer] ：MapManager.Init > Map:4:落日空间
+2025-04-18 10:28:23,630 [1] [WARN ] [GameServer] ：Starting Listener...
+2025-04-18 10:28:23,645 [6] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-04-18 10:28:23,646 [11] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-04-18 10:28:23,646 [13] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-04-18 10:28:23,646 [9] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-04-18 10:28:23,646 [8] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-04-18 10:28:23,648 [12] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-04-18 10:28:23,649 [10] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-04-18 10:28:23,649 [7] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-04-18 10:28:23,737 [1] [WARN ] [GameServer] ：NetService Started
+2025-04-18 10:28:43,565 [3] [WARN ] [GameServer] ：Client[127.0.0.1:55673]] Connected
+2025-04-18 10:28:43,615 [3] [WARN ] [GameServer] ：Client[] DataReceived Len:23
+2025-04-18 10:28:43,718 [6] [INFO ] [GameServer] ：UserLoginRequest: User:user002  Pass:1234
+2025-04-18 10:28:49,549 [15] [WARN ] [GameServer] ：Client[] DataReceived Len:8
+2025-04-18 10:28:49,643 [6] [INFO ] [GameServer] ：UserGameEnterRequest: characterID:1:核子可乐 Map:1
+2025-04-18 10:28:49,645 [6] [INFO ] [GameServer] ：PostProcess > Character : characterID1:核子可乐
+2025-04-18 10:28:49,645 [6] [INFO ] [GameServer] ：PostProcess > Guild: characterID1:核子可乐 0<1744943303.62839
+2025-04-18 10:28:49,683 [6] [INFO ] [GameServer] ：CharacterEnter: Map:1 characterId:1
+2025-04-18 10:28:49,684 [6] [INFO ] [GameServer] ：PostProcess > Character : characterID1:核子可乐
+2025-04-18 10:28:49,685 [6] [INFO ] [GameServer] ：PostProcess > Guild: characterID1:核子可乐 1744943303.62839<1744943303.62839
+2025-04-18 10:29:21,941 [3] [WARN ] [GameServer] ：Client[] DataReceived Len:12
+2025-04-18 10:29:21,946 [6] [INFO ] [GameServer] ：OnItemBuy : character:1 : shopId:2 : shopItemId:9
+2025-04-18 10:29:21,949 [6] [INFO ] [GameServer] ：BugItem : character:1 : itemId:1001 : Count:1 : Price:300 : Status:1
+2025-04-18 10:29:21,950 [6] [INFO ] [GameServer] ：[1]AddItem[ID:1001,Count:1] addCount:1
+2025-04-18 10:29:22,630 [6] [INFO ] [GameServer] ：PostProcess > Character : characterID1:核子可乐
+2025-04-18 10:29:22,630 [6] [INFO ] [GameServer] ：PostProcess > Guild: characterID1:核子可乐 1744943303.62839<1744943303.62839
+2025-04-18 10:29:24,866 [5] [INFO ] [GameServer] ：Map[2]Spawn[1:Mon:2,Lv:1] At Point
+2025-04-18 10:29:24,869 [5] [INFO ] [GameServer] ：MonsterEnter: Map:2 monsterId:2
+2025-04-18 10:29:24,869 [5] [INFO ] [GameServer] ：Map[2]Spawn[2:Mon:2,Lv:1] At Point
+2025-04-18 10:29:24,870 [5] [INFO ] [GameServer] ：MonsterEnter: Map:2 monsterId:3
+2025-04-18 10:29:24,870 [5] [INFO ] [GameServer] ：Map[2]Spawn[3:Mon:2,Lv:1] At Point
+2025-04-18 10:29:24,871 [5] [INFO ] [GameServer] ：MonsterEnter: Map:2 monsterId:4
+2025-04-18 10:29:24,871 [5] [INFO ] [GameServer] ：Map[2]Spawn[4:Mon:2,Lv:1] At Point
+2025-04-18 10:29:24,872 [5] [INFO ] [GameServer] ：MonsterEnter: Map:2 monsterId:5
+2025-04-18 10:29:24,872 [5] [INFO ] [GameServer] ：Map[2]Spawn[5:Mon:2,Lv:1] At Point
+2025-04-18 10:29:24,873 [5] [INFO ] [GameServer] ：MonsterEnter: Map:2 monsterId:6
+2025-04-18 10:29:24,873 [5] [INFO ] [GameServer] ：Map[2]Spawn[6:Mon:2,Lv:1] At Point
+2025-04-18 10:29:24,873 [5] [INFO ] [GameServer] ：MonsterEnter: Map:2 monsterId:7
+2025-04-18 10:29:24,874 [5] [INFO ] [GameServer] ：Map[2]Spawn[7:Mon:2,Lv:1] At Point
+2025-04-18 10:29:24,874 [5] [INFO ] [GameServer] ：MonsterEnter: Map:2 monsterId:8
+2025-04-18 10:29:24,875 [5] [INFO ] [GameServer] ：Map[2]Spawn[8:Mon:2,Lv:1] At Point
+2025-04-18 10:29:24,875 [5] [INFO ] [GameServer] ：MonsterEnter: Map:2 monsterId:9
+2025-04-18 10:29:24,876 [5] [INFO ] [GameServer] ：Map[3]Spawn[1:Mon:3,Lv:1] At Point
+2025-04-18 10:29:24,876 [5] [INFO ] [GameServer] ：MonsterEnter: Map:3 monsterId:10
+2025-04-18 10:29:24,877 [5] [INFO ] [GameServer] ：Map[3]Spawn[2:Mon:3,Lv:1] At Point
+2025-04-18 10:29:24,877 [5] [INFO ] [GameServer] ：MonsterEnter: Map:3 monsterId:11
+2025-04-18 10:29:24,877 [5] [INFO ] [GameServer] ：Map[3]Spawn[3:Mon:3,Lv:1] At Point
+2025-04-18 10:29:24,877 [5] [INFO ] [GameServer] ：MonsterEnter: Map:3 monsterId:12
+2025-04-18 10:29:24,879 [5] [INFO ] [GameServer] ：Map[3]Spawn[4:Mon:3,Lv:1] At Point
+2025-04-18 10:29:24,879 [5] [INFO ] [GameServer] ：MonsterEnter: Map:3 monsterId:13
+2025-04-18 10:31:17,045 [3] [WARN ] [GameServer] ：Client[] DataReceived Len:12
+2025-04-18 10:31:17,047 [6] [INFO ] [GameServer] ：OnItemBuy : character:1 : shopId:2 : shopItemId:10
+2025-04-18 10:31:17,048 [6] [INFO ] [GameServer] ：BugItem : character:1 : itemId:1002 : Count:1 : Price:200 : Status:1
+2025-04-18 10:31:17,048 [6] [INFO ] [GameServer] ：[1]AddItem[ID:1002,Count:1] addCount:1
+2025-04-18 10:31:17,064 [6] [INFO ] [GameServer] ：PostProcess > Character : characterID1:核子可乐
+2025-04-18 10:31:17,064 [6] [INFO ] [GameServer] ：PostProcess > Guild: characterID1:核子可乐 1744943303.62839<1744943303.62839
+2025-04-18 10:32:50,836 [14] [WARN ] [GameServer] ：Client[] DataReceived Len:12
+2025-04-18 10:32:50,838 [6] [INFO ] [GameServer] ：OnItemBuy : character:1 : shopId:2 : shopItemId:12
+2025-04-18 10:32:50,839 [6] [INFO ] [GameServer] ：BugItem : character:1 : itemId:2002 : Count:1 : Price:200 : Status:1
+2025-04-18 10:32:50,839 [6] [INFO ] [GameServer] ：[1]AddItem[ID:2002,Count:1] addCount:1
+2025-04-18 10:32:50,855 [6] [INFO ] [GameServer] ：PostProcess > Character : characterID1:核子可乐
+2025-04-18 10:32:50,856 [6] [INFO ] [GameServer] ：PostProcess > Guild: characterID1:核子可乐 1744943303.62839<1744943303.62839
+2025-04-18 10:32:52,833 [14] [WARN ] [GameServer] ：Client[] DataReceived Len:12
+2025-04-18 10:32:52,834 [6] [INFO ] [GameServer] ：OnItemBuy : character:1 : shopId:2 : shopItemId:11
+2025-04-18 10:32:52,835 [6] [INFO ] [GameServer] ：BugItem : character:1 : itemId:2001 : Count:1 : Price:300 : Status:1
+2025-04-18 10:32:52,836 [6] [INFO ] [GameServer] ：[1]AddItem[ID:2001,Count:1] addCount:1
+2025-04-18 10:32:52,844 [6] [INFO ] [GameServer] ：PostProcess > Character : characterID1:核子可乐
+2025-04-18 10:32:52,845 [6] [INFO ] [GameServer] ：PostProcess > Guild: characterID1:核子可乐 1744943303.62839<1744943303.62839
+2025-04-18 10:33:58,329 [15] [WARN ] [GameServer] ：Client[] DataReceived Len:8
+2025-04-18 10:33:58,333 [6] [INFO ] [GameServer] ：UserGameLeaveRequest: characterID:1:核子可乐 Map:1
+2025-04-18 10:33:58,335 [6] [INFO ] [GameServer] ：CharacterLeave: characterID:1:核子可乐
+2025-04-18 10:33:58,337 [6] [INFO ] [GameServer] ：CharacterLeave: Map:1 characterId:1
+2025-04-18 10:33:58,338 [6] [INFO ] [GameServer] ：SendCharacterLeaveMap To 1:核子可乐 : Map:1 Character:1:核子可乐
+2025-04-18 10:33:58,338 [6] [INFO ] [GameServer] ：PostProcess > Character : characterID1:核子可乐
+2025-04-18 10:33:58,338 [6] [INFO ] [GameServer] ：PostProcess > Guild: characterID1:核子可乐 1744943303.62839<1744943303.62839
+2025-04-18 10:33:58,340 [6] [INFO ] [GameServer] ：PostProcess > Character : characterID1:核子可乐
+2025-04-18 10:33:58,340 [6] [INFO ] [GameServer] ：PostProcess > Guild: characterID1:核子可乐 1744943303.62839<1744943303.62839
+2025-04-18 10:33:58,389 [15] [INFO ] [GameServer] ：CharacterLeave: characterID:1:核子可乐
+2025-04-18 10:33:58,389 [15] [INFO ] [GameServer] ：CharacterLeave: Map:1 characterId:1
+2025-04-18 10:33:58,391 [15] [WARN ] [GameServer] ：Client[] Disconnected

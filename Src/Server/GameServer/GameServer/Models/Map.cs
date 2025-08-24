@@ -1,0 +1,174 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using SkillBridge.Message;
+
+using Common;
+using Common.Data;
+
+using Network;
+using GameServer.Entities;
+using GameServer.Services;
+using GameServer.Managers;
+using Managers;
+
+namespace Models
+{
+    class Map
+    {
+        internal class MapCharacter
+        {
+            public NetConnection<NetSession> connection;
+            public Character character;
+
+            public MapCharacter(NetConnection<NetSession> conn, Character cha)
+            {
+                this.connection = conn;
+                this.character = cha;
+            }
+        }
+
+        public int ID
+        {
+            get { return this.Define.ID; }
+        }
+        internal MapDefine Define;
+        /// <summary>
+        /// 地图中的角色，以CharacterId为Key
+        /// </summary>
+        public Dictionary<int, MapCharacter> MapCharacters = new Dictionary<int, MapCharacter>();
+
+        /// <summary>
+        /// 刷怪管理器
+        /// </summary>
+        /// <param name="define"></param>
+        private SpawnManager SpawnManager = new SpawnManager();
+        public MonsterManager MonsterManager = new MonsterManager();
+
+        public Battle.Battle Battle;
+
+        internal Map(MapDefine define)
+        {
+            Define = define;
+            SpawnManager.Init(this);
+            MonsterManager.Init(this);
+            Battle = new Battle.Battle(this);    
+        }
+
+        internal void Update()
+        {
+            SpawnManager.Update();
+            Battle.Update();
+        }
+
+        /// <summary>
+        /// 角色进入地图
+        /// </summary>
+        /// <param name="character"></param>
+        internal void CharacterEnter(NetConnection<NetSession> conn, Character character)
+        {
+            Log.InfoFormat("CharacterEnter: Map:{0} characterId:{1}", this.Define.ID, character.Id);
+
+            character.Info.EntityId = character.entityId;
+            character.Info.mapId = this.ID;
+            MapCharacters[character.Id] = new MapCharacter(conn, character);
+
+            conn.Session.Response.mapCharacterEnter = new MapCharacterEnterResponse();
+            conn.Session.Response.mapCharacterEnter.mapId = Define.ID;
+
+            foreach (var kv in this.MapCharacters)
+            {
+                conn.Session.Response.mapCharacterEnter.Characters.Add(kv.Value.character.Info);
+                if (kv.Value.character != character)
+                    AddCharacterEnterMap(kv.Value.connection, character.Info);
+            }
+            foreach (var kv in this.MonsterManager.Monsters)
+            {
+                conn.Session.Response.mapCharacterEnter.Characters.Add(kv.Value.Info);
+            }
+
+            conn.SendResponse();
+        }
+
+        internal void CharacterLeave(Character cha) 
+        {
+            Log.InfoFormat("CharacterLeave: Map:{0} characterId:{1}", this.Define.ID, cha.Id);
+            
+            foreach (var kv in this.MapCharacters) 
+            {
+                this.SendCharacterLeaveMap(kv.Value.connection, cha);
+            }
+            this.MapCharacters.Remove(cha.Id);
+        }
+
+        private void AddCharacterEnterMap(NetConnection<NetSession> conn, NCharacterInfo character)
+        {
+            if (conn.Session.Response.mapCharacterEnter == null)
+            {
+                conn.Session.Response.mapCharacterEnter = new MapCharacterEnterResponse();
+                conn.Session.Response.mapCharacterEnter.mapId = Define.ID;
+            }
+            conn.Session.Response.mapCharacterEnter.Characters.Add(character);
+            conn.SendResponse();
+        }
+
+        void SendCharacterLeaveMap(NetConnection<NetSession> conn, Character character)
+        {
+            Log.InfoFormat("SendCharacterLeaveMap To {0}:{1} : Map:{2} Character:{3}:{4}", conn.Session.Character.Id, conn.Session.Character.Info.Name, this.Define.ID, character.Id, character.Info.Name);
+            conn.Session.Response.mapCharacterLeave = new MapCharacterLeaveResponse();
+            conn.Session.Response.mapCharacterLeave.entityId = character.entityId;
+            conn.SendResponse();
+        }
+
+        internal void UpdateEntity(NEntitySync entity)
+        {
+            foreach (var kv in MapCharacters) 
+            {
+                if (kv.Value.character.entityId == entity.Id)
+                {
+                    kv.Value.character.Position = entity.Entity.Position;
+                    kv.Value.character.Direction = entity.Entity.Direction;
+                    kv.Value.character.Speed = entity.Entity.Speed;
+                    if (entity.Event == EntityEvent.Ride)
+                        kv.Value.character.Ride = entity.Param;
+                }
+                else 
+                {
+                    MapService.Instance.SendEntityUpdate(kv.Value.connection, entity);
+                }
+            }
+        }
+
+        /// <summary>
+        /// 怪物进入地图
+        /// </summary>
+        /// <param name="character"></param>
+        internal void MonsterEnter(Monster monster)
+        {
+            Log.InfoFormat("MonsterEnter: Map:{0} monsterId:{1}", this.Define.ID, monster.Id);
+            monster.OnEnterMap(this);
+            foreach (var kv in this.MapCharacters)
+            {
+                this.AddCharacterEnterMap(kv.Value.connection, monster.Info);
+            }
+        }
+
+
+
+        internal void BroadcastBattleResponse(NetMessageResponse response)
+        {
+            foreach (var kv in MapCharacters)
+            {
+                if (response.skillCast != null)
+                    kv.Value.connection.Session.Response.skillCast = response.skillCast;
+                if (response.skillHit != null)
+                    kv.Value.connection.Session.Response.skillHit = response.skillHit;
+                if (response.buffRes != null)
+                    kv.Value.connection.Session.Response.buffRes = response.buffRes;
+                kv.Value.connection.SendResponse();
+            }
+        }
+    }
+}

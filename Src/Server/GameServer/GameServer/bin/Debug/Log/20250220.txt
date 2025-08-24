@@ -1,0 +1,410 @@
+
+2025-02-20 00:41:42,691 [1] [INFO ] [GameServer] ：Game Server Init
+2025-02-20 00:41:42,983 [1] [INFO ] [GameServer] ：DataManager > DataManager()
+2025-02-20 00:41:43,189 [1] [INFO ] [GameServer] ：MapManager.Init > Map:1:布林镇
+2025-02-20 00:41:43,191 [1] [INFO ] [GameServer] ：MapManager.Init > Map:2:落日森林
+2025-02-20 00:41:43,192 [1] [INFO ] [GameServer] ：MapManager.Init > Map:3:落日森林
+2025-02-20 00:41:43,192 [1] [INFO ] [GameServer] ：MapManager.Init > Map:4:落日余晖
+2025-02-20 00:41:43,192 [1] [INFO ] [GameServer] ：MapManager.Init > Map:1:布林镇
+2025-02-20 00:41:43,192 [1] [INFO ] [GameServer] ：MapManager.Init > Map:2:落日森林
+2025-02-20 00:41:43,192 [1] [INFO ] [GameServer] ：MapManager.Init > Map:3:落日森林
+2025-02-20 00:41:43,193 [1] [INFO ] [GameServer] ：MapManager.Init > Map:4:落日余晖
+2025-02-20 00:41:43,193 [1] [WARN ] [GameServer] ：Starting Listener...
+2025-02-20 00:41:43,259 [8] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-20 00:41:43,259 [11] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-20 00:41:43,259 [9] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-20 00:41:43,260 [5] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-20 00:41:43,261 [12] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-20 00:41:43,261 [6] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-20 00:41:43,261 [10] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-20 00:41:43,261 [7] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-20 00:41:43,303 [1] [WARN ] [GameServer] ：NetService Started
+2025-02-20 00:42:05,248 [3] [WARN ] [GameServer] ：Client[127.0.0.1:55611]] Connected
+2025-02-20 00:42:05,301 [3] [WARN ] [GameServer] ：Client[] DataReceived Len:22
+2025-02-20 00:42:05,459 [5] [INFO ] [GameServer] ：UserLoginRequest: User:user01  Pass:1234
+2025-02-20 00:42:13,114 [13] [WARN ] [GameServer] ：Client[] DataReceived Len:8
+2025-02-20 00:42:13,117 [6] [INFO ] [GameServer] ：UserGameEnterRequest: characterID:8:瓦达西 Map:1
+2025-02-20 00:42:13,123 [6] [INFO ] [GameServer] ：CharacterEnter: Map:1 characterId:1
+2025-02-20 00:42:38,768 [13] [WARN ] [GameServer] ：Client[] Disconnected
+2025-02-20 00:43:27,967 [13] [WARN ] [GameServer] ：Client[127.0.0.1:55637]] Connected
+2025-02-20 00:43:28,014 [13] [WARN ] [GameServer] ：Client[] DataReceived Len:22
+2025-02-20 00:43:28,015 [5] [INFO ] [GameServer] ：UserLoginRequest: User:user01  Pass:1234
+2025-02-20 00:43:30,292 [15] [WARN ] [GameServer] ：Client[] DataReceived Len:8
+2025-02-20 00:43:30,292 [5] [INFO ] [GameServer] ：UserGameEnterRequest: characterID:8:瓦达西 Map:1
+2025-02-20 00:43:30,292 [5] [INFO ] [GameServer] ：CharacterEnter: Map:1 characterId:2
+2025-02-20 00:45:27,434 [15] [WARN ] [GameServer] ：Client[] Disconnected
+2025-02-20 00:45:40,739 [17] [WARN ] [GameServer] ：Client[127.0.0.1:55657]] Connected
+2025-02-20 00:45:40,781 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:22
+2025-02-20 00:45:40,782 [5] [INFO ] [GameServer] ：UserLoginRequest: User:user01  Pass:1234
+2025-02-20 00:45:46,088 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:10
+2025-02-20 00:45:46,089 [5] [INFO ] [GameServer] ：UserGameEnterRequest: characterID:10:w.w Map:1
+2025-02-20 00:45:46,091 [5] [INFO ] [GameServer] ：CharacterEnter: Map:1 characterId:3
+2025-02-20 00:47:57,282 [17] [WARN ] [GameServer] ：Client[] Disconnected
+2025-02-20 00:48:24,239 [17] [WARN ] [GameServer] ：Client[127.0.0.1:50294]] Connected
+2025-02-20 00:48:24,293 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:22
+2025-02-20 00:48:24,293 [5] [INFO ] [GameServer] ：UserLoginRequest: User:user01  Pass:1234
+2025-02-20 00:48:27,488 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:8
+2025-02-20 00:48:27,489 [5] [INFO ] [GameServer] ：UserGameEnterRequest: characterID:8:瓦达西 Map:1
+2025-02-20 00:48:27,489 [5] [INFO ] [GameServer] ：CharacterEnter: Map:1 characterId:4
+2025-02-20 00:55:50,199 [17] [WARN ] [GameServer] ：Client[] Disconnected
+2025-02-20 00:56:19,751 [17] [WARN ] [GameServer] ：Client[127.0.0.1:65236]] Connected
+2025-02-20 00:56:19,881 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:22
+2025-02-20 00:56:19,882 [5] [INFO ] [GameServer] ：UserLoginRequest: User:user01  Pass:1234
+2025-02-20 00:57:01,438 [39] [WARN ] [GameServer] ：Client[] DataReceived Len:8
+2025-02-20 00:57:01,440 [5] [INFO ] [GameServer] ：UserGameEnterRequest: characterID:8:瓦达西 Map:1
+2025-02-20 00:57:01,441 [5] [INFO ] [GameServer] ：CharacterEnter: Map:1 characterId:5
+2025-02-20 00:57:54,965 [41] [WARN ] [GameServer] ：Client[] Disconnected
+2025-02-20 00:58:26,445 [41] [WARN ] [GameServer] ：Client[127.0.0.1:65274]] Connected
+2025-02-20 00:58:26,586 [41] [WARN ] [GameServer] ：Client[] DataReceived Len:22
+2025-02-20 00:58:26,606 [5] [INFO ] [GameServer] ：UserLoginRequest: User:user01  Pass:1234
+2025-02-20 00:58:43,863 [45] [WARN ] [GameServer] ：Client[] DataReceived Len:8
+2025-02-20 00:58:43,864 [5] [INFO ] [GameServer] ：UserGameEnterRequest: characterID:8:瓦达西 Map:1
+2025-02-20 00:58:43,864 [5] [INFO ] [GameServer] ：CharacterEnter: Map:1 characterId:6
+2025-02-20 01:00:47,562 [43] [WARN ] [GameServer] ：Client[] Disconnected
+2025-02-20 01:01:44,587 [51] [WARN ] [GameServer] ：Client[127.0.0.1:59715]] Connected
+2025-02-20 01:01:44,638 [54] [WARN ] [GameServer] ：Client[] DataReceived Len:22
+2025-02-20 01:01:44,638 [5] [INFO ] [GameServer] ：UserLoginRequest: User:user01  Pass:1234
+2025-02-20 01:01:46,752 [55] [WARN ] [GameServer] ：Client[] DataReceived Len:8
+2025-02-20 01:01:46,752 [5] [INFO ] [GameServer] ：UserGameEnterRequest: characterID:8:瓦达西 Map:1
+2025-02-20 01:01:46,753 [5] [INFO ] [GameServer] ：CharacterEnter: Map:1 characterId:7
+2025-02-20 01:02:21,345 [55] [WARN ] [GameServer] ：Client[] Disconnected
+2025-02-20 01:02:42,855 [57] [WARN ] [GameServer] ：Client[127.0.0.1:59737]] Connected
+2025-02-20 01:02:42,907 [59] [WARN ] [GameServer] ：Client[] DataReceived Len:22
+2025-02-20 01:02:42,907 [5] [INFO ] [GameServer] ：UserLoginRequest: User:user01  Pass:1234
+2025-02-20 01:02:45,047 [60] [WARN ] [GameServer] ：Client[] DataReceived Len:10
+2025-02-20 01:02:45,048 [5] [INFO ] [GameServer] ：UserGameEnterRequest: characterID:11:m.m Map:1
+2025-02-20 01:02:45,048 [5] [INFO ] [GameServer] ：CharacterEnter: Map:1 characterId:8
+2025-02-20 01:03:06,777 [60] [WARN ] [GameServer] ：Client[] Disconnected
+2025-02-20 20:19:26,568 [1] [INFO ] [GameServer] ：Game Server Init
+2025-02-20 20:19:26,932 [1] [INFO ] [GameServer] ：DataManager > DataManager()
+2025-02-20 20:19:27,139 [1] [INFO ] [GameServer] ：MapManager.Init > Map:1:布林镇
+2025-02-20 20:19:27,141 [1] [INFO ] [GameServer] ：MapManager.Init > Map:2:落日森林
+2025-02-20 20:19:27,141 [1] [INFO ] [GameServer] ：MapManager.Init > Map:3:落日森林
+2025-02-20 20:19:27,141 [1] [INFO ] [GameServer] ：MapManager.Init > Map:4:落日余晖
+2025-02-20 20:19:27,142 [1] [INFO ] [GameServer] ：MapManager.Init > Map:1:布林镇
+2025-02-20 20:19:27,142 [1] [INFO ] [GameServer] ：MapManager.Init > Map:2:落日森林
+2025-02-20 20:19:27,142 [1] [INFO ] [GameServer] ：MapManager.Init > Map:3:落日森林
+2025-02-20 20:19:27,142 [1] [INFO ] [GameServer] ：MapManager.Init > Map:4:落日余晖
+2025-02-20 20:19:27,142 [1] [WARN ] [GameServer] ：Starting Listener...
+2025-02-20 20:19:27,167 [5] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-20 20:19:27,167 [8] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-20 20:19:27,168 [7] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-20 20:19:27,201 [6] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-20 20:19:27,201 [12] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-20 20:19:27,201 [11] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-20 20:19:27,237 [10] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-20 20:19:27,242 [9] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-20 20:19:27,262 [1] [WARN ] [GameServer] ：NetService Started
+2025-02-20 20:19:45,147 [3] [WARN ] [GameServer] ：Client[127.0.0.1:50199]] Connected
+2025-02-20 20:19:45,199 [3] [WARN ] [GameServer] ：Client[] DataReceived Len:22
+2025-02-20 20:19:45,299 [5] [INFO ] [GameServer] ：UserLoginRequest: User:user01  Pass:1234
+2025-02-20 20:19:50,495 [14] [WARN ] [GameServer] ：Client[] DataReceived Len:10
+2025-02-20 20:19:50,499 [5] [INFO ] [GameServer] ：UserGameEnterRequest: characterID:10:w.w Map:1
+2025-02-20 20:19:50,506 [5] [INFO ] [GameServer] ：CharacterEnter: Map:1 characterId:1
+2025-02-20 20:22:17,232 [14] [WARN ] [GameServer] ：Client[] Disconnected
+2025-02-20 20:23:07,056 [13] [WARN ] [GameServer] ：Client[127.0.0.1:50207]] Connected
+2025-02-20 20:23:07,193 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:22
+2025-02-20 20:23:07,194 [5] [INFO ] [GameServer] ：UserLoginRequest: User:user01  Pass:1234
+2025-02-20 20:23:11,030 [13] [WARN ] [GameServer] ：Client[] DataReceived Len:8
+2025-02-20 20:23:11,032 [5] [INFO ] [GameServer] ：UserGameEnterRequest: characterID:8:瓦达西 Map:1
+2025-02-20 20:23:11,032 [5] [INFO ] [GameServer] ：CharacterEnter: Map:1 characterId:2
+2025-02-20 20:23:59,403 [13] [WARN ] [GameServer] ：Client[] Disconnected
+2025-02-20 20:24:36,272 [20] [WARN ] [GameServer] ：Client[127.0.0.1:50216]] Connected
+2025-02-20 20:24:36,317 [22] [WARN ] [GameServer] ：Client[] DataReceived Len:22
+2025-02-20 20:24:36,317 [5] [INFO ] [GameServer] ：UserLoginRequest: User:user01  Pass:1234
+2025-02-20 20:24:37,957 [23] [WARN ] [GameServer] ：Client[] DataReceived Len:10
+2025-02-20 20:24:37,958 [5] [INFO ] [GameServer] ：UserGameEnterRequest: characterID:10:w.w Map:1
+2025-02-20 20:24:37,958 [5] [INFO ] [GameServer] ：CharacterEnter: Map:1 characterId:3
+2025-02-20 20:29:30,707 [23] [WARN ] [GameServer] ：Client[] Disconnected
+2025-02-20 20:29:48,888 [23] [WARN ] [GameServer] ：Client[127.0.0.1:53212]] Connected
+2025-02-20 20:29:48,938 [23] [WARN ] [GameServer] ：Client[] DataReceived Len:22
+2025-02-20 20:29:48,939 [5] [INFO ] [GameServer] ：UserLoginRequest: User:user01  Pass:1234
+2025-02-20 20:29:52,032 [34] [WARN ] [GameServer] ：Client[] DataReceived Len:10
+2025-02-20 20:29:52,033 [5] [INFO ] [GameServer] ：UserGameEnterRequest: characterID:10:w.w Map:1
+2025-02-20 20:29:52,033 [5] [INFO ] [GameServer] ：CharacterEnter: Map:1 characterId:4
+2025-02-20 20:30:49,591 [34] [WARN ] [GameServer] ：Client[] Disconnected
+2025-02-20 20:31:28,983 [36] [WARN ] [GameServer] ：Client[127.0.0.1:53369]] Connected
+2025-02-20 20:31:29,029 [36] [WARN ] [GameServer] ：Client[] DataReceived Len:22
+2025-02-20 20:31:29,030 [5] [INFO ] [GameServer] ：UserLoginRequest: User:user01  Pass:1234
+2025-02-20 20:31:31,248 [36] [WARN ] [GameServer] ：Client[] DataReceived Len:10
+2025-02-20 20:31:31,249 [5] [INFO ] [GameServer] ：UserGameEnterRequest: characterID:10:w.w Map:1
+2025-02-20 20:31:31,249 [5] [INFO ] [GameServer] ：CharacterEnter: Map:1 characterId:5
+2025-02-20 20:31:35,384 [36] [WARN ] [GameServer] ：Client[] Disconnected
+2025-02-20 20:32:08,912 [36] [WARN ] [GameServer] ：Client[127.0.0.1:63168]] Connected
+2025-02-20 20:32:09,050 [36] [WARN ] [GameServer] ：Client[] DataReceived Len:22
+2025-02-20 20:32:09,051 [5] [INFO ] [GameServer] ：UserLoginRequest: User:user01  Pass:1234
+2025-02-20 20:32:11,864 [41] [WARN ] [GameServer] ：Client[] DataReceived Len:10
+2025-02-20 20:32:11,865 [5] [INFO ] [GameServer] ：UserGameEnterRequest: characterID:10:w.w Map:1
+2025-02-20 20:32:11,866 [5] [INFO ] [GameServer] ：CharacterEnter: Map:1 characterId:6
+2025-02-20 20:33:26,827 [41] [WARN ] [GameServer] ：Client[] Disconnected
+2025-02-20 20:35:26,897 [41] [WARN ] [GameServer] ：Client[127.0.0.1:63284]] Connected
+2025-02-20 20:35:26,942 [41] [WARN ] [GameServer] ：Client[] DataReceived Len:22
+2025-02-20 20:35:26,943 [5] [INFO ] [GameServer] ：UserLoginRequest: User:user01  Pass:1234
+2025-02-20 20:35:28,805 [47] [WARN ] [GameServer] ：Client[] DataReceived Len:10
+2025-02-20 20:35:28,805 [5] [INFO ] [GameServer] ：UserGameEnterRequest: characterID:10:w.w Map:1
+2025-02-20 20:35:28,805 [5] [INFO ] [GameServer] ：CharacterEnter: Map:1 characterId:7
+2025-02-20 20:35:41,203 [41] [WARN ] [GameServer] ：Client[] Disconnected
+2025-02-20 20:59:46,319 [1] [INFO ] [GameServer] ：Game Server Init
+2025-02-20 20:59:46,514 [1] [INFO ] [GameServer] ：DataManager > DataManager()
+2025-02-20 20:59:46,682 [1] [INFO ] [GameServer] ：MapManager.Init > Map:1:布林镇
+2025-02-20 20:59:46,684 [1] [INFO ] [GameServer] ：MapManager.Init > Map:2:落日森林
+2025-02-20 20:59:46,684 [1] [INFO ] [GameServer] ：MapManager.Init > Map:3:落日森林
+2025-02-20 20:59:46,685 [1] [INFO ] [GameServer] ：MapManager.Init > Map:4:落日余晖
+2025-02-20 20:59:46,686 [1] [INFO ] [GameServer] ：MapManager.Init > Map:1:布林镇
+2025-02-20 20:59:46,686 [1] [INFO ] [GameServer] ：MapManager.Init > Map:2:落日森林
+2025-02-20 20:59:46,686 [1] [INFO ] [GameServer] ：MapManager.Init > Map:3:落日森林
+2025-02-20 20:59:46,686 [1] [INFO ] [GameServer] ：MapManager.Init > Map:4:落日余晖
+2025-02-20 20:59:46,688 [1] [WARN ] [GameServer] ：Starting Listener...
+2025-02-20 20:59:46,748 [8] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-20 20:59:46,748 [11] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-20 20:59:46,752 [10] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-20 20:59:46,756 [5] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-20 20:59:46,764 [6] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-20 20:59:46,764 [7] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-20 20:59:46,767 [9] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-20 20:59:46,768 [12] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-20 20:59:46,806 [1] [WARN ] [GameServer] ：NetService Started
+2025-02-20 21:00:22,888 [3] [WARN ] [GameServer] ：Client[127.0.0.1:50001]] Connected
+2025-02-20 21:00:22,919 [3] [WARN ] [GameServer] ：Client[] DataReceived Len:22
+2025-02-20 21:00:23,010 [5] [INFO ] [GameServer] ：UserLoginRequest: User:user01  Pass:1234
+2025-02-20 21:00:28,776 [13] [WARN ] [GameServer] ：Client[] DataReceived Len:8
+2025-02-20 21:00:28,778 [6] [INFO ] [GameServer] ：UserGameEnterRequest: characterID:8:瓦达西 Map:1
+2025-02-20 21:00:28,783 [6] [INFO ] [GameServer] ：CharacterEnter: Map:1 characterId:1
+2025-02-20 21:01:42,045 [13] [WARN ] [GameServer] ：Client[127.0.0.1:50027]] Connected
+2025-02-20 21:01:42,193 [13] [WARN ] [GameServer] ：Client[] DataReceived Len:23
+2025-02-20 21:01:42,193 [5] [INFO ] [GameServer] ：UserLoginRequest: User:user001  Pass:1234
+2025-02-20 21:01:45,611 [15] [WARN ] [GameServer] ：Client[] DataReceived Len:10
+2025-02-20 21:01:45,616 [5] [INFO ] [GameServer] ：UserGameEnterRequest: characterID:21:w.w Map:1
+2025-02-20 21:01:45,617 [5] [INFO ] [GameServer] ：CharacterEnter: Map:1 characterId:2
+2025-02-20 21:02:11,765 [15] [WARN ] [GameServer] ：Client[] DataReceived Len:8
+2025-02-20 21:02:11,769 [5] [INFO ] [GameServer] ：UserGameLeaveRequest: characterID:2:w.w Map:1
+2025-02-20 21:02:11,771 [5] [INFO ] [GameServer] ：CharacterLeave: Map:1 characterId:21
+2025-02-20 21:02:38,954 [15] [WARN ] [GameServer] ：Client[] DataReceived Len:10
+2025-02-20 21:02:38,955 [5] [INFO ] [GameServer] ：UserGameEnterRequest: characterID:21:w.w Map:1
+2025-02-20 21:02:38,957 [5] [INFO ] [GameServer] ：CharacterEnter: Map:1 characterId:3
+2025-02-20 21:03:04,893 [15] [WARN ] [GameServer] ：Client[] Disconnected
+2025-02-20 21:07:22,200 [17] [WARN ] [GameServer] ：Client[] Disconnected
+2025-02-20 21:07:38,610 [17] [WARN ] [GameServer] ：Client[127.0.0.1:65365]] Connected
+2025-02-20 21:07:38,752 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:22
+2025-02-20 21:07:38,752 [5] [INFO ] [GameServer] ：UserLoginRequest: User:user01  Pass:1234
+2025-02-20 21:07:41,430 [26] [WARN ] [GameServer] ：Client[] DataReceived Len:8
+2025-02-20 21:07:41,431 [5] [INFO ] [GameServer] ：UserGameEnterRequest: characterID:8:瓦达西 Map:1
+2025-02-20 21:07:41,431 [5] [INFO ] [GameServer] ：CharacterEnter: Map:1 characterId:4
+2025-02-20 21:08:11,816 [26] [WARN ] [GameServer] ：Client[] DataReceived Len:8
+2025-02-20 21:08:11,817 [5] [INFO ] [GameServer] ：UserGameLeaveRequest: characterID:4:瓦达西 Map:1
+2025-02-20 21:08:11,818 [5] [INFO ] [GameServer] ：CharacterLeave: Map:1 characterId:8
+2025-02-20 21:08:14,958 [27] [WARN ] [GameServer] ：Client[] DataReceived Len:10
+2025-02-20 21:08:14,958 [5] [INFO ] [GameServer] ：UserGameEnterRequest: characterID:10:w.w Map:1
+2025-02-20 21:08:14,959 [5] [INFO ] [GameServer] ：CharacterEnter: Map:1 characterId:5
+2025-02-20 21:09:21,649 [27] [WARN ] [GameServer] ：Client[] Disconnected
+2025-02-20 21:10:32,339 [30] [WARN ] [GameServer] ：Client[127.0.0.1:65410]] Connected
+2025-02-20 21:10:32,385 [33] [WARN ] [GameServer] ：Client[] DataReceived Len:22
+2025-02-20 21:10:32,386 [5] [INFO ] [GameServer] ：UserLoginRequest: User:user01  Pass:1234
+2025-02-20 21:10:35,961 [34] [WARN ] [GameServer] ：Client[] DataReceived Len:10
+2025-02-20 21:10:35,962 [5] [INFO ] [GameServer] ：UserGameEnterRequest: characterID:10:w.w Map:1
+2025-02-20 21:10:35,962 [5] [INFO ] [GameServer] ：CharacterEnter: Map:1 characterId:6
+2025-02-20 21:10:41,423 [34] [WARN ] [GameServer] ：Client[] DataReceived Len:8
+2025-02-20 21:10:41,424 [6] [INFO ] [GameServer] ：UserGameLeaveRequest: characterID:6:w.w Map:1
+2025-02-20 21:10:41,424 [6] [INFO ] [GameServer] ：CharacterLeave: Map:1 characterId:10
+2025-02-20 21:10:43,188 [33] [WARN ] [GameServer] ：Client[] DataReceived Len:10
+2025-02-20 21:10:43,188 [7] [INFO ] [GameServer] ：UserGameEnterRequest: characterID:10:w.w Map:1
+2025-02-20 21:10:43,190 [7] [INFO ] [GameServer] ：CharacterEnter: Map:1 characterId:7
+2025-02-20 21:10:54,378 [34] [WARN ] [GameServer] ：Client[] Disconnected
+2025-02-20 21:11:38,399 [1] [INFO ] [GameServer] ：Game Server Init
+2025-02-20 21:11:38,680 [1] [INFO ] [GameServer] ：DataManager > DataManager()
+2025-02-20 21:11:38,876 [1] [INFO ] [GameServer] ：MapManager.Init > Map:1:布林镇
+2025-02-20 21:11:38,879 [1] [INFO ] [GameServer] ：MapManager.Init > Map:2:落日森林
+2025-02-20 21:11:38,879 [1] [INFO ] [GameServer] ：MapManager.Init > Map:3:落日森林
+2025-02-20 21:11:38,879 [1] [INFO ] [GameServer] ：MapManager.Init > Map:4:落日余晖
+2025-02-20 21:11:38,879 [1] [INFO ] [GameServer] ：MapManager.Init > Map:1:布林镇
+2025-02-20 21:11:38,879 [1] [INFO ] [GameServer] ：MapManager.Init > Map:2:落日森林
+2025-02-20 21:11:38,879 [1] [INFO ] [GameServer] ：MapManager.Init > Map:3:落日森林
+2025-02-20 21:11:38,881 [1] [INFO ] [GameServer] ：MapManager.Init > Map:4:落日余晖
+2025-02-20 21:11:38,881 [1] [WARN ] [GameServer] ：Starting Listener...
+2025-02-20 21:11:38,894 [5] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-20 21:11:38,896 [9] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-20 21:11:38,897 [7] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-20 21:11:38,900 [10] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-20 21:11:38,900 [6] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-20 21:11:38,903 [12] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-20 21:11:38,905 [8] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-20 21:11:38,908 [11] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-20 21:11:38,993 [1] [WARN ] [GameServer] ：NetService Started
+2025-02-20 23:13:58,883 [1] [INFO ] [GameServer] ：Game Server Init
+2025-02-20 23:13:59,104 [1] [INFO ] [GameServer] ：DataManager > DataManager()
+2025-02-20 23:13:59,289 [1] [INFO ] [GameServer] ：MapManager.Init > Map:1:布林镇
+2025-02-20 23:13:59,290 [1] [INFO ] [GameServer] ：MapManager.Init > Map:2:落日森林
+2025-02-20 23:13:59,291 [1] [INFO ] [GameServer] ：MapManager.Init > Map:3:落日森林
+2025-02-20 23:13:59,291 [1] [INFO ] [GameServer] ：MapManager.Init > Map:4:落日余晖
+2025-02-20 23:13:59,291 [1] [INFO ] [GameServer] ：MapManager.Init > Map:1:布林镇
+2025-02-20 23:13:59,291 [1] [INFO ] [GameServer] ：MapManager.Init > Map:2:落日森林
+2025-02-20 23:13:59,291 [1] [INFO ] [GameServer] ：MapManager.Init > Map:3:落日森林
+2025-02-20 23:13:59,291 [1] [INFO ] [GameServer] ：MapManager.Init > Map:4:落日余晖
+2025-02-20 23:13:59,292 [1] [WARN ] [GameServer] ：Starting Listener...
+2025-02-20 23:13:59,357 [5] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-20 23:13:59,358 [12] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-20 23:13:59,358 [10] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-20 23:13:59,358 [6] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-20 23:13:59,358 [8] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-20 23:13:59,359 [7] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-20 23:13:59,359 [9] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-20 23:13:59,360 [11] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-20 23:13:59,413 [1] [WARN ] [GameServer] ：NetService Started
+2025-02-20 23:14:17,741 [3] [WARN ] [GameServer] ：Client[127.0.0.1:63430]] Connected
+2025-02-20 23:14:17,785 [3] [WARN ] [GameServer] ：Client[] DataReceived Len:22
+2025-02-20 23:14:17,894 [5] [INFO ] [GameServer] ：UserLoginRequest: User:user01  Pass:1234
+2025-02-20 23:14:22,203 [14] [WARN ] [GameServer] ：Client[] DataReceived Len:10
+2025-02-20 23:14:22,206 [5] [INFO ] [GameServer] ：UserGameEnterRequest: characterID:10:w.w Map:1
+2025-02-20 23:14:22,212 [5] [INFO ] [GameServer] ：CharacterEnter: Map:1 characterId:1
+2025-02-20 23:14:25,095 [14] [WARN ] [GameServer] ：Client[] DataReceived Len:8
+2025-02-20 23:14:25,096 [6] [INFO ] [GameServer] ：UserGameLeaveRequest: characterID:1:w.w Map:1
+2025-02-20 23:14:25,097 [6] [INFO ] [GameServer] ：CharacterLeave: Map:1 characterId:10
+2025-02-20 23:14:28,035 [14] [WARN ] [GameServer] ：Client[] DataReceived Len:10
+2025-02-20 23:14:28,035 [7] [INFO ] [GameServer] ：UserGameEnterRequest: characterID:10:w.w Map:1
+2025-02-20 23:14:28,036 [7] [INFO ] [GameServer] ：CharacterEnter: Map:1 characterId:2
+2025-02-20 23:14:40,370 [14] [WARN ] [GameServer] ：Client[] Disconnected
+2025-02-20 23:14:49,990 [1] [INFO ] [GameServer] ：Game Server Init
+2025-02-20 23:14:50,174 [1] [INFO ] [GameServer] ：DataManager > DataManager()
+2025-02-20 23:14:50,321 [1] [INFO ] [GameServer] ：MapManager.Init > Map:1:布林镇
+2025-02-20 23:14:50,323 [1] [INFO ] [GameServer] ：MapManager.Init > Map:2:落日森林
+2025-02-20 23:14:50,323 [1] [INFO ] [GameServer] ：MapManager.Init > Map:3:落日森林
+2025-02-20 23:14:50,323 [1] [INFO ] [GameServer] ：MapManager.Init > Map:4:落日余晖
+2025-02-20 23:14:50,324 [1] [INFO ] [GameServer] ：MapManager.Init > Map:1:布林镇
+2025-02-20 23:14:50,324 [1] [INFO ] [GameServer] ：MapManager.Init > Map:2:落日森林
+2025-02-20 23:14:50,324 [1] [INFO ] [GameServer] ：MapManager.Init > Map:3:落日森林
+2025-02-20 23:14:50,324 [1] [INFO ] [GameServer] ：MapManager.Init > Map:4:落日余晖
+2025-02-20 23:14:50,325 [1] [WARN ] [GameServer] ：Starting Listener...
+2025-02-20 23:14:50,387 [12] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-20 23:14:50,387 [6] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-20 23:14:50,387 [9] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-20 23:14:50,387 [10] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-20 23:14:50,388 [11] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-20 23:14:50,388 [7] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-20 23:14:50,388 [8] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-20 23:14:50,388 [5] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-20 23:14:50,433 [1] [WARN ] [GameServer] ：NetService Started
+2025-02-20 23:15:48,270 [3] [WARN ] [GameServer] ：Client[127.0.0.1:63446]] Connected
+2025-02-20 23:15:48,318 [3] [WARN ] [GameServer] ：Client[] DataReceived Len:22
+2025-02-20 23:15:48,423 [5] [INFO ] [GameServer] ：UserLoginRequest: User:user01  Pass:1234
+2025-02-20 23:15:52,674 [13] [WARN ] [GameServer] ：Client[] DataReceived Len:10
+2025-02-20 23:15:52,677 [6] [INFO ] [GameServer] ：UserGameEnterRequest: characterID:10:w.w Map:1
+2025-02-20 23:15:52,683 [6] [INFO ] [GameServer] ：CharacterEnter: Map:1 characterId:1
+2025-02-20 23:15:59,266 [13] [WARN ] [GameServer] ：Client[] DataReceived Len:8
+2025-02-20 23:15:59,267 [7] [INFO ] [GameServer] ：UserGameLeaveRequest: characterID:1:w.w Map:1
+2025-02-20 23:15:59,267 [7] [INFO ] [GameServer] ：CharacterLeave: Map:1 characterId:10
+2025-02-20 23:16:01,127 [13] [WARN ] [GameServer] ：Client[] DataReceived Len:10
+2025-02-20 23:16:01,127 [8] [INFO ] [GameServer] ：UserGameEnterRequest: characterID:10:w.w Map:1
+2025-02-20 23:16:01,127 [8] [INFO ] [GameServer] ：CharacterEnter: Map:1 characterId:2
+2025-02-20 23:17:04,832 [13] [WARN ] [GameServer] ：Client[] Disconnected
+2025-02-20 23:17:19,956 [15] [WARN ] [GameServer] ：Client[127.0.0.1:63464]] Connected
+2025-02-20 23:17:20,003 [16] [WARN ] [GameServer] ：Client[] DataReceived Len:22
+2025-02-20 23:17:20,004 [5] [INFO ] [GameServer] ：UserLoginRequest: User:user01  Pass:1234
+2025-02-20 23:17:22,544 [16] [WARN ] [GameServer] ：Client[] DataReceived Len:8
+2025-02-20 23:17:22,545 [5] [INFO ] [GameServer] ：UserGameEnterRequest: characterID:8:瓦达西 Map:1
+2025-02-20 23:17:22,546 [5] [INFO ] [GameServer] ：CharacterEnter: Map:1 characterId:3
+2025-02-20 23:17:28,717 [16] [WARN ] [GameServer] ：Client[] DataReceived Len:8
+2025-02-20 23:17:28,718 [6] [INFO ] [GameServer] ：UserGameLeaveRequest: characterID:3:瓦达西 Map:1
+2025-02-20 23:17:28,720 [6] [INFO ] [GameServer] ：CharacterLeave: Map:1 characterId:8
+2025-02-20 23:17:30,986 [16] [WARN ] [GameServer] ：Client[] DataReceived Len:8
+2025-02-20 23:17:30,987 [7] [INFO ] [GameServer] ：UserGameEnterRequest: characterID:8:瓦达西 Map:1
+2025-02-20 23:17:30,987 [7] [INFO ] [GameServer] ：CharacterEnter: Map:1 characterId:4
+2025-02-20 23:19:20,855 [16] [WARN ] [GameServer] ：Client[] Disconnected
+2025-02-20 23:21:24,542 [1] [INFO ] [GameServer] ：Game Server Init
+2025-02-20 23:21:24,747 [1] [INFO ] [GameServer] ：DataManager > DataManager()
+2025-02-20 23:21:24,881 [1] [INFO ] [GameServer] ：MapManager.Init > Map:1:布林镇
+2025-02-20 23:21:24,883 [1] [INFO ] [GameServer] ：MapManager.Init > Map:2:落日森林
+2025-02-20 23:21:24,883 [1] [INFO ] [GameServer] ：MapManager.Init > Map:3:落日森林
+2025-02-20 23:21:24,883 [1] [INFO ] [GameServer] ：MapManager.Init > Map:4:落日余晖
+2025-02-20 23:21:24,884 [1] [INFO ] [GameServer] ：MapManager.Init > Map:1:布林镇
+2025-02-20 23:21:24,884 [1] [INFO ] [GameServer] ：MapManager.Init > Map:2:落日森林
+2025-02-20 23:21:24,884 [1] [INFO ] [GameServer] ：MapManager.Init > Map:3:落日森林
+2025-02-20 23:21:24,884 [1] [INFO ] [GameServer] ：MapManager.Init > Map:4:落日余晖
+2025-02-20 23:21:24,885 [1] [WARN ] [GameServer] ：Starting Listener...
+2025-02-20 23:21:24,897 [5] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-20 23:21:24,908 [11] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-20 23:21:24,916 [8] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-20 23:21:24,917 [10] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-20 23:21:24,917 [6] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-20 23:21:24,920 [9] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-20 23:21:24,942 [12] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-20 23:21:24,942 [7] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-20 23:21:25,018 [1] [WARN ] [GameServer] ：NetService Started
+2025-02-20 23:21:40,327 [3] [WARN ] [GameServer] ：Client[127.0.0.1:62182]] Connected
+2025-02-20 23:21:40,370 [3] [WARN ] [GameServer] ：Client[] DataReceived Len:22
+2025-02-20 23:21:40,470 [5] [INFO ] [GameServer] ：UserLoginRequest: User:user01  Pass:1234
+2025-02-20 23:21:51,137 [14] [WARN ] [GameServer] ：Client[] DataReceived Len:10
+2025-02-20 23:21:51,139 [5] [INFO ] [GameServer] ：UserGameEnterRequest: characterID:10:w.w Map:1
+2025-02-20 23:21:51,145 [5] [INFO ] [GameServer] ：CharacterEnter: Map:1 characterId:1
+2025-02-20 23:22:13,745 [14] [WARN ] [GameServer] ：Client[] DataReceived Len:8
+2025-02-20 23:22:13,750 [5] [INFO ] [GameServer] ：UserGameLeaveRequest: characterID:1:w.w Map:1
+2025-02-20 23:22:13,752 [5] [INFO ] [GameServer] ：CharacterLeave: Map:1 characterId:10
+2025-02-20 23:22:24,936 [13] [WARN ] [GameServer] ：Client[] DataReceived Len:10
+2025-02-20 23:22:24,937 [5] [INFO ] [GameServer] ：UserGameEnterRequest: characterID:10:w.w Map:1
+2025-02-20 23:22:24,937 [5] [INFO ] [GameServer] ：CharacterEnter: Map:1 characterId:2
+2025-02-20 23:22:39,828 [13] [WARN ] [GameServer] ：Client[] Disconnected
+2025-02-20 23:39:06,853 [1] [INFO ] [GameServer] ：Game Server Init
+2025-02-20 23:39:11,523 [1] [INFO ] [GameServer] ：DataManager > DataManager()
+2025-02-20 23:39:11,694 [1] [INFO ] [GameServer] ：MapManager.Init > Map:1:布林镇
+2025-02-20 23:39:11,696 [1] [INFO ] [GameServer] ：MapManager.Init > Map:2:落日森林
+2025-02-20 23:39:11,696 [1] [INFO ] [GameServer] ：MapManager.Init > Map:3:落日森林
+2025-02-20 23:39:11,696 [1] [INFO ] [GameServer] ：MapManager.Init > Map:4:落日余晖
+2025-02-20 23:39:11,696 [1] [INFO ] [GameServer] ：MapManager.Init > Map:1:布林镇
+2025-02-20 23:39:11,696 [1] [INFO ] [GameServer] ：MapManager.Init > Map:2:落日森林
+2025-02-20 23:39:11,696 [1] [INFO ] [GameServer] ：MapManager.Init > Map:3:落日森林
+2025-02-20 23:39:11,696 [1] [INFO ] [GameServer] ：MapManager.Init > Map:4:落日余晖
+2025-02-20 23:39:11,697 [1] [WARN ] [GameServer] ：Starting Listener...
+2025-02-20 23:39:11,704 [5] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-20 23:39:11,737 [8] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-20 23:39:11,737 [10] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-20 23:39:11,737 [11] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-20 23:39:11,737 [9] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-20 23:39:11,737 [7] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-20 23:39:11,737 [6] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-20 23:39:11,737 [12] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-20 23:39:11,812 [1] [WARN ] [GameServer] ：NetService Started
+2025-02-20 23:39:26,933 [3] [WARN ] [GameServer] ：Client[127.0.0.1:55944]] Connected
+2025-02-20 23:39:26,977 [3] [WARN ] [GameServer] ：Client[] DataReceived Len:22
+2025-02-20 23:39:27,077 [5] [INFO ] [GameServer] ：UserLoginRequest: User:user01  Pass:1234
+2025-02-20 23:39:31,530 [14] [WARN ] [GameServer] ：Client[] DataReceived Len:8
+2025-02-20 23:39:31,532 [6] [INFO ] [GameServer] ：UserGameEnterRequest: characterID:8:瓦达西 Map:1
+2025-02-20 23:39:31,537 [6] [INFO ] [GameServer] ：CharacterEnter: Map:1 characterId:1
+2025-02-20 23:39:40,078 [3] [WARN ] [GameServer] ：Client[] DataReceived Len:8
+2025-02-20 23:39:40,080 [5] [INFO ] [GameServer] ：UserGameLeaveRequest: characterID:1:瓦达西 Map:1
+2025-02-20 23:39:40,081 [5] [INFO ] [GameServer] ：CharacterLeave: Map:1 characterId:8
+2025-02-20 23:39:42,374 [3] [WARN ] [GameServer] ：Client[] DataReceived Len:10
+2025-02-20 23:39:42,375 [6] [INFO ] [GameServer] ：UserGameEnterRequest: characterID:10:w.w Map:1
+2025-02-20 23:39:42,377 [6] [INFO ] [GameServer] ：CharacterEnter: Map:1 characterId:2
+2025-02-20 23:39:50,136 [3] [WARN ] [GameServer] ：Client[] Disconnected
+2025-02-20 23:50:40,045 [3] [WARN ] [GameServer] ：Client[127.0.0.1:50594]] Connected
+2025-02-20 23:50:40,095 [3] [WARN ] [GameServer] ：Client[] DataReceived Len:22
+2025-02-20 23:50:40,095 [5] [INFO ] [GameServer] ：UserLoginRequest: User:user01  Pass:1234
+2025-02-20 23:50:42,146 [30] [WARN ] [GameServer] ：Client[] DataReceived Len:10
+2025-02-20 23:50:42,146 [5] [INFO ] [GameServer] ：UserGameEnterRequest: characterID:10:w.w Map:1
+2025-02-20 23:50:42,147 [5] [INFO ] [GameServer] ：CharacterEnter: Map:1 characterId:3
+2025-02-20 23:50:49,356 [30] [WARN ] [GameServer] ：Client[] DataReceived Len:8
+2025-02-20 23:50:49,357 [6] [INFO ] [GameServer] ：UserGameLeaveRequest: characterID:3:w.w Map:1
+2025-02-20 23:50:49,359 [6] [INFO ] [GameServer] ：CharacterLeave: Map:1 characterId:10
+2025-02-20 23:51:55,913 [30] [WARN ] [GameServer] ：Client[] DataReceived Len:10
+2025-02-20 23:51:55,914 [5] [INFO ] [GameServer] ：UserGameEnterRequest: characterID:10:w.w Map:1
+2025-02-20 23:51:55,914 [5] [INFO ] [GameServer] ：CharacterEnter: Map:1 characterId:4
+2025-02-20 23:52:40,327 [30] [WARN ] [GameServer] ：Client[] Disconnected
+2025-02-20 23:57:36,641 [1] [INFO ] [GameServer] ：Game Server Init
+2025-02-20 23:57:36,825 [1] [INFO ] [GameServer] ：DataManager > DataManager()
+2025-02-20 23:57:36,952 [1] [INFO ] [GameServer] ：MapManager.Init > Map:1:布林镇
+2025-02-20 23:57:36,953 [1] [INFO ] [GameServer] ：MapManager.Init > Map:2:落日森林
+2025-02-20 23:57:36,953 [1] [INFO ] [GameServer] ：MapManager.Init > Map:3:落日森林
+2025-02-20 23:57:36,953 [1] [INFO ] [GameServer] ：MapManager.Init > Map:4:落日余晖
+2025-02-20 23:57:36,953 [1] [INFO ] [GameServer] ：MapManager.Init > Map:1:布林镇
+2025-02-20 23:57:36,953 [1] [INFO ] [GameServer] ：MapManager.Init > Map:2:落日森林
+2025-02-20 23:57:36,953 [1] [INFO ] [GameServer] ：MapManager.Init > Map:3:落日森林
+2025-02-20 23:57:36,953 [1] [INFO ] [GameServer] ：MapManager.Init > Map:4:落日余晖
+2025-02-20 23:57:36,955 [1] [WARN ] [GameServer] ：Starting Listener...
+2025-02-20 23:57:36,991 [5] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-20 23:57:36,995 [11] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-20 23:57:36,995 [8] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-20 23:57:36,997 [6] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-20 23:57:36,997 [12] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-20 23:57:36,997 [10] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-20 23:57:36,998 [7] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-20 23:57:36,998 [9] [WARN ] [GameServer] ：MessageDistribute thread start
+2025-02-20 23:57:37,066 [1] [WARN ] [GameServer] ：NetService Started

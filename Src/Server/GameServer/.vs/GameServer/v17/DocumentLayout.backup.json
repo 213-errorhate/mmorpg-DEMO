@@ -1,0 +1,908 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2C54695D-AC9F-455B-846D-0E865991F681}|GameServer\\GameServer.csproj|D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\gameserver\\battle\\skill.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C54695D-AC9F-455B-846D-0E865991F681}|GameServer\\GameServer.csproj|solutionrelative:gameserver\\battle\\skill.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C54695D-AC9F-455B-846D-0E865991F681}|GameServer\\GameServer.csproj|D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\gameserver\\battle\\battle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C54695D-AC9F-455B-846D-0E865991F681}|GameServer\\GameServer.csproj|solutionrelative:gameserver\\battle\\battle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C54695D-AC9F-455B-846D-0E865991F681}|GameServer\\GameServer.csproj|D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\gameserver\\managers\\entitymanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C54695D-AC9F-455B-846D-0E865991F681}|GameServer\\GameServer.csproj|solutionrelative:gameserver\\managers\\entitymanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C54695D-AC9F-455B-846D-0E865991F681}|GameServer\\GameServer.csproj|d:\\unity\\mmorpg\\mymmo\\src\\server\\gameserver\\gameserver\\entities\\monster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C54695D-AC9F-455B-846D-0E865991F681}|GameServer\\GameServer.csproj|solutionrelative:gameserver\\entities\\monster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C54695D-AC9F-455B-846D-0E865991F681}|GameServer\\GameServer.csproj|D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\gameserver\\ai\\aibase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C54695D-AC9F-455B-846D-0E865991F681}|GameServer\\GameServer.csproj|solutionrelative:gameserver\\ai\\aibase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C54695D-AC9F-455B-846D-0E865991F681}|GameServer\\GameServer.csproj|D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\gameserver\\ai\\aiagent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C54695D-AC9F-455B-846D-0E865991F681}|GameServer\\GameServer.csproj|solutionrelative:gameserver\\ai\\aiagent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE169E52-A80E-4C19-B75B-823907B4ECEF}|..\\..\\Lib\\Common\\Common.csproj|d:\\unity\\mmorpg\\mymmo\\src\\lib\\common\\data\\skilldefine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C54695D-AC9F-455B-846D-0E865991F681}|GameServer\\GameServer.csproj|D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\gameserver\\battle\\buff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C54695D-AC9F-455B-846D-0E865991F681}|GameServer\\GameServer.csproj|solutionrelative:gameserver\\battle\\buff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C54695D-AC9F-455B-846D-0E865991F681}|GameServer\\GameServer.csproj|D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\gameserver\\entities\\creature.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C54695D-AC9F-455B-846D-0E865991F681}|GameServer\\GameServer.csproj|solutionrelative:gameserver\\entities\\creature.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C54695D-AC9F-455B-846D-0E865991F681}|GameServer\\GameServer.csproj|D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\gameserver\\battle\\battlecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C54695D-AC9F-455B-846D-0E865991F681}|GameServer\\GameServer.csproj|solutionrelative:gameserver\\battle\\battlecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C54695D-AC9F-455B-846D-0E865991F681}|GameServer\\GameServer.csproj|D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\gameserver\\entities\\entity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C54695D-AC9F-455B-846D-0E865991F681}|GameServer\\GameServer.csproj|solutionrelative:gameserver\\entities\\entity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C54695D-AC9F-455B-846D-0E865991F681}|GameServer\\GameServer.csproj|D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\gameserver\\models\\map.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C54695D-AC9F-455B-846D-0E865991F681}|GameServer\\GameServer.csproj|solutionrelative:gameserver\\models\\map.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C54695D-AC9F-455B-846D-0E865991F681}|GameServer\\GameServer.csproj|D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\gameserver\\managers\\monstermanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C54695D-AC9F-455B-846D-0E865991F681}|GameServer\\GameServer.csproj|solutionrelative:gameserver\\managers\\monstermanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C54695D-AC9F-455B-846D-0E865991F681}|GameServer\\GameServer.csproj|D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\gameserver\\managers\\charactermanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C54695D-AC9F-455B-846D-0E865991F681}|GameServer\\GameServer.csproj|solutionrelative:gameserver\\managers\\charactermanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C54695D-AC9F-455B-846D-0E865991F681}|GameServer\\GameServer.csproj|D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\gameserver\\entities\\character.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C54695D-AC9F-455B-846D-0E865991F681}|GameServer\\GameServer.csproj|solutionrelative:gameserver\\entities\\character.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C54695D-AC9F-455B-846D-0E865991F681}|GameServer\\GameServer.csproj|D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\gameserver\\services\\userserevice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C54695D-AC9F-455B-846D-0E865991F681}|GameServer\\GameServer.csproj|solutionrelative:gameserver\\services\\userserevice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C54695D-AC9F-455B-846D-0E865991F681}|GameServer\\GameServer.csproj|D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\gameserver\\services\\battleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C54695D-AC9F-455B-846D-0E865991F681}|GameServer\\GameServer.csproj|solutionrelative:gameserver\\services\\battleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE169E52-A80E-4C19-B75B-823907B4ECEF}|..\\..\\Lib\\Common\\Common.csproj|d:\\unity\\mmorpg\\mymmo\\src\\lib\\common\\log.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C54695D-AC9F-455B-846D-0E865991F681}|GameServer\\GameServer.csproj|D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\gameserver\\services\\mapservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C54695D-AC9F-455B-846D-0E865991F681}|GameServer\\GameServer.csproj|solutionrelative:gameserver\\services\\mapservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C54695D-AC9F-455B-846D-0E865991F681}|GameServer\\GameServer.csproj|D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\gameserver\\managers\\battlemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C54695D-AC9F-455B-846D-0E865991F681}|GameServer\\GameServer.csproj|solutionrelative:gameserver\\managers\\battlemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C54695D-AC9F-455B-846D-0E865991F681}|GameServer\\GameServer.csproj|D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\gameserver\\managers\\buffmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C54695D-AC9F-455B-846D-0E865991F681}|GameServer\\GameServer.csproj|solutionrelative:gameserver\\managers\\buffmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C54695D-AC9F-455B-846D-0E865991F681}|GameServer\\GameServer.csproj|D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\gameserver\\battle\\skillmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C54695D-AC9F-455B-846D-0E865991F681}|GameServer\\GameServer.csproj|solutionrelative:gameserver\\battle\\skillmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C54695D-AC9F-455B-846D-0E865991F681}|GameServer\\GameServer.csproj|D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\gameserver\\ai\\aimonsterpassive.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C54695D-AC9F-455B-846D-0E865991F681}|GameServer\\GameServer.csproj|solutionrelative:gameserver\\ai\\aimonsterpassive.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C54695D-AC9F-455B-846D-0E865991F681}|GameServer\\GameServer.csproj|D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\gameserver\\core\\vector3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C54695D-AC9F-455B-846D-0E865991F681}|GameServer\\GameServer.csproj|solutionrelative:gameserver\\core\\vector3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C54695D-AC9F-455B-846D-0E865991F681}|GameServer\\GameServer.csproj|D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\gameserver\\ai\\aiboss.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C54695D-AC9F-455B-846D-0E865991F681}|GameServer\\GameServer.csproj|solutionrelative:gameserver\\ai\\aiboss.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE169E52-A80E-4C19-B75B-823907B4ECEF}|..\\..\\Lib\\Common\\Common.csproj|d:\\unity\\mmorpg\\mymmo\\src\\lib\\common\\network\\messagedispatch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C54695D-AC9F-455B-846D-0E865991F681}|GameServer\\GameServer.csproj|D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\gameserver\\battle\\bullet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C54695D-AC9F-455B-846D-0E865991F681}|GameServer\\GameServer.csproj|solutionrelative:gameserver\\battle\\bullet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C54695D-AC9F-455B-846D-0E865991F681}|GameServer\\GameServer.csproj|D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\gameserver\\managers\\effectmanger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C54695D-AC9F-455B-846D-0E865991F681}|GameServer\\GameServer.csproj|solutionrelative:gameserver\\managers\\effectmanger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C54695D-AC9F-455B-846D-0E865991F681}|GameServer\\GameServer.csproj|D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\gameserver\\managers\\datamanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C54695D-AC9F-455B-846D-0E865991F681}|GameServer\\GameServer.csproj|solutionrelative:gameserver\\managers\\datamanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE169E52-A80E-4C19-B75B-823907B4ECEF}|..\\..\\Lib\\Common\\Common.csproj|d:\\unity\\mmorpg\\mymmo\\src\\lib\\common\\data\\buffdefine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE169E52-A80E-4C19-B75B-823907B4ECEF}|..\\..\\Lib\\Common\\Common.csproj|d:\\unity\\mmorpg\\mymmo\\src\\lib\\common\\battle\\attributes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C54695D-AC9F-455B-846D-0E865991F681}|GameServer\\GameServer.csproj|D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\gameserver\\services\\guildservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C54695D-AC9F-455B-846D-0E865991F681}|GameServer\\GameServer.csproj|solutionrelative:gameserver\\services\\guildservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C54695D-AC9F-455B-846D-0E865991F681}|GameServer\\GameServer.csproj|D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\gameserver\\gameserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C54695D-AC9F-455B-846D-0E865991F681}|GameServer\\GameServer.csproj|solutionrelative:gameserver\\gameserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C54695D-AC9F-455B-846D-0E865991F681}|GameServer\\GameServer.csproj|D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\gameserver\\managers\\guildmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C54695D-AC9F-455B-846D-0E865991F681}|GameServer\\GameServer.csproj|solutionrelative:gameserver\\managers\\guildmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C54695D-AC9F-455B-846D-0E865991F681}|GameServer\\GameServer.csproj|D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\gameserver\\services\\arenaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C54695D-AC9F-455B-846D-0E865991F681}|GameServer\\GameServer.csproj|solutionrelative:gameserver\\services\\arenaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C54695D-AC9F-455B-846D-0E865991F681}|GameServer\\GameServer.csproj|D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\gameserver\\managers\\arenamanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C54695D-AC9F-455B-846D-0E865991F681}|GameServer\\GameServer.csproj|solutionrelative:gameserver\\managers\\arenamanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE169E52-A80E-4C19-B75B-823907B4ECEF}|..\\..\\Lib\\Common\\Common.csproj|d:\\unity\\mmorpg\\mymmo\\src\\lib\\common\\data\\mapdefine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C54695D-AC9F-455B-846D-0E865991F681}|GameServer\\GameServer.csproj|D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\gameserver\\managers\\friendmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C54695D-AC9F-455B-846D-0E865991F681}|GameServer\\GameServer.csproj|solutionrelative:gameserver\\managers\\friendmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C54695D-AC9F-455B-846D-0E865991F681}|GameServer\\GameServer.csproj|D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\gameserver\\services\\friendservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C54695D-AC9F-455B-846D-0E865991F681}|GameServer\\GameServer.csproj|solutionrelative:gameserver\\services\\friendservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C54695D-AC9F-455B-846D-0E865991F681}|GameServer\\GameServer.csproj|D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\gameserver\\services\\chatservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C54695D-AC9F-455B-846D-0E865991F681}|GameServer\\GameServer.csproj|solutionrelative:gameserver\\services\\chatservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C54695D-AC9F-455B-846D-0E865991F681}|GameServer\\GameServer.csproj|D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\gameserver\\managers\\chatmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C54695D-AC9F-455B-846D-0E865991F681}|GameServer\\GameServer.csproj|solutionrelative:gameserver\\managers\\chatmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C54695D-AC9F-455B-846D-0E865991F681}|GameServer\\GameServer.csproj|D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\gameserver\\models\\chat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C54695D-AC9F-455B-846D-0E865991F681}|GameServer\\GameServer.csproj|solutionrelative:gameserver\\models\\chat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C54695D-AC9F-455B-846D-0E865991F681}|GameServer\\GameServer.csproj|D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\gameserver\\managers\\statusmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C54695D-AC9F-455B-846D-0E865991F681}|GameServer\\GameServer.csproj|solutionrelative:gameserver\\managers\\statusmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C54695D-AC9F-455B-846D-0E865991F681}|GameServer\\GameServer.csproj|D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\gameserver\\managers\\equipmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C54695D-AC9F-455B-846D-0E865991F681}|GameServer\\GameServer.csproj|solutionrelative:gameserver\\managers\\equipmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE169E52-A80E-4C19-B75B-823907B4ECEF}|..\\..\\Lib\\Common\\Common.csproj|d:\\unity\\mmorpg\\mymmo\\src\\lib\\common\\battle\\attributedata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C54695D-AC9F-455B-846D-0E865991F681}|GameServer\\GameServer.csproj|D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\gameserver\\managers\\sessionmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C54695D-AC9F-455B-846D-0E865991F681}|GameServer\\GameServer.csproj|solutionrelative:gameserver\\managers\\sessionmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Unity\\mmorpg\\mymmo\\Src\\Client\\Assets\\Scripts\\GameObject\\PlayerInputController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C54695D-AC9F-455B-846D-0E865991F681}|GameServer\\GameServer.csproj|D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\gameserver\\commandhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C54695D-AC9F-455B-846D-0E865991F681}|GameServer\\GameServer.csproj|solutionrelative:gameserver\\commandhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE169E52-A80E-4C19-B75B-823907B4ECEF}|..\\..\\Lib\\Common\\Common.csproj|d:\\unity\\mmorpg\\mymmo\\src\\lib\\common\\data\\equipdefine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C54695D-AC9F-455B-846D-0E865991F681}|GameServer\\GameServer.csproj|D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\gameserver\\services\\dbservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C54695D-AC9F-455B-846D-0E865991F681}|GameServer\\GameServer.csproj|solutionrelative:gameserver\\services\\dbservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C54695D-AC9F-455B-846D-0E865991F681}|GameServer\\GameServer.csproj|D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\gameserver\\network\\netservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C54695D-AC9F-455B-846D-0E865991F681}|GameServer\\GameServer.csproj|solutionrelative:gameserver\\network\\netservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C54695D-AC9F-455B-846D-0E865991F681}|GameServer\\GameServer.csproj|D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\gameserver\\models\\team.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C54695D-AC9F-455B-846D-0E865991F681}|GameServer\\GameServer.csproj|solutionrelative:gameserver\\models\\team.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C54695D-AC9F-455B-846D-0E865991F681}|GameServer\\GameServer.csproj|D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\gameserver\\managers\\spawner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C54695D-AC9F-455B-846D-0E865991F681}|GameServer\\GameServer.csproj|solutionrelative:gameserver\\managers\\spawner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE169E52-A80E-4C19-B75B-823907B4ECEF}|..\\..\\Lib\\Common\\Common.csproj|d:\\unity\\mmorpg\\mymmo\\src\\lib\\common\\data\\npcdefine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE169E52-A80E-4C19-B75B-823907B4ECEF}|..\\..\\Lib\\Common\\Common.csproj|d:\\unity\\mmorpg\\mymmo\\src\\lib\\common\\data\\ridedefine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Unity\\mmorpg\\mymmo\\Src\\Client\\Assets\\Scripts\\UI\\UIGuild.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 206,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Skill.cs",
+              "DocumentMoniker": "D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\GameServer\\Battle\\Skill.cs",
+              "RelativeDocumentMoniker": "GameServer\\Battle\\Skill.cs",
+              "ToolTip": "D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\GameServer\\Battle\\Skill.cs",
+              "RelativeToolTip": "GameServer\\Battle\\Skill.cs",
+              "ViewState": "AgIAAMkAAAAAAAAAAADwv9MAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-03T16:08:08.431Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Monster.cs",
+              "DocumentMoniker": "D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\GameServer\\Entities\\Monster.cs",
+              "RelativeDocumentMoniker": "GameServer\\Entities\\Monster.cs",
+              "ToolTip": "D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\GameServer\\Entities\\Monster.cs",
+              "RelativeToolTip": "GameServer\\Entities\\Monster.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAkwHIAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-03T15:06:33.699Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AIBase.cs",
+              "DocumentMoniker": "D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\GameServer\\AI\\AIBase.cs",
+              "RelativeDocumentMoniker": "GameServer\\AI\\AIBase.cs",
+              "ToolTip": "D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\GameServer\\AI\\AIBase.cs",
+              "RelativeToolTip": "GameServer\\AI\\AIBase.cs",
+              "ViewState": "AgIAAGEAAAAAAAAAAAA4wGYAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-05T05:40:44.786Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Creature.cs",
+              "DocumentMoniker": "D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\GameServer\\Entities\\Creature.cs",
+              "RelativeDocumentMoniker": "GameServer\\Entities\\Creature.cs",
+              "ToolTip": "D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\GameServer\\Entities\\Creature.cs",
+              "RelativeToolTip": "GameServer\\Entities\\Creature.cs",
+              "ViewState": "AgIAAGUAAAAAAAAAAADwv2wAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-03T14:44:51.45Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Buff.cs",
+              "DocumentMoniker": "D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\GameServer\\Battle\\Buff.cs",
+              "RelativeDocumentMoniker": "GameServer\\Battle\\Buff.cs",
+              "ToolTip": "D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\GameServer\\Battle\\Buff.cs",
+              "RelativeToolTip": "GameServer\\Battle\\Buff.cs",
+              "ViewState": "AgIAAHcAAAAAAAAAAADwv4EAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-23T15:45:13.645Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SkillDefine.cs",
+              "DocumentMoniker": "D:\\Unity\\mmorpg\\mymmo\\Src\\Lib\\Common\\Data\\SkillDefine.cs",
+              "RelativeDocumentMoniker": "..\\..\\Lib\\Common\\Data\\SkillDefine.cs",
+              "ToolTip": "D:\\Unity\\mmorpg\\mymmo\\Src\\Lib\\Common\\Data\\SkillDefine.cs",
+              "RelativeToolTip": "..\\..\\Lib\\Common\\Data\\SkillDefine.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAADwvw4AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-01T07:10:05.25Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Battle.cs",
+              "DocumentMoniker": "D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\GameServer\\Battle\\Battle.cs",
+              "RelativeDocumentMoniker": "GameServer\\Battle\\Battle.cs",
+              "ToolTip": "D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\GameServer\\Battle\\Battle.cs",
+              "RelativeToolTip": "GameServer\\Battle\\Battle.cs",
+              "ViewState": "AgIAAJMAAAAAAAAAAADwv50AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-09T14:09:36.52Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EntityManager.cs",
+              "DocumentMoniker": "D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\GameServer\\Managers\\EntityManager.cs",
+              "RelativeDocumentMoniker": "GameServer\\Managers\\EntityManager.cs",
+              "ToolTip": "D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\GameServer\\Managers\\EntityManager.cs",
+              "RelativeToolTip": "GameServer\\Managers\\EntityManager.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAYwDoAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-09T15:03:53.308Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AIAgent.cs",
+              "DocumentMoniker": "D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\GameServer\\AI\\AIAgent.cs",
+              "RelativeDocumentMoniker": "GameServer\\AI\\AIAgent.cs",
+              "ToolTip": "D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\GameServer\\AI\\AIAgent.cs",
+              "RelativeToolTip": "GameServer\\AI\\AIAgent.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAQwCcAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-05T05:00:51.047Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CharacterManager.cs",
+              "DocumentMoniker": "D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\GameServer\\Managers\\CharacterManager.cs",
+              "RelativeDocumentMoniker": "GameServer\\Managers\\CharacterManager.cs",
+              "ToolTip": "D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\GameServer\\Managers\\CharacterManager.cs",
+              "RelativeToolTip": "GameServer\\Managers\\CharacterManager.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAqwCUAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-28T01:36:04.122Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Entity.cs",
+              "DocumentMoniker": "D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\GameServer\\Entities\\Entity.cs",
+              "RelativeDocumentMoniker": "GameServer\\Entities\\Entity.cs",
+              "ToolTip": "D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\GameServer\\Entities\\Entity.cs",
+              "RelativeToolTip": "GameServer\\Entities\\Entity.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAADwv1UAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-03T16:26:26.066Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Map.cs",
+              "DocumentMoniker": "D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\GameServer\\Models\\Map.cs",
+              "RelativeDocumentMoniker": "GameServer\\Models\\Map.cs",
+              "ToolTip": "D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\GameServer\\Models\\Map.cs",
+              "RelativeToolTip": "GameServer\\Models\\Map.cs",
+              "ViewState": "AgIAAHwAAAAAAAAAAAA4wHwAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T02:46:10.43Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "BattleContext.cs",
+              "DocumentMoniker": "D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\GameServer\\Battle\\BattleContext.cs",
+              "RelativeDocumentMoniker": "GameServer\\Battle\\BattleContext.cs",
+              "ToolTip": "D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\GameServer\\Battle\\BattleContext.cs",
+              "RelativeToolTip": "GameServer\\Battle\\BattleContext.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwBoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-09T14:48:04.967Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MonsterManager.cs",
+              "DocumentMoniker": "D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\GameServer\\Managers\\MonsterManager.cs",
+              "RelativeDocumentMoniker": "GameServer\\Managers\\MonsterManager.cs",
+              "ToolTip": "D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\GameServer\\Managers\\MonsterManager.cs",
+              "RelativeToolTip": "GameServer\\Managers\\MonsterManager.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAqwBsAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-23T15:55:18.669Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Character.cs",
+              "DocumentMoniker": "D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\GameServer\\Entities\\Character.cs",
+              "RelativeDocumentMoniker": "GameServer\\Entities\\Character.cs",
+              "ToolTip": "D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\GameServer\\Entities\\Character.cs",
+              "RelativeToolTip": "GameServer\\Entities\\Character.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAADwvyEAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-30T14:28:05Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "UserSerevice.cs",
+              "DocumentMoniker": "D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\GameServer\\Services\\UserSerevice.cs",
+              "RelativeDocumentMoniker": "GameServer\\Services\\UserSerevice.cs",
+              "ToolTip": "D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\GameServer\\Services\\UserSerevice.cs",
+              "RelativeToolTip": "GameServer\\Services\\UserSerevice.cs",
+              "ViewState": "AgIAAKkAAAAAAAAAAADwv7MAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-14T06:47:10.028Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "BattleManager.cs",
+              "DocumentMoniker": "D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\GameServer\\Managers\\BattleManager.cs",
+              "RelativeDocumentMoniker": "GameServer\\Managers\\BattleManager.cs",
+              "ToolTip": "D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\GameServer\\Managers\\BattleManager.cs",
+              "RelativeToolTip": "GameServer\\Managers\\BattleManager.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAYwBwAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-09T14:23:22.928Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "MapService.cs",
+              "DocumentMoniker": "D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\GameServer\\Services\\MapService.cs",
+              "RelativeDocumentMoniker": "GameServer\\Services\\MapService.cs",
+              "ToolTip": "D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\GameServer\\Services\\MapService.cs",
+              "RelativeToolTip": "GameServer\\Services\\MapService.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAADwv0AAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-27T08:29:51.722Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Log.cs",
+              "DocumentMoniker": "D:\\Unity\\mmorpg\\mymmo\\Src\\Lib\\Common\\Log.cs",
+              "RelativeDocumentMoniker": "..\\..\\Lib\\Common\\Log.cs",
+              "ToolTip": "D:\\Unity\\mmorpg\\mymmo\\Src\\Lib\\Common\\Log.cs",
+              "RelativeToolTip": "..\\..\\Lib\\Common\\Log.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAkwCUAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-14T03:53:49.427Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "BattleService.cs",
+              "DocumentMoniker": "D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\GameServer\\Services\\BattleService.cs",
+              "RelativeDocumentMoniker": "GameServer\\Services\\BattleService.cs",
+              "ToolTip": "D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\GameServer\\Services\\BattleService.cs",
+              "RelativeToolTip": "GameServer\\Services\\BattleService.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAUwB0AAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-05T16:35:31.137Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "SkillManager.cs",
+              "DocumentMoniker": "D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\GameServer\\Battle\\SkillManager.cs",
+              "RelativeDocumentMoniker": "GameServer\\Battle\\SkillManager.cs",
+              "ToolTip": "D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\GameServer\\Battle\\SkillManager.cs",
+              "RelativeToolTip": "GameServer\\Battle\\SkillManager.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAgwEsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-03T16:08:27.758Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "BuffManager.cs",
+              "DocumentMoniker": "D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\GameServer\\Managers\\BuffManager.cs",
+              "RelativeDocumentMoniker": "GameServer\\Managers\\BuffManager.cs",
+              "ToolTip": "D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\GameServer\\Managers\\BuffManager.cs",
+              "RelativeToolTip": "GameServer\\Managers\\BuffManager.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAkwCMAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-23T15:28:23.463Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "AIMonsterPassive.cs",
+              "DocumentMoniker": "D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\GameServer\\AI\\AIMonsterPassive.cs",
+              "RelativeDocumentMoniker": "GameServer\\AI\\AIMonsterPassive.cs",
+              "ToolTip": "D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\GameServer\\AI\\AIMonsterPassive.cs",
+              "RelativeToolTip": "GameServer\\AI\\AIMonsterPassive.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAswA4AAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-05T05:43:25.733Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Vector3.cs",
+              "DocumentMoniker": "D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\GameServer\\Core\\Vector3.cs",
+              "RelativeDocumentMoniker": "GameServer\\Core\\Vector3.cs",
+              "ToolTip": "D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\GameServer\\Core\\Vector3.cs",
+              "RelativeToolTip": "GameServer\\Core\\Vector3.cs",
+              "ViewState": "AgIAAMEAAAAAAAAAAAAswMUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T03:57:45.9Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "AIBoss.cs",
+              "DocumentMoniker": "D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\GameServer\\AI\\AIBoss.cs",
+              "RelativeDocumentMoniker": "GameServer\\AI\\AIBoss.cs",
+              "ToolTip": "D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\GameServer\\AI\\AIBoss.cs",
+              "RelativeToolTip": "GameServer\\AI\\AIBoss.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-05T17:47:19.465Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "MessageDispatch.cs",
+              "DocumentMoniker": "D:\\Unity\\mmorpg\\mymmo\\Src\\Lib\\Common\\Network\\MessageDispatch.cs",
+              "RelativeDocumentMoniker": "..\\..\\Lib\\Common\\Network\\MessageDispatch.cs",
+              "ToolTip": "D:\\Unity\\mmorpg\\mymmo\\Src\\Lib\\Common\\Network\\MessageDispatch.cs",
+              "RelativeToolTip": "..\\..\\Lib\\Common\\Network\\MessageDispatch.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAgwBEAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T14:02:20.472Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Bullet.cs",
+              "DocumentMoniker": "D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\GameServer\\Battle\\Bullet.cs",
+              "RelativeDocumentMoniker": "GameServer\\Battle\\Bullet.cs",
+              "ToolTip": "D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\GameServer\\Battle\\Bullet.cs",
+              "RelativeToolTip": "GameServer\\Battle\\Bullet.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAwBwAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-18T13:55:36.502Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "EffectManger.cs",
+              "DocumentMoniker": "D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\GameServer\\Managers\\EffectManger.cs",
+              "RelativeDocumentMoniker": "GameServer\\Managers\\EffectManger.cs",
+              "ToolTip": "D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\GameServer\\Managers\\EffectManger.cs",
+              "RelativeToolTip": "GameServer\\Managers\\EffectManger.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAAAC8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-23T15:28:52.776Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "DataManager.cs",
+              "DocumentMoniker": "D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\GameServer\\Managers\\DataManager.cs",
+              "RelativeDocumentMoniker": "GameServer\\Managers\\DataManager.cs",
+              "ToolTip": "D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\GameServer\\Managers\\DataManager.cs",
+              "RelativeToolTip": "GameServer\\Managers\\DataManager.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAACIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-03T16:12:32.867Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "BuffDefine.cs",
+              "DocumentMoniker": "D:\\Unity\\mmorpg\\mymmo\\Src\\Lib\\Common\\Data\\BuffDefine.cs",
+              "RelativeDocumentMoniker": "..\\..\\Lib\\Common\\Data\\BuffDefine.cs",
+              "ToolTip": "D:\\Unity\\mmorpg\\mymmo\\Src\\Lib\\Common\\Data\\BuffDefine.cs",
+              "RelativeToolTip": "..\\..\\Lib\\Common\\Data\\BuffDefine.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAswBAAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-01T07:18:44.604Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Attributes.cs",
+              "DocumentMoniker": "D:\\Unity\\mmorpg\\mymmo\\Src\\Lib\\Common\\Battle\\Attributes.cs",
+              "RelativeDocumentMoniker": "..\\..\\Lib\\Common\\Battle\\Attributes.cs",
+              "ToolTip": "D:\\Unity\\mmorpg\\mymmo\\Src\\Lib\\Common\\Battle\\Attributes.cs",
+              "RelativeToolTip": "..\\..\\Lib\\Common\\Battle\\Attributes.cs",
+              "ViewState": "AgIAALEAAAAAAAAAAADgv7kAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-29T09:38:32.012Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "GuildService.cs",
+              "DocumentMoniker": "D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\GameServer\\Services\\GuildService.cs",
+              "RelativeDocumentMoniker": "GameServer\\Services\\GuildService.cs",
+              "ToolTip": "D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\GameServer\\Services\\GuildService.cs",
+              "RelativeToolTip": "GameServer\\Services\\GuildService.cs",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAgwMEAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-09T08:10:13.21Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "GameServer.cs",
+              "DocumentMoniker": "D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\GameServer\\GameServer.cs",
+              "RelativeDocumentMoniker": "GameServer\\GameServer.cs",
+              "ToolTip": "D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\GameServer\\GameServer.cs",
+              "RelativeToolTip": "GameServer\\GameServer.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAArwCcAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-12T12:57:32.3Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ArenaManager.cs",
+              "DocumentMoniker": "D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\GameServer\\Managers\\ArenaManager.cs",
+              "RelativeDocumentMoniker": "GameServer\\Managers\\ArenaManager.cs",
+              "ToolTip": "D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\GameServer\\Managers\\ArenaManager.cs",
+              "RelativeToolTip": "GameServer\\Managers\\ArenaManager.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAuwBwAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T16:14:34.677Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "GuildManager.cs",
+              "DocumentMoniker": "D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\GameServer\\Managers\\GuildManager.cs",
+              "RelativeDocumentMoniker": "GameServer\\Managers\\GuildManager.cs",
+              "ToolTip": "D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\GameServer\\Managers\\GuildManager.cs",
+              "RelativeToolTip": "GameServer\\Managers\\GuildManager.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAtwCAAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-14T04:32:44.112Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "FriendManager.cs",
+              "DocumentMoniker": "D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\GameServer\\Managers\\FriendManager.cs",
+              "RelativeDocumentMoniker": "GameServer\\Managers\\FriendManager.cs",
+              "ToolTip": "D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\GameServer\\Managers\\FriendManager.cs",
+              "RelativeToolTip": "GameServer\\Managers\\FriendManager.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAjwBoAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-22T15:45:36.105Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "MapDefine.cs",
+              "DocumentMoniker": "D:\\Unity\\mmorpg\\mymmo\\Src\\Lib\\Common\\Data\\MapDefine.cs",
+              "RelativeDocumentMoniker": "..\\..\\Lib\\Common\\Data\\MapDefine.cs",
+              "ToolTip": "D:\\Unity\\mmorpg\\mymmo\\Src\\Lib\\Common\\Data\\MapDefine.cs",
+              "RelativeToolTip": "..\\..\\Lib\\Common\\Data\\MapDefine.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAIwBQAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T15:44:06.593Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "ArenaService.cs",
+              "DocumentMoniker": "D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\GameServer\\Services\\ArenaService.cs",
+              "RelativeDocumentMoniker": "GameServer\\Services\\ArenaService.cs",
+              "ToolTip": "D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\GameServer\\Services\\ArenaService.cs",
+              "RelativeToolTip": "GameServer\\Services\\ArenaService.cs",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAuwF0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T15:51:13.856Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "FriendService.cs",
+              "DocumentMoniker": "D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\GameServer\\Services\\FriendService.cs",
+              "RelativeDocumentMoniker": "GameServer\\Services\\FriendService.cs",
+              "ToolTip": "D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\GameServer\\Services\\FriendService.cs",
+              "RelativeToolTip": "GameServer\\Services\\FriendService.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAkwCIAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-22T15:45:54.095Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "ChatService.cs",
+              "DocumentMoniker": "D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\GameServer\\Services\\ChatService.cs",
+              "RelativeDocumentMoniker": "GameServer\\Services\\ChatService.cs",
+              "ToolTip": "D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\GameServer\\Services\\ChatService.cs",
+              "RelativeToolTip": "GameServer\\Services\\ChatService.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAgwD8AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-18T00:28:20.242Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "ChatManager.cs",
+              "DocumentMoniker": "D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\GameServer\\Managers\\ChatManager.cs",
+              "RelativeDocumentMoniker": "GameServer\\Managers\\ChatManager.cs",
+              "ToolTip": "D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\GameServer\\Managers\\ChatManager.cs",
+              "RelativeToolTip": "GameServer\\Managers\\ChatManager.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAMwB4AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-19T15:02:54.282Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Chat.cs",
+              "DocumentMoniker": "D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\GameServer\\Models\\Chat.cs",
+              "RelativeDocumentMoniker": "GameServer\\Models\\Chat.cs",
+              "ToolTip": "D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\GameServer\\Models\\Chat.cs",
+              "RelativeToolTip": "GameServer\\Models\\Chat.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAvwCgAAAB1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-21T15:15:33.148Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "StatusManager.cs",
+              "DocumentMoniker": "D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\GameServer\\Managers\\StatusManager.cs",
+              "RelativeDocumentMoniker": "GameServer\\Managers\\StatusManager.cs",
+              "ToolTip": "D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\GameServer\\Managers\\StatusManager.cs",
+              "RelativeToolTip": "GameServer\\Managers\\StatusManager.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAAwDsAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-30T15:02:54.075Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "EquipManager.cs",
+              "DocumentMoniker": "D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\GameServer\\Managers\\EquipManager.cs",
+              "RelativeDocumentMoniker": "GameServer\\Managers\\EquipManager.cs",
+              "ToolTip": "D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\GameServer\\Managers\\EquipManager.cs",
+              "RelativeToolTip": "GameServer\\Managers\\EquipManager.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAYwCoAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-08T16:23:18.411Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "AttributeData.cs",
+              "DocumentMoniker": "D:\\Unity\\mmorpg\\mymmo\\Src\\Lib\\Common\\Battle\\AttributeData.cs",
+              "RelativeDocumentMoniker": "..\\..\\Lib\\Common\\Battle\\AttributeData.cs",
+              "ToolTip": "D:\\Unity\\mmorpg\\mymmo\\Src\\Lib\\Common\\Battle\\AttributeData.cs",
+              "RelativeToolTip": "..\\..\\Lib\\Common\\Battle\\AttributeData.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAowAcAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-29T08:43:07.714Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "PlayerInputController.cs",
+              "DocumentMoniker": "D:\\Unity\\mmorpg\\mymmo\\Src\\Client\\Assets\\Scripts\\GameObject\\PlayerInputController.cs",
+              "RelativeDocumentMoniker": "..\\..\\Client\\Assets\\Scripts\\GameObject\\PlayerInputController.cs",
+              "ToolTip": "D:\\Unity\\mmorpg\\mymmo\\Src\\Client\\Assets\\Scripts\\GameObject\\PlayerInputController.cs",
+              "RelativeToolTip": "..\\..\\Client\\Assets\\Scripts\\GameObject\\PlayerInputController.cs",
+              "ViewState": "AgIAAE4AAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-04T08:15:28.002Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "SessionManager.cs",
+              "DocumentMoniker": "D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\GameServer\\Managers\\SessionManager.cs",
+              "RelativeDocumentMoniker": "GameServer\\Managers\\SessionManager.cs",
+              "ToolTip": "D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\GameServer\\Managers\\SessionManager.cs",
+              "RelativeToolTip": "GameServer\\Managers\\SessionManager.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAwBMAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-05T01:49:22.395Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "CommandHelper.cs",
+              "DocumentMoniker": "D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\GameServer\\CommandHelper.cs",
+              "RelativeDocumentMoniker": "GameServer\\CommandHelper.cs",
+              "ToolTip": "D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\GameServer\\CommandHelper.cs",
+              "RelativeToolTip": "GameServer\\CommandHelper.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAAwCQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-26T05:54:18.774Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "EquipDefine.cs",
+              "DocumentMoniker": "D:\\Unity\\mmorpg\\mymmo\\Src\\Lib\\Common\\Data\\EquipDefine.cs",
+              "RelativeDocumentMoniker": "..\\..\\Lib\\Common\\Data\\EquipDefine.cs",
+              "ToolTip": "D:\\Unity\\mmorpg\\mymmo\\Src\\Lib\\Common\\Data\\EquipDefine.cs",
+              "RelativeToolTip": "..\\..\\Lib\\Common\\Data\\EquipDefine.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAA8wB4AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-29T16:37:33.449Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "DBService.cs",
+              "DocumentMoniker": "D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\GameServer\\Services\\DBService.cs",
+              "RelativeDocumentMoniker": "GameServer\\Services\\DBService.cs",
+              "ToolTip": "D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\GameServer\\Services\\DBService.cs",
+              "RelativeToolTip": "GameServer\\Services\\DBService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-26T01:52:13.162Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "NetService.cs",
+              "DocumentMoniker": "D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\GameServer\\Network\\NetService.cs",
+              "RelativeDocumentMoniker": "GameServer\\Network\\NetService.cs",
+              "ToolTip": "D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\GameServer\\Network\\NetService.cs",
+              "RelativeToolTip": "GameServer\\Network\\NetService.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAADwvxIAAABoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-26T00:22:16.776Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "Team.cs",
+              "DocumentMoniker": "D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\GameServer\\Models\\Team.cs",
+              "RelativeDocumentMoniker": "GameServer\\Models\\Team.cs",
+              "ToolTip": "D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\GameServer\\Models\\Team.cs",
+              "RelativeToolTip": "GameServer\\Models\\Team.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAQwDAAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-21T06:54:36.438Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "Spawner.cs",
+              "DocumentMoniker": "D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\GameServer\\Managers\\Spawner.cs",
+              "RelativeDocumentMoniker": "GameServer\\Managers\\Spawner.cs",
+              "ToolTip": "D:\\Unity\\mmorpg\\mymmo\\Src\\Server\\GameServer\\GameServer\\Managers\\Spawner.cs",
+              "RelativeToolTip": "GameServer\\Managers\\Spawner.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAASwD4AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-27T16:26:44.867Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "NPCDefine.cs",
+              "DocumentMoniker": "D:\\Unity\\mmorpg\\mymmo\\Src\\Lib\\Common\\Data\\NPCDefine.cs",
+              "RelativeDocumentMoniker": "..\\..\\Lib\\Common\\Data\\NPCDefine.cs",
+              "ToolTip": "D:\\Unity\\mmorpg\\mymmo\\Src\\Lib\\Common\\Data\\NPCDefine.cs",
+              "RelativeToolTip": "..\\..\\Lib\\Common\\Data\\NPCDefine.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-27T06:33:59.198Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "RideDefine.cs",
+              "DocumentMoniker": "D:\\Unity\\mmorpg\\mymmo\\Src\\Lib\\Common\\Data\\RideDefine.cs",
+              "RelativeDocumentMoniker": "..\\..\\Lib\\Common\\Data\\RideDefine.cs",
+              "ToolTip": "D:\\Unity\\mmorpg\\mymmo\\Src\\Lib\\Common\\Data\\RideDefine.cs",
+              "RelativeToolTip": "..\\..\\Lib\\Common\\Data\\RideDefine.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAwwA4AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T15:41:12.451Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "UIGuild.cs",
+              "DocumentMoniker": "D:\\Unity\\mmorpg\\mymmo\\Src\\Client\\Assets\\Scripts\\UI\\UIGuild.cs",
+              "RelativeDocumentMoniker": "..\\..\\Client\\Assets\\Scripts\\UI\\UIGuild.cs",
+              "ToolTip": "D:\\Unity\\mmorpg\\mymmo\\Src\\Client\\Assets\\Scripts\\UI\\UIGuild.cs",
+              "RelativeToolTip": "..\\..\\Client\\Assets\\Scripts\\UI\\UIGuild.cs",
+              "ViewState": "AgIAAIwAAAAAAAAAAAAqwKcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-16T17:08:11.097Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

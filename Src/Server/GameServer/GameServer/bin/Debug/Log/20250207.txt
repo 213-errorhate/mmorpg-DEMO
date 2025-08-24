@@ -1,0 +1,87 @@
+
+2025-02-07 00:03:10,650 [1] [INFO ] [GameServer] £ºGame Server Init
+2025-02-07 00:03:10,692 [1] [WARN ] [GameServer] £ºStarting Listener...
+2025-02-07 00:03:10,784 [5] [WARN ] [GameServer] £ºMessageDistribute thread start
+2025-02-07 00:03:10,784 [7] [WARN ] [GameServer] £ºMessageDistribute thread start
+2025-02-07 00:03:10,784 [9] [WARN ] [GameServer] £ºMessageDistribute thread start
+2025-02-07 00:03:10,784 [8] [WARN ] [GameServer] £ºMessageDistribute thread start
+2025-02-07 00:03:10,786 [12] [WARN ] [GameServer] £ºMessageDistribute thread start
+2025-02-07 00:03:10,786 [6] [WARN ] [GameServer] £ºMessageDistribute thread start
+2025-02-07 00:03:10,786 [11] [WARN ] [GameServer] £ºMessageDistribute thread start
+2025-02-07 00:03:10,787 [10] [WARN ] [GameServer] £ºMessageDistribute thread start
+2025-02-07 00:03:10,797 [1] [WARN ] [GameServer] £ºNetService Started
+2025-02-07 00:03:27,424 [3] [WARN ] [GameServer] £ºClient[127.0.0.1:52115]] Connected
+2025-02-07 00:03:41,936 [3] [WARN ] [GameServer] £ºClient[] Disconnected
+2025-02-07 00:05:26,998 [1] [INFO ] [GameServer] £ºGame Server Init
+2025-02-07 00:05:27,040 [1] [WARN ] [GameServer] £ºStarting Listener...
+2025-02-07 00:05:27,116 [11] [WARN ] [GameServer] £ºMessageDistribute thread start
+2025-02-07 00:05:27,117 [7] [WARN ] [GameServer] £ºMessageDistribute thread start
+2025-02-07 00:05:27,116 [6] [WARN ] [GameServer] £ºMessageDistribute thread start
+2025-02-07 00:05:27,117 [8] [WARN ] [GameServer] £ºMessageDistribute thread start
+2025-02-07 00:05:27,117 [13] [WARN ] [GameServer] £ºMessageDistribute thread start
+2025-02-07 00:05:27,117 [12] [WARN ] [GameServer] £ºMessageDistribute thread start
+2025-02-07 00:05:27,119 [10] [WARN ] [GameServer] £ºMessageDistribute thread start
+2025-02-07 00:05:27,119 [9] [WARN ] [GameServer] £ºMessageDistribute thread start
+2025-02-07 00:05:27,143 [1] [WARN ] [GameServer] £ºNetService Started
+2025-02-07 00:06:17,268 [3] [WARN ] [GameServer] £ºClient[127.0.0.1:52211]] Connected
+2025-02-07 00:06:28,786 [3] [WARN ] [GameServer] £ºClient[] Disconnected
+2025-02-07 00:07:49,126 [3] [WARN ] [GameServer] £ºClient[127.0.0.1:51012]] Connected
+2025-02-07 00:07:50,545 [3] [WARN ] [GameServer] £ºClient[] Disconnected
+2025-02-07 00:10:20,688 [3] [WARN ] [GameServer] £ºClient[127.0.0.1:59389]] Connected
+2025-02-07 00:10:31,207 [14] [WARN ] [GameServer] £ºClient[] Disconnected
+2025-02-07 00:15:36,918 [1] [INFO ] [GameServer] £ºGame Server Init
+2025-02-07 00:15:36,994 [1] [WARN ] [GameServer] £ºStarting Listener...
+2025-02-07 00:15:37,084 [5] [WARN ] [GameServer] £ºMessageDistribute thread start
+2025-02-07 00:15:37,084 [7] [WARN ] [GameServer] £ºMessageDistribute thread start
+2025-02-07 00:15:37,084 [8] [WARN ] [GameServer] £ºMessageDistribute thread start
+2025-02-07 00:15:37,084 [6] [WARN ] [GameServer] £ºMessageDistribute thread start
+2025-02-07 00:15:37,084 [9] [WARN ] [GameServer] £ºMessageDistribute thread start
+2025-02-07 00:15:37,085 [12] [WARN ] [GameServer] £ºMessageDistribute thread start
+2025-02-07 00:15:37,085 [10] [WARN ] [GameServer] £ºMessageDistribute thread start
+2025-02-07 00:15:37,087 [11] [WARN ] [GameServer] £ºMessageDistribute thread start
+2025-02-07 00:15:37,109 [1] [WARN ] [GameServer] £ºNetService Started
+2025-02-07 00:15:42,496 [3] [WARN ] [GameServer] £ºClient[127.0.0.1:54481]] Connected
+2025-02-07 00:15:42,547 [3] [WARN ] [GameServer] £ºClient[] DataReceived Len:21
+2025-02-07 00:15:52,718 [14] [WARN ] [GameServer] £ºClient[] Disconnected
+2025-02-07 00:17:53,805 [1] [INFO ] [GameServer] £ºGame Server Init
+2025-02-07 00:17:53,844 [1] [WARN ] [GameServer] £ºStarting Listener...
+2025-02-07 00:17:53,900 [9] [WARN ] [GameServer] £ºMessageDistribute thread start
+2025-02-07 00:17:53,900 [7] [WARN ] [GameServer] £ºMessageDistribute thread start
+2025-02-07 00:17:53,900 [12] [WARN ] [GameServer] £ºMessageDistribute thread start
+2025-02-07 00:17:53,901 [5] [WARN ] [GameServer] £ºMessageDistribute thread start
+2025-02-07 00:17:53,902 [8] [WARN ] [GameServer] £ºMessageDistribute thread start
+2025-02-07 00:17:53,902 [6] [WARN ] [GameServer] £ºMessageDistribute thread start
+2025-02-07 00:17:53,903 [11] [WARN ] [GameServer] £ºMessageDistribute thread start
+2025-02-07 00:17:53,903 [10] [WARN ] [GameServer] £ºMessageDistribute thread start
+2025-02-07 00:17:53,963 [1] [WARN ] [GameServer] £ºNetService Started
+2025-02-07 00:17:59,046 [3] [WARN ] [GameServer] £ºClient[127.0.0.1:49970]] Connected
+2025-02-07 00:17:59,089 [3] [WARN ] [GameServer] £ºClient[] DataReceived Len:21
+2025-02-07 00:20:05,292 [1] [INFO ] [GameServer] £ºGame Server Init
+2025-02-07 00:20:05,331 [1] [WARN ] [GameServer] £ºStarting Listener...
+2025-02-07 00:20:05,408 [5] [WARN ] [GameServer] £ºMessageDistribute thread start
+2025-02-07 00:20:05,408 [8] [WARN ] [GameServer] £ºMessageDistribute thread start
+2025-02-07 00:20:05,408 [9] [WARN ] [GameServer] £ºMessageDistribute thread start
+2025-02-07 00:20:05,408 [12] [WARN ] [GameServer] £ºMessageDistribute thread start
+2025-02-07 00:20:05,411 [11] [WARN ] [GameServer] £ºMessageDistribute thread start
+2025-02-07 00:20:05,411 [6] [WARN ] [GameServer] £ºMessageDistribute thread start
+2025-02-07 00:20:05,412 [7] [WARN ] [GameServer] £ºMessageDistribute thread start
+2025-02-07 00:20:05,412 [10] [WARN ] [GameServer] £ºMessageDistribute thread start
+2025-02-07 00:20:05,449 [1] [WARN ] [GameServer] £ºNetService Started
+2025-02-07 00:20:13,069 [3] [WARN ] [GameServer] £ºClient[127.0.0.1:55305]] Connected
+2025-02-07 00:20:13,114 [3] [WARN ] [GameServer] £ºClient[] DataReceived Len:21
+2025-02-07 00:20:25,409 [3] [WARN ] [GameServer] £ºClient[] Disconnected
+2025-02-07 00:22:36,606 [1] [INFO ] [GameServer] £ºGame Server Init
+2025-02-07 00:22:36,650 [1] [WARN ] [GameServer] £ºStarting Listener...
+2025-02-07 00:22:36,707 [6] [WARN ] [GameServer] £ºMessageDistribute thread start
+2025-02-07 00:22:36,707 [11] [WARN ] [GameServer] £ºMessageDistribute thread start
+2025-02-07 00:22:36,707 [10] [WARN ] [GameServer] £ºMessageDistribute thread start
+2025-02-07 00:22:36,708 [12] [WARN ] [GameServer] £ºMessageDistribute thread start
+2025-02-07 00:22:36,708 [7] [WARN ] [GameServer] £ºMessageDistribute thread start
+2025-02-07 00:22:36,708 [8] [WARN ] [GameServer] £ºMessageDistribute thread start
+2025-02-07 00:22:36,708 [9] [WARN ] [GameServer] £ºMessageDistribute thread start
+2025-02-07 00:22:36,709 [5] [WARN ] [GameServer] £ºMessageDistribute thread start
+2025-02-07 00:22:36,761 [1] [WARN ] [GameServer] £ºNetService Started
+2025-02-07 00:22:40,585 [3] [WARN ] [GameServer] £ºClient[127.0.0.1:51632]] Connected
+2025-02-07 00:22:40,630 [3] [WARN ] [GameServer] £ºClient[] DataReceived Len:21
+2025-02-07 00:22:40,717 [5] [INFO ] [GameServer] £ºOnFirestTestRequest: Helloworld:Hello World
+2025-02-07 00:22:51,526 [3] [WARN ] [GameServer] £ºClient[] Disconnected
